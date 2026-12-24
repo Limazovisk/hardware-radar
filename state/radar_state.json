@@ -3538,6 +3538,15 @@
       "decision": "Duplicado de produto ja enviado (@promobit)",
       "notified": false,
       "created_at": "2026-12-24T16:26:15.174251+00:00"
+    },
+    "064d5a1c7228deeeb91093e1": {
+      "source": "@iskandarsouza",
+      "title": "Gabinete Gamer SuperFrame Vhagar, Mid Tower, Vidro Temperado, ATX, Branco, Sem Fan",
+      "price": 299.99,
+      "url": "https://www.terabyteshop.com.br/produto/31123/gabinete-gamer-superframe-vhagar-mid-tower-vidro-temperado-atx-branco-sem-fan-sf-cs-vgmawsf?p=680355",
+      "decision": "Aprovado (gabinete, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T16:36:11.696716+00:00"
     }
   }
 }
