@@ -21,6 +21,7 @@ from .db import CATEGORY_LABELS, RadarDB, WatchItem
 from .telegram_bot import TelegramRadarBot, fmt_brl
 
 DEFAULT_STATE_PATH = Path("state") / "radar_state.json"
+DEFAULT_OLX_LOCAL_STATE_PATH = Path("state") / "olx_local_state.json"
 
 
 def format_alert_message(
@@ -122,9 +123,14 @@ async def run_scan_once(
     max_ai_evals: int = 18,
     bootstrap_max_ai_evals: int = 12,
     time_budget_seconds: float = 90.0,
+    sources_override: list | None = None,
 ) -> str:
     watches = db.list_watches(only_enabled=True)
-    sources = db.list_sources(only_enabled=True)
+    sources = (
+        list(sources_override)
+        if sources_override is not None
+        else db.list_sources(only_enabled=True)
+    )
     enabled_cats = db.get_categories()
     accepted_condition = db.get_auto_condition()
     any_cat_enabled = any(enabled_cats.values())
@@ -325,20 +331,36 @@ async def run_scan_once(
     return summary
 
 
-async def async_main(once: bool = False, cloud_once: bool = False) -> None:
+async def async_main(
+    once: bool = False,
+    cloud_once: bool = False,
+    only_olx: bool = False,
+) -> None:
     project_root = Path(__file__).resolve().parent.parent
     load_dotenv(project_root / ".env")
 
     gemini_key = os.getenv("GEMINI_API_KEY", "").strip()
     tg_token = os.getenv("TELEGRAM_BOT_TOKEN", "").strip()
     tg_chat_id = os.getenv("TELEGRAM_CHAT_ID", "").strip()
-    poll_interval = max(60, int(os.getenv("POLL_INTERVAL_SECONDS", "180")))
+    poll_interval = max(
+        60,
+        int(
+            os.getenv("OLX_POLL_INTERVAL_SECONDS", "600")
+            if only_olx
+            else os.getenv("POLL_INTERVAL_SECONDS", "180")
+        ),
+    )
     max_alerts = max(1, int(os.getenv("MAX_ALERTS_PER_RUN", "10")))
     bootstrap_max = max(1, int(os.getenv("BOOTSTRAP_MAX_ALERTS", "5")))
     max_ai_evals = max(1, int(os.getenv("MAX_AI_EVALS_PER_RUN", "18")))
     bootstrap_max_ai_evals = max(1, int(os.getenv("BOOTSTRAP_MAX_AI_EVALS", "12")))
     time_budget = max(15.0, float(os.getenv("SCAN_TIME_BUDGET_SECONDS", "90")))
-    state_file = os.getenv("RADAR_STATE_PATH", str(DEFAULT_STATE_PATH))
+    default_state = DEFAULT_OLX_LOCAL_STATE_PATH if only_olx else DEFAULT_STATE_PATH
+    state_file = (
+        os.getenv("OLX_LOCAL_STATE_PATH", str(default_state))
+        if only_olx
+        else os.getenv("RADAR_STATE_PATH", str(default_state))
+    )
     state_path = Path(state_file)
     if not state_path.is_absolute():
         state_path = project_root / state_path
@@ -355,6 +377,11 @@ async def async_main(once: bool = False, cloud_once: bool = False) -> None:
 
     async def safe_scan() -> str:
         async with scan_lock:
+            override = (
+                [s for s in db.list_sources(only_enabled=True) if s.kind == "olx"]
+                if only_olx
+                else None
+            )
             return await run_scan_once(
                 db,
                 ai_filter,
@@ -364,6 +391,7 @@ async def async_main(once: bool = False, cloud_once: bool = False) -> None:
                 max_ai_evals=max_ai_evals,
                 bootstrap_max_ai_evals=bootstrap_max_ai_evals,
                 time_budget_seconds=time_budget,
+                sources_override=override,
             )
 
     bot = TelegramRadarBot(
@@ -384,9 +412,24 @@ async def async_main(once: bool = False, cloud_once: bool = False) -> None:
         print(summary, flush=True)
         return
 
+    if only_olx:
+        print(
+            f"[Radar OLX Local] Iniciado! Intervalo: {poll_interval}s | "
+            f"Estado isolado: {state_path} (sem conflitar com GitHub Actions)",
+            flush=True,
+        )
+        while True:
+            try:
+                await safe_scan()
+            except asyncio.CancelledError:
+                raise
+            except Exception as exc:
+                print(f"[Radar OLX Local] Erro na varredura: {exc}", flush=True)
+            await asyncio.sleep(poll_interval)
+
     print(
         f"[Radar] Iniciado! Intervalo de varredura: {poll_interval}s | "
-        f"Modelos: Gemini Decision 2 + Gemma 4 31B | Estado: {state_path}",
+        f"Modelos: Gemini Decision 2 + Gemini 3.5 Flash Lite | Estado: {state_path}",
         flush=True,
     )
 
@@ -415,9 +458,14 @@ def main() -> None:
         action="store_true",
         help="Processa comandos pendentes no Telegram, executa uma varredura e encerra (GitHub Actions 24/7).",
     )
+    parser.add_argument(
+        "--only-olx",
+        action="store_true",
+        help="Monitora apenas a OLX Brasil (com Garantia) usando estado isolado, sem disputar getUpdates do bot.",
+    )
     args = parser.parse_args()
     try:
-        asyncio.run(async_main(once=args.once, cloud_once=args.cloud_once))
+        asyncio.run(async_main(once=args.once, cloud_once=args.cloud_once, only_olx=args.only_olx))
     except KeyboardInterrupt:
         print("\n[Radar] Encerrado pelo usuario.", flush=True)
 

@@ -36,11 +36,6 @@ DEFAULT_EXTRA_SOURCES = [
     ("kabum", "perifericos/gabinetes"),
     ("kabum", "perifericos"),
     ("kabum", "computadores/monitores"),
-    # Guerra Digital (loja direta)
-    ("guerradigital", "https://www.guerradigital.com.br/hardware/placa-de-video/"),
-    ("guerradigital", "https://www.guerradigital.com.br/hardware/memoria/"),
-    ("guerradigital", "https://www.guerradigital.com.br/hardware/placa-mae/"),
-    ("guerradigital", "https://www.guerradigital.com.br/hardware/fonte/"),
 ]
 
 AUTO_CATEGORY_ORDER = [
@@ -115,7 +110,7 @@ def _default_state() -> dict[str, Any]:
         )
         sid += 1
     return {
-        "version": 3,
+        "version": 4,
         "next_watch_id": 1,
         "next_source_id": sid,
         "telegram_offset": 0,
@@ -219,6 +214,19 @@ class RadarDB:
                     next_id += 1
             self._state["next_source_id"] = next_id
             self._state["version"] = 3
+            changed = True
+
+        # Migração segura v3 -> v4: remove Guerra Digital (páginas esgotadas)
+        if int(self._state.get("version", 0)) < 4:
+            before = len(self._state["sources"])
+            self._state["sources"] = [
+                s
+                for s in self._state["sources"]
+                if str(s.get("kind", "")).lower() != "guerradigital"
+            ]
+            if len(self._state["sources"]) != before:
+                changed = True
+            self._state["version"] = 4
             changed = True
 
         if changed:

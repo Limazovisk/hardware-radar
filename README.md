@@ -14,11 +14,10 @@ Todas já vêm **ativadas por padrão** (condição `ambos`: novos e usados em b
 - `periferico` — 🎧 Monitor, mouse, teclado, headset, microfone, webcam, controle
 
 ## Como funciona (custo zero)
-1. **Coletores paralelos (26+ fontes):**
+1. **Coletores paralelos (22 fontes ativas):**
    - **10 canais públicos brasileiros no Telegram:** `@guigapromos`, `@benchpromos`, `@peperaiohardware`, `@promocoesdehardware`, `@iskandarsouza`, `@ofertaspcgamer`, `@meupcnet`, `@mw_informatica`, `@promobit`, `@escolhasegura` (cobrindo Shopee, KaBuM, Pichau, Terabyte, Amazon e Mercado Livre).
-   - **OLX Brasil (todos os estados, somente com Garantia da OLX / Entrega Fácil `?opst=2&sf=1`):** Peças de Hardware, Periféricos, Monitores + buscas automáticas por cada meta do `/add`.
-   - **KaBuM! (API JSON oficial):** 9 categorias filtrando itens em estoque com desconto real (`>= 20%`) ou OpenBox.
-   - **Guerra Digital (loja direta):** GPUs, CPUs, RAM e SSDs disponíveis em estoque.
+   - **OLX Brasil (todos os estados, somente com Garantia da OLX / Entrega Fácil `?opst=2&sf=1`):** Peças de Hardware, Periféricos, Monitores + buscas automáticas por cada meta do `/add`. *(Por bloqueio de IP de datacenter da OLX no GitHub Actions, para receber OLX use o monitor local leve `Radar-OLX-Local.ps1` ou uma VPS no Brasil.)*
+   - **KaBuM! (API JSON oficial):** 9 categorias filtrando itens em estoque com desconto real de campanha (`offer.price_with_discount < price_with_discount`) ou OpenBox.
    - Qualquer outro canal público do Telegram ou feed RSS que você adicionar via `/addchannel` ou `/addrss`.
 2. **Links Shopee com dupla proteção:** separa o link de **produto** do link de **resgate de cupom** tanto pelo contexto do texto quanto pela verificação real do redirecionamento HTTP `301/302` (`Location`), garantindo que páginas `/m/...` de cupom nunca fiquem no botão **Abrir produto**.
 3. **Pré-filtro local (0 API):** descarta spam, avisos de cupom esgotado, chaves OEM de Windows e produtos fora de hardware antes de chamar a IA.
@@ -37,7 +36,13 @@ Todas já vêm **ativadas por padrão** (condição `ambos`: novos e usados em b
    - Ele cria um repositório privado `hardware-radar` no seu GitHub, pede `GEMINI_API_KEY`, `TELEGRAM_BOT_TOKEN` e `TELEGRAM_CHAT_ID` com entrada oculta, salva como **GitHub Secrets** (nunca no código!) e já dispara a 1ª varredura.
    - Frequência padrão: **a cada 15 min** (cabe folgado na cota gratuita de 2.000 min/mês em repo privado). Se usar repositório público, pode mudar o cron em `.github/workflows/hardware-radar.yml` para `*/5 * * * *`.
 
-## Opção 2: Rodar localmente no PC
+## Opção 2: Monitor Local super leve só para OLX (Garantia)
+Como a OLX bloqueia IPs de datacenter dos EUA (GitHub Actions) com `403`, você pode rodar **somente a OLX** no seu PC (~40 MB RAM, 0% GPU, a cada 10 min) sem conflitar com o GitHub Actions (`state/olx_local_state.json` isolado e sem disputar `getUpdates`):
+```powershell
+powershell -ExecutionPolicy Bypass -File "C:\Users\Pedro\.gemini\antigravity\scratch\hardware-radar\Radar-OLX-Local.ps1"
+```
+
+## Opção 3: Rodar tudo localmente no PC
 ```powershell
 powershell -ExecutionPolicy Bypass -File "C:\Users\Pedro\.gemini\antigravity\scratch\hardware-radar\Iniciar-Radar.ps1"
 ```
