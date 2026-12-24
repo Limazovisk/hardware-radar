@@ -3025,6 +3025,132 @@
       "decision": "Aprovado (cpu, novo)",
       "notified": true,
       "created_at": "2026-12-24T12:16:14.726352+00:00"
+    },
+    "5370f990c66f75061611d715": {
+      "source": "@promobit",
+      "title": "Monitor LG FHD Gamer & Office 24\" 144Hz 24U411B",
+      "price": 489.0,
+      "url": "https://meli.la/1tSgBGJ",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T12:43:31.656861+00:00"
+    },
+    "0ba7e7772f794a5236be4620": {
+      "source": "@promocoesdehardware",
+      "title": "Monitor LG FHD Gamer & Office 24\" 144Hz 24U411B",
+      "price": 489.0,
+      "url": "https://meli.la/1tSgBGJ",
+      "decision": "Duplicado de produto ja enviado (@promobit)",
+      "notified": false,
+      "created_at": "2026-12-24T12:44:07.740004+00:00"
+    },
+    "f0c410f046cc0812bff156fd": {
+      "source": "@peperaiohardware",
+      "title": "Monitor Gamer Gigabyte 24.5 GS25F14 SS IPS 144Hz 1ms Full HD",
+      "price": 506.0,
+      "url": "https://meli.la/1jKwJZW",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T12:44:12.086568+00:00"
+    },
+    "c662d32210be4aff464f1f19": {
+      "source": "@guigapromos",
+      "title": "Placa de Video Gigabyte Radeon RX 9050 Gaming OC, 8GB, GDDR6, 128-bit",
+      "price": 2299.0,
+      "url": "https://www.pichau.com.br/placa-de-video-gigabyte-radeon-rx-9050-gaming-oc-8gb-gddr6-128-bit-gv-r9050gaming-oc-8gd?affiliated_code=guigatechgames",
+      "decision": "Aprovado (gpu, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T12:44:16.540094+00:00"
+    },
+    "961f5f43921ec1863a1f979b": {
+      "source": "@promobit",
+      "title": "Monitor Gigabyte Gs24f14 23.8 Pol Full Hd Ips 144hz 1ms",
+      "price": 496.0,
+      "url": "https://meli.la/1AiN2v9",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T12:44:23.523774+00:00"
+    },
+    "cb20ced4a1c583fe53bf142e": {
+      "source": "@promocoesdehardware",
+      "title": "➡️ Monitor Gigabyte Gs24f14 23.8 Pol Full Hd Ips 144hz 1ms",
+      "price": 496.0,
+      "url": "https://meli.la/1AiN2v9",
+      "decision": "Duplicado de oferta ja enviada (@promobit)",
+      "notified": false,
+      "created_at": "2026-12-24T12:44:23.941944+00:00"
+    },
+    "a035b2098e5f138aedc4f362": {
+      "source": "@guigapromos",
+      "title": "Placa de Vídeo Zotac Gaming RTX 5060 Twin Edge OC 8GB GDDR7",
+      "price": 3255.0,
+      "url": "https://tidd.ly/48poCLh",
+      "decision": "Duplicado de produto ja enviado (KaBuM! (Direto))",
+      "notified": false,
+      "created_at": "2026-12-24T12:44:27.592336+00:00"
+    },
+    "1ce5c1402a72723b63bab582": {
+      "source": "@promobit",
+      "title": "Monitor gamer Aoc Série B30 21.5'' Full Hd 120hz 1ms",
+      "price": 366.0,
+      "url": "https://meli.la/11ycTqr",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T12:44:29.048999+00:00"
+    },
+    "8c19294d7ed99d49e555dd6d": {
+      "source": "@promocoesdehardware",
+      "title": "➡️ Monitor gamer Aoc Série B30 21.5'' Full Hd Gaming 120hz 1ms 22b30hm23 cor preto",
+      "price": 366.0,
+      "url": "https://meli.la/11ycTqr",
+      "decision": "Duplicado de oferta ja enviada (@promobit)",
+      "notified": false,
+      "created_at": "2026-12-24T12:44:29.463767+00:00"
+    },
+    "585d53a948c0678fa6f64f55": {
+      "source": "@promobit",
+      "title": "➡️ Suporte de Monitor KABUM! essentials + KBM! GAMING SME100, Articulado, Monitores de 13 a 32 polegadas KESME100PT",
+      "price": 37.0,
+      "url": "https://ofertou.ai/Y1AX-Kabum",
+      "decision": "Categoria 'outro' fora das ativas",
+      "notified": false,
+      "created_at": "2026-12-24T12:44:29.698863+00:00"
+    },
+    "ba1b30cb0de05e35b38751ec": {
+      "source": "@promocoesdehardware",
+      "title": "➡️ Suporte de Monitor KABUM! essentials + KBM! GAMING SME100, Articulado, Monitores de 13 a 32 polegadas KESME100PT",
+      "price": 37.0,
+      "url": "https://ofertou.ai/Y1AX-Kabum",
+      "decision": "Categoria 'outro' fora das ativas",
+      "notified": false,
+      "created_at": "2026-12-24T12:44:29.890704+00:00"
+    },
+    "0df9454ca705b94e2726003c": {
+      "source": "KaBuM! (Direto)",
+      "title": "Placa-Mãe Husky Nexus A520, M.2 NVMe, DDR4, Micro-ATX",
+      "price": 399.99,
+      "url": "https://www.kabum.com.br/produto/692456",
+      "decision": "Aprovado (mobo, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T12:44:34.091619+00:00"
+    },
+    "ccb669c5ebe2e573e4cd4b74": {
+      "source": "KaBuM! (Direto)",
+      "title": "Placa de Vídeo Gigabyte GeForce RTX 5060 GAMING OC V2, 8GB, GDDR7 - GV-N5060GAMING OCV2-8GD",
+      "price": 4399.99,
+      "url": "https://www.kabum.com.br/produto/1084467",
+      "decision": "Duplicado de oferta ja enviada (KaBuM! (Direto))",
+      "notified": false,
+      "created_at": "2026-12-24T12:44:34.507036+00:00"
+    },
+    "e3eaa2e04763a43c5dc4db30": {
+      "source": "KaBuM! (Direto)",
+      "title": "Placa De Vídeo Husky Alpha RTX 3060 12GB GDDR6",
+      "price": 2599.99,
+      "url": "https://www.kabum.com.br/produto/996572",
+      "decision": "Aprovado (gpu, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T12:44:36.095223+00:00"
     }
   }
 }
