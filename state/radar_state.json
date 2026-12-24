@@ -3709,6 +3709,15 @@
       "decision": "Descartado: qualidade 'comum_ou_ruim'",
       "notified": false,
       "created_at": "2026-12-24T22:11:12.448066+00:00"
+    },
+    "fc5151b10adf4d224cb36351": {
+      "source": "@iskandarsouza",
+      "title": "Boa noite! Feliz Natal a todos 🤝",
+      "price": null,
+      "url": "https://t.me/IskandarSouza/205332",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T23:21:00.921917+00:00"
     }
   }
 }
