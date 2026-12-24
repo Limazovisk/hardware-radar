@@ -60,7 +60,7 @@ $settings = New-ScheduledTaskSettingsSet `
     -DontStopIfGoingOnBatteries `
     -StartWhenAvailable `
     -MultipleInstances IgnoreNew `
-    -ExecutionTimeLimit (New-TimeSpan -Minutes 3)
+    -ExecutionTimeLimit (New-TimeSpan -Minutes 4)
 
 Register-ScheduledTask `
     -TaskName $taskName `

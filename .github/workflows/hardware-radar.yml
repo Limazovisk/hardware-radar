@@ -16,7 +16,7 @@ concurrency:
 jobs:
   scan:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 8
 
     steps:
       - name: Checkout repository
@@ -39,11 +39,11 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-          MAX_ALERTS_PER_RUN: '10'
+          MAX_ALERTS_PER_RUN: '0'
           BOOTSTRAP_MAX_ALERTS: '5'
-          MAX_AI_EVALS_PER_RUN: '18'
+          MAX_AI_EVALS_PER_RUN: '0'
           BOOTSTRAP_MAX_AI_EVALS: '12'
-          SCAN_TIME_BUDGET_SECONDS: '90'
+          SCAN_TIME_BUDGET_SECONDS: '240'
         run: python -u -m radar.main --cloud-once
 
       - name: Commit updated radar state

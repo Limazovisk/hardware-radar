@@ -23,8 +23,9 @@ Todas já vêm **ativadas por padrão** (condição `ambos`: novos e usados em b
 3. **Pré-filtro local (0 API):** descarta spam, avisos de cupom esgotado, chaves OEM de Windows e produtos fora de hardware antes de chamar a IA.
 4. **Filtro cirúrgico (`gemini-decision-2` — 10.000/dia grátis):** em **1 única chamada** verifica se é oferta ativa, classifica a categoria exata, a condição (`novo`, `usado_bom` ou `defeito_ou_sucata`) e a qualidade da promoção.
 5. **Extração limpa (`gemini-3.5-flash-lite` — fallback `gemma-4-31b-it`):** formata título limpo, preço final, loja, cupom e observação.
-6. **Persistência na nuvem (`state/radar_state.json`):** o próprio GitHub Actions salva o histórico de ofertas vistas, suas categorias/metas e o `telegram_offset`, sem precisar de banco de dados externo nem repetir alertas.
+6. **Persistência na nuvem (`state/radar_state.json`):** o próprio GitHub Actions salva o histórico de ofertas vistas (até 5.000 hashes), suas categorias/metas e o `telegram_offset`, sem precisar de banco de dados externo nem repetir alertas.
    - Na 1ª execução (`bootstrap`), envia no máximo **5** ofertas recentes aprovadas para evitar flood.
+   - Após o bootstrap inicial, **não há teto artificial de quantidade**: todos os anúncios novos e válidos encontrados em cada ciclo (OLX, KaBuM! e canais) são enviados, respeitando apenas o orçamento de tempo de segurança do ciclo (eventuais sobras ficam pendentes para a próxima rodada de 5 min, sem perder nem repetir nada).
 
 ## Opção 1 (Recomendada): Rodar 24/7 no GitHub Actions (sem PC ligado)
 1. Crie seu bot no Telegram em **`@BotFather`** → `/newbot` e copie o **token**.

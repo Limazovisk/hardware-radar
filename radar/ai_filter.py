@@ -12,7 +12,12 @@ from .collectors import RawOffer
 from .db import WatchItem
 
 DECISION_MODEL_CANDIDATES = ["models/gemini-decision-2", "gemini-decision-2"]
-EXTRACT_MODELS = ["gemini-3.5-flash-lite", "gemma-4-31b-it"]
+EXTRACT_MODELS = [
+    "gemini-3.5-flash-lite",
+    "gemini-3.1-flash-lite",
+    "gemma-4-31b-it",
+    "gemma-4-26b-a4b-it",
+]
 
 
 @dataclass
@@ -64,28 +69,41 @@ class HardwareAIFilter:
         ]
         last_exc: Optional[Exception] = None
         for idx, model_name in enumerate(models_to_try):
-            try:
-                resp = self.client_beta.decisions.create(
-                    model=model_name,
-                    input=context,
-                    questions=questions,
-                    timeout=20.0,
-                )
-                self._decision_model = model_name
-                return resp
-            except Exception as exc:
-                last_exc = exc
-                msg = str(exc)
-                # Só faz fallback de nome do modelo em erro de modelo não encontrado/inválido (400/404)
-                if idx == 0 and len(models_to_try) > 1 and (
-                    "404" in msg or "400" in msg or "not found" in msg.lower() or "invalid" in msg.lower()
-                ):
-                    print(
-                        f"[IA] Decision model '{model_name}' falhou ({msg[:120]}), tentando '{models_to_try[1]}'...",
-                        flush=True,
+            retried_rate_limit = False
+            while True:
+                try:
+                    resp = self.client_beta.decisions.create(
+                        model=model_name,
+                        input=context,
+                        questions=questions,
+                        timeout=20.0,
                     )
-                    continue
-                raise
+                    self._decision_model = model_name
+                    return resp
+                except Exception as exc:
+                    last_exc = exc
+                    msg = str(exc)
+                    msg_low = msg.lower()
+                    if not retried_rate_limit and (
+                        "429" in msg_low or "resource_exhausted" in msg_low
+                    ):
+                        retried_rate_limit = True
+                        print(
+                            f"[IA] Decision model '{model_name}' atingiu rate limit ({msg[:120]}), aguardando 3s...",
+                            flush=True,
+                        )
+                        time.sleep(3.0)
+                        continue
+                    # Só faz fallback de nome do modelo em erro de modelo não encontrado/inválido (400/404)
+                    if idx == 0 and len(models_to_try) > 1 and (
+                        "404" in msg or "400" in msg or "not found" in msg_low or "invalid" in msg_low
+                    ):
+                        print(
+                            f"[IA] Decision model '{model_name}' falhou ({msg[:120]}), tentando '{models_to_try[1]}'...",
+                            flush=True,
+                        )
+                        break
+                    raise
         raise last_exc if last_exc else RuntimeError("Falha ao chamar Decisions API")
 
     def evaluate_offer(self, offer: RawOffer, watch: WatchItem) -> FilterVerdict:

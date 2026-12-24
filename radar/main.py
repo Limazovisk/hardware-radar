@@ -142,11 +142,11 @@ async def run_scan_once(
     db: RadarDB,
     ai_filter: HardwareAIFilter,
     bot: TelegramRadarBot,
-    max_alerts_per_run: int = 10,
+    max_alerts_per_run: int = 0,
     bootstrap_max_alerts: int = 5,
-    max_ai_evals: int = 18,
+    max_ai_evals: int = 0,
     bootstrap_max_ai_evals: int = 12,
-    time_budget_seconds: float = 90.0,
+    time_budget_seconds: float = 240.0,
     sources_override: list | None = None,
 ) -> str:
     watches = db.list_watches(only_enabled=True)
@@ -172,9 +172,12 @@ async def run_scan_once(
     eval_limit = bootstrap_max_ai_evals if is_bootstrap else max_ai_evals
     start_ts = time.monotonic()
 
+    alert_limit_label = "ilimitado" if alert_limit <= 0 else str(alert_limit)
+    eval_limit_label = "ilimitado" if eval_limit <= 0 else str(eval_limit)
     print(
         f"[Radar] Iniciando varredura: {len(sources)} fontes, {len(watches)} metas, "
-        f"bootstrap={is_bootstrap}, eval_limit={eval_limit}, budget={time_budget_seconds:.0f}s",
+        f"bootstrap={is_bootstrap}, alert_limit={alert_limit_label}, "
+        f"eval_limit={eval_limit_label}, budget={time_budget_seconds:.0f}s",
         flush=True,
     )
 
@@ -234,6 +237,7 @@ async def run_scan_once(
                         f"Enviado via meta #{watch.id}",
                         notified=True,
                     )
+                    await asyncio.sleep(0.4)
             else:
                 db.mark_seen(
                     pair_hash,
@@ -266,9 +270,12 @@ async def run_scan_once(
                 )
                 continue
 
-            if sent_cat_alerts >= alert_limit or checked_ai >= eval_limit or (
+            reached_alert_limit = alert_limit > 0 and sent_cat_alerts >= alert_limit
+            reached_eval_limit = eval_limit > 0 and checked_ai >= eval_limit
+            reached_time_budget = time_budget_seconds > 0 and (
                 time.monotonic() - start_ts >= time_budget_seconds
-            ):
+            )
+            if reached_alert_limit or reached_eval_limit or reached_time_budget:
                 if is_bootstrap:
                     # No primeiro run (bootstrap), evita flood/atraso marcando as demais antigas como vistas
                     db.mark_seen(
@@ -283,7 +290,7 @@ async def run_scan_once(
                     continue
                 print(
                     f"[Radar] Encerrando ciclo graciosamente "
-                    f"(alertas={sent_cat_alerts}/{alert_limit}, ia={checked_ai}/{eval_limit}, "
+                    f"(alertas={sent_cat_alerts}/{alert_limit_label}, ia={checked_ai}/{eval_limit_label}, "
                     f"elapsed={time.monotonic() - start_ts:.1f}s).",
                     flush=True,
                 )
@@ -317,11 +324,17 @@ async def run_scan_once(
                 if sent:
                     sent_cat_alerts += 1
                     notified_hashes_this_run.add(offer.offer_hash)
+                    sent_label = (
+                        f"#{sent_cat_alerts}"
+                        if alert_limit <= 0
+                        else f"{sent_cat_alerts}/{alert_limit}"
+                    )
                     print(
-                        f"[Radar] Alerta enviado ({sent_cat_alerts}/{alert_limit}): "
+                        f"[Radar] Alerta enviado ({sent_label}): "
                         f"[{verdict.category}] {verdict.clean_title[:55]} | {fmt_brl(verdict.price_brl)}",
                         flush=True,
                     )
+                    await asyncio.sleep(0.4)
             else:
                 db.mark_seen(
                     offer.offer_hash,
@@ -335,7 +348,7 @@ async def run_scan_once(
 
     if is_bootstrap:
         db.set_bootstrapped(True)
-    db.trim_seen(2000)
+    db.trim_seen(5000)
 
     total_sent = sent_watch_alerts + sent_cat_alerts
     summary = (
@@ -375,24 +388,24 @@ async def async_main(
         ),
     )
     max_alerts = max(
-        1,
-        int(os.getenv("MAX_ALERTS_PER_RUN", "5" if only_olx else "10")),
+        0,
+        int(os.getenv("MAX_ALERTS_PER_RUN", "0")),
     )
     bootstrap_max = max(
-        1,
+        0,
         int(os.getenv("BOOTSTRAP_MAX_ALERTS", "3" if only_olx else "5")),
     )
     max_ai_evals = max(
-        1,
-        int(os.getenv("MAX_AI_EVALS_PER_RUN", "10" if only_olx else "18")),
+        0,
+        int(os.getenv("MAX_AI_EVALS_PER_RUN", "0")),
     )
     bootstrap_max_ai_evals = max(
-        1,
+        0,
         int(os.getenv("BOOTSTRAP_MAX_AI_EVALS", "8" if only_olx else "12")),
     )
     time_budget = max(
-        15.0,
-        float(os.getenv("SCAN_TIME_BUDGET_SECONDS", "45" if only_olx else "90")),
+        30.0,
+        float(os.getenv("SCAN_TIME_BUDGET_SECONDS", "150" if only_olx else "240")),
     )
     default_state = DEFAULT_OLX_LOCAL_STATE_PATH if only_olx else DEFAULT_STATE_PATH
     state_file = (

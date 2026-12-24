@@ -48,20 +48,38 @@ class TelegramRadarBot:
         if not target:
             print("[Telegram] TELEGRAM_CHAT_ID ainda nao definido. Mande /start ao bot.", flush=True)
             return False
+        payload = {
+            "chat_id": target,
+            "text": text,
+            "parse_mode": "HTML",
+            "disable_web_page_preview": disable_preview,
+        }
         async with httpx.AsyncClient(timeout=15.0) as client:
-            resp = await client.post(
-                f"{self.base_url}/sendMessage",
-                json={
-                    "chat_id": target,
-                    "text": text,
-                    "parse_mode": "HTML",
-                    "disable_web_page_preview": disable_preview,
-                },
-            )
-            if resp.status_code != 200:
+            for attempt in range(2):
+                resp = await client.post(
+                    f"{self.base_url}/sendMessage",
+                    json=payload,
+                )
+                if resp.status_code == 200:
+                    return True
+                if resp.status_code == 429 and attempt == 0:
+                    retry_after = 3.0
+                    try:
+                        data = resp.json()
+                        params = data.get("parameters") or {}
+                        if "retry_after" in params:
+                            retry_after = min(15.0, max(1.0, float(params["retry_after"])))
+                    except Exception:
+                        pass
+                    print(
+                        f"[Telegram] Rate limit (429), aguardando {retry_after + 0.5:.1f}s para reenviar...",
+                        flush=True,
+                    )
+                    await asyncio.sleep(retry_after + 0.5)
+                    continue
                 print(f"[Telegram] Erro ao enviar ({resp.status_code}): {resp.text}", flush=True)
                 return False
-            return True
+            return False
 
     async def process_pending_updates(self) -> int:
         """

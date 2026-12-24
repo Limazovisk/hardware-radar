@@ -395,7 +395,7 @@ async def fetch_olx_search(client: httpx.AsyncClient, url: str) -> list[RawOffer
     offers: list[RawOffer] = []
 
     cards = soup.select("section.olx-adcard")
-    for card in cards[:25]:
+    for card in cards:
         card_text = re.sub(r"\s+", " ", card.get_text(" ", strip=True))
         card_norm = normalize_text(card_text)
 
@@ -474,7 +474,7 @@ async def fetch_kabum_category(
     """
     api_url = (
         f"https://servicespub.prod.api.aws.grupokabum.com.br/catalog/v2/"
-        f"products-by-category/{category_slug}?page_number=1&page_size=20&sort=most_searched"
+        f"products-by-category/{category_slug}?page_number=1&page_size=30&sort=most_searched"
     )
     resp = await client.get(api_url, headers=BROWSER_HEADERS, timeout=10.0)
     resp.raise_for_status()
@@ -728,7 +728,7 @@ async def _fetch_single_source(
         elif src.kind == "olx":
             async with olx_sem:
                 items = await fetch_olx_search(client, src.target)
-                await asyncio.sleep(0.35)
+                await asyncio.sleep(2.0)
         elif src.kind == "kabum":
             items = await fetch_kabum_category(client, src.target)
         elif src.kind == "guerradigital":

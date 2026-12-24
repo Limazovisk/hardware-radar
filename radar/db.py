@@ -460,7 +460,7 @@ class RadarDB:
         }
         self._save()
 
-    def trim_seen(self, max_entries: int = 2000) -> int:
+    def trim_seen(self, max_entries: int = 5000) -> int:
         """Mantém o arquivo de estado enxuto preservando as ofertas mais recentes."""
         seen: dict[str, Any] = self._state["seen_offers"]
         if len(seen) <= max_entries:
