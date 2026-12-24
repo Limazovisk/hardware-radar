@@ -3682,6 +3682,15 @@
       "decision": "Categoria 'outro' fora das ativas",
       "notified": false,
       "created_at": "2026-12-24T20:51:03.440947+00:00"
+    },
+    "0dc36d5d609fa02c388eec03": {
+      "source": "@peperaiohardware",
+      "title": "🔥 Cupom Shopee",
+      "price": 20.0,
+      "url": "https://s.shopee.com.br/W9Fs3Z6NF",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T21:21:03.958305+00:00"
     }
   }
 }
