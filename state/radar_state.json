@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "next_watch_id": 1,
   "next_source_id": 27,
   "telegram_offset": 703627027,
@@ -168,34 +168,6 @@
       "id": 22,
       "kind": "kabum",
       "target": "computadores/monitores",
-      "enabled": true,
-      "created_at": "2026-12-24T06:21:02.170199+00:00"
-    },
-    {
-      "id": 23,
-      "kind": "guerradigital",
-      "target": "https://www.guerradigital.com.br/hardware/placa-de-video/",
-      "enabled": true,
-      "created_at": "2026-12-24T06:21:02.170199+00:00"
-    },
-    {
-      "id": 24,
-      "kind": "guerradigital",
-      "target": "https://www.guerradigital.com.br/hardware/memoria/",
-      "enabled": true,
-      "created_at": "2026-12-24T06:21:02.170199+00:00"
-    },
-    {
-      "id": 25,
-      "kind": "guerradigital",
-      "target": "https://www.guerradigital.com.br/hardware/placa-mae/",
-      "enabled": true,
-      "created_at": "2026-12-24T06:21:02.170199+00:00"
-    },
-    {
-      "id": 26,
-      "kind": "guerradigital",
-      "target": "https://www.guerradigital.com.br/hardware/fonte/",
       "enabled": true,
       "created_at": "2026-12-24T06:21:02.170199+00:00"
     }
@@ -1289,6 +1261,744 @@
       "decision": "Descartado no pre-filtro local",
       "notified": false,
       "created_at": "2026-12-24T06:21:25.747049+00:00"
+    },
+    "886815dcc9e08547c53b2ad1": {
+      "source": "KaBuM! (Direto)",
+      "title": "Monitor Gamer Curvo AOC Agon 34\", Ultrawide, WQHD, 180Hz, U34G4C",
+      "price": 1899.99,
+      "url": "https://www.kabum.com.br/produto/909137",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T07:21:29.881764+00:00"
+    },
+    "7e26aed8acf7a325b2257e5d": {
+      "source": "@meupcnet",
+      "title": "Fonte Gamemax GP750",
+      "price": 229.0,
+      "url": "https://meupc.net/link/Amazon/Q5P5BP?utm_source=bot_telegram",
+      "decision": "Aprovado (fonte, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T07:22:02.002302+00:00"
+    },
+    "2e0ce50780fbaf8912e2c858": {
+      "source": "KaBuM! (Direto)",
+      "title": "Monitor Gamer Curvo Husky Boreal 34 WQHD Ultrawide 200Hz 1ms HMG00234PT",
+      "price": 1549.99,
+      "url": "https://www.kabum.com.br/produto/871300",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T07:22:07.216259+00:00"
+    },
+    "39f428af14aa0850b0eef97e": {
+      "source": "KaBuM! (Direto)",
+      "title": "Monitor Gamer Curvo AOC 32\", QHD, 180Hz, 0.5ms, Fast VA, CQ32G4E",
+      "price": 1299.99,
+      "url": "https://www.kabum.com.br/produto/909133",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T07:22:09.363652+00:00"
+    },
+    "0c68a1e23809e9493c9dcf41": {
+      "source": "KaBuM! (Direto)",
+      "title": "Monitor Gamer AOC 24.5\" Full HD 310Hz 0.3ms Fast IPS 25G4S/P",
+      "price": 1199.99,
+      "url": "https://www.kabum.com.br/produto/909134",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T07:22:14.775337+00:00"
+    },
+    "69250ad05fb1042a307f4f40": {
+      "source": "@promobit",
+      "title": "Kit 3 Ventoinha Cooler Fan ARGB Estilo Ring Anel 120mm Gabinete PC",
+      "price": 55.0,
+      "url": "https://s.shopee.com.br/6L70c3aAyU",
+      "decision": "Aprovado (gabinete, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T07:22:16.757509+00:00"
+    },
+    "b10beff66cf6038e2dc29abb": {
+      "source": "@mw_informatica",
+      "title": "https://s.click.aliexpress.com/e/_Dd0hdYJ",
+      "price": null,
+      "url": "https://s.click.aliexpress.com/e/_Dd0hdYJ",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T07:22:17.160798+00:00"
+    },
+    "018669ff81d482fbbc0808ee": {
+      "source": "@escolhasegura",
+      "title": "⚫️ Smartphone Motorola Edge 60 PRO 5G - 256GB 12GB RAM+12GB Ram Boost Tela Quad-Curve moto AI 50MP Sony Camera ultrarresistencia militar IP68 + IP69 - Azul Marinho",
+      "price": 2698.0,
+      "url": "https://link.amazon/B001mAhBy",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T07:22:17.163666+00:00"
+    },
+    "4975103241d17a2bab895054": {
+      "source": "@promobit",
+      "title": "Monitor Gamer LG 25G523B-B.AWZM 25 Full HD Preto UltraGear Bivolt",
+      "price": 606.0,
+      "url": "https://s.shopee.com.br/6Amcon1SpV",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T07:22:18.536748+00:00"
+    },
+    "8f04ed3dcf229d7d393f6e3c": {
+      "source": "@mw_informatica",
+      "title": "Placa de Video RX 6600M 8GB GDDR5",
+      "price": 766.3,
+      "url": "https://t.me/mw_informatica/234",
+      "decision": "Aprovado (gpu, usado_bom)",
+      "notified": true,
+      "created_at": "2026-12-24T07:22:23.946740+00:00"
+    },
+    "80c64b073bb3ec5cc6a8c71b": {
+      "source": "@meupcnet",
+      "title": "Placa-mãe Asus Z790 TUF Gaming Plus WiFi",
+      "price": 1699.0,
+      "url": "https://meupc.net/link/Amazon/tn2ad4?utm_source=bot_telegram",
+      "decision": "Aprovado (mobo, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T07:22:29.760594+00:00"
+    },
+    "e68732733fb3adad872cb1f0": {
+      "source": "@escolhasegura",
+      "title": "🤑 _BARATO DO DIA!_",
+      "price": 3188.17,
+      "url": "https://escolha.cc/y9dM0w",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T07:22:30.164096+00:00"
+    },
+    "572fc0d2b2d25d02bf9bd634": {
+      "source": "@promobit",
+      "title": "Monitor Gamer MSI Mag 25\" Full Hd 200Hz 0.5ms Rapid IPS",
+      "price": 623.0,
+      "url": "https://s.shopee.com.br/4qICw5Psph",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T07:22:31.612173+00:00"
+    },
+    "667367c86a02a1fa69b93069": {
+      "source": "@mw_informatica",
+      "title": "https://s.click.aliexpress.com/e/_DlGCKQX",
+      "price": null,
+      "url": "https://s.click.aliexpress.com/e/_DlGCKQX",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T07:22:32.015734+00:00"
+    },
+    "7d2b29a13634429b64902eab": {
+      "source": "@meupcnet",
+      "title": "Placa-mãe Gigabyte B650M D3HP",
+      "price": 649.99,
+      "url": "https://meupc.net/link/Terabyte/wIv58e?utm_source=bot_telegram",
+      "decision": "Aprovado (mobo, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T07:22:33.480277+00:00"
+    },
+    "60c69de989c57d59d1b4b6d6": {
+      "source": "@escolhasegura",
+      "title": "⚫️ Philco P43vik Roku FHD",
+      "price": 1450.0,
+      "url": "https://escolha.cc/1aeBHT",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T07:22:33.883889+00:00"
+    },
+    "24d413ddd0658d40e07a8d04": {
+      "source": "@promobit",
+      "title": "🚨 Novo Cupom KABUM",
+      "price": null,
+      "url": "http://nerdofertas.com/",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T07:22:33.886891+00:00"
+    },
+    "f595aa14de020796aa827be3": {
+      "source": "@mw_informatica",
+      "title": "Placa de vídeo RX 6600XT JIESHUO 8GB",
+      "price": 1262.03,
+      "url": "https://t.me/mw_informatica/232",
+      "decision": "Aprovado (gpu, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T07:22:38.415673+00:00"
+    },
+    "a524d63bf642879f57367f91": {
+      "source": "@meupcnet",
+      "title": "Cooler de processador Deepcool Spartacus 420",
+      "price": 899.99,
+      "url": "https://meupc.net/link/Terabyte/l8MT1k?utm_source=bot_telegram",
+      "decision": "Aprovado (gabinete, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T07:22:43.990944+00:00"
+    },
+    "78576b9c026fac9b1681f968": {
+      "source": "@escolhasegura",
+      "title": "⚫️ Moto G Max 256 GB",
+      "price": 1763.1,
+      "url": "https://escolha.cc/2O4HuH",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T07:22:44.394480+00:00"
+    },
+    "7504723bb7a773edcec26d10": {
+      "source": "@promobit",
+      "title": "Placa de Video Palit RTX 5070 INFINITY 3 NVIDIA GeForce, 12GB, GDDR7",
+      "price": 6159.99,
+      "url": "https://ofertou.ai/wbLQ-Kabum",
+      "decision": "Aprovado (gpu, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T07:22:49.619160+00:00"
+    },
+    "6d74a9412e535485f0c1f912": {
+      "source": "@mw_informatica",
+      "title": "https://s.click.aliexpress.com/e/_DeQDC31",
+      "price": null,
+      "url": "https://s.click.aliexpress.com/e/_DeQDC31",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T07:22:50.022637+00:00"
+    },
+    "19e671c4d24610c4bd51953e": {
+      "source": "@meupcnet",
+      "title": "Teclado Logitech G PRO X 60 Lightspeed RGB",
+      "price": 699.97,
+      "url": "https://meupc.net/link/Amazon/wLemzV?utm_source=bot_telegram",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T07:22:51.435410+00:00"
+    },
+    "e84ce986c76ccd9587ba30af": {
+      "source": "KaBuM! (Direto)",
+      "title": "Monitor Gamer ASUS ROG Strix 27\" QHD 180Hz XG27ACS",
+      "price": 1359.99,
+      "url": "https://www.kabum.com.br/produto/626864",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T07:22:53.113305+00:00"
+    },
+    "910ce74b0e48733f69f9b0bf": {
+      "source": "@escolhasegura",
+      "title": "⚫️ Philco P50vik Roku 4K",
+      "price": 2199.01,
+      "url": "https://escolha.cc/YYWRjC",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T07:22:53.516956+00:00"
+    },
+    "92998344cdfb445db59c44cd": {
+      "source": "@promobit",
+      "title": "➡️ Volante Logitech PRO WHEEL para Xbox Series X|S, Xbox One e PC 941-000193",
+      "price": 4979.0,
+      "url": "https://ofertou.ai/RWF6-Kabum",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T07:22:53.519919+00:00"
+    },
+    "d160c5b98beed980a7e110b4": {
+      "source": "@mw_informatica",
+      "title": "Placa de Vídeo GTX 1660 SUPER 6GB BILLION",
+      "price": 644.38,
+      "url": "https://t.me/mw_informatica/230",
+      "decision": "Aprovado (gpu, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T07:22:58.196518+00:00"
+    },
+    "ff95c3022e004afa80f36446": {
+      "source": "@meupcnet",
+      "title": "Monitor Acer Nitro KG270",
+      "price": 840.0,
+      "url": "https://meupc.net/link/Amazon/B5Ss5k?utm_source=bot_telegram",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T07:23:00.153790+00:00"
+    },
+    "f69208ef499b7c7c92eb8cfb": {
+      "source": "KaBuM! (Direto)",
+      "title": "Monitor Gamer ASUS ROG Strix 27 QHD 220Hz XG27ACSR",
+      "price": 1599.99,
+      "url": "https://www.kabum.com.br/produto/1017204",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T07:23:01.777029+00:00"
+    },
+    "a5835242ceceadf4a67954b5": {
+      "source": "@escolhasegura",
+      "title": "⚫️ Redmi Note 17 4G 256GB 8GB Ram",
+      "price": 1633.05,
+      "url": "https://escolha.cc/EeMVIw",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T07:23:02.180765+00:00"
+    },
+    "f377a831ad7427ac11b26c9c": {
+      "source": "@promobit",
+      "title": "➡️ Volante Logitech PRO WHEEL para PS5, PS4 e PC 941-000176",
+      "price": 5513.0,
+      "url": "https://ofertou.ai/clqi-Kabum",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T07:23:02.183817+00:00"
+    },
+    "f759431b59241be138e7415f": {
+      "source": "@mw_informatica",
+      "title": "https://s.click.aliexpress.com/e/_DFuOdLV",
+      "price": null,
+      "url": "https://s.click.aliexpress.com/e/_DFuOdLV",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T07:23:02.186113+00:00"
+    },
+    "fd644ee3e61829377770033f": {
+      "source": "@meupcnet",
+      "title": "Armazenamento - SanDisk 320 1TB [35% OFF]",
+      "price": 1099.99,
+      "url": "https://meupc.net/link/Amazon/oPEpqj?utm_source=bot_telegram",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T07:23:02.188194+00:00"
+    },
+    "5da2297084ea9a6ee64d90f5": {
+      "source": "KaBuM! (Direto)",
+      "title": "Monitor Gamer Curvo ASUS TUF 34\" WQHD 250Hz VG34WQML5A",
+      "price": 1999.99,
+      "url": "https://www.kabum.com.br/produto/952751",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T07:23:06.122396+00:00"
+    },
+    "47b7e71dd382010915ab7417": {
+      "source": "@escolhasegura",
+      "title": "⚫️ Ar Condicionado Inverter Electrolux Maxcomfort 9000 BTU",
+      "price": 1660.98,
+      "url": "https://escolha.cc/IUqXnl",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T07:23:06.526294+00:00"
+    },
+    "d3cf535c2ef7946affb649c5": {
+      "source": "@promobit",
+      "title": "🚨 Novo Cupom KABUM",
+      "price": null,
+      "url": "http://nerdofertas.com/",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T07:23:06.531504+00:00"
+    },
+    "cab4337c74ceac7ae065b94d": {
+      "source": "@mw_informatica",
+      "title": "Placa de Vídeo RX 580 8GB GDDR5",
+      "price": 305.29,
+      "url": "https://t.me/mw_informatica/228",
+      "decision": "Aprovado (gpu, usado_bom)",
+      "notified": true,
+      "created_at": "2026-12-24T07:23:09.123829+00:00"
+    },
+    "ca88055009a80b0026a3adfc": {
+      "source": "@meupcnet",
+      "title": "Mouse Vinik Vertical Ortopédico Power Fit",
+      "price": 49.69,
+      "url": "https://meupc.net/link/Amazon/BoVlsI?utm_source=bot_telegram",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T07:23:13.433100+00:00"
+    },
+    "7e6305a585041499f5247311": {
+      "source": "KaBuM! (Direto)",
+      "title": "Monitor Gamer ASUS TUF 23.8\", Full HD, 260Hz, 0.3ms, Fast IPS, VG249QM5F",
+      "price": 839.99,
+      "url": "https://www.kabum.com.br/produto/1017201",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T07:23:15.171875+00:00"
+    },
+    "f501f79635dfd19954aa3f6b": {
+      "source": "@escolhasegura",
+      "title": "⚫️ Soundbar Samsung B450F",
+      "price": 928.67,
+      "url": "https://escolha.cc/MZjCqb",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T07:23:15.576136+00:00"
+    },
+    "aea562537999f0f74e5f6d48": {
+      "source": "@promobit",
+      "title": "➡️ Placa de Vídeo MSI RTX 5060 Shadow 2X OC NVIDIA GeForce, 8GB, GDDR7, 128-bit 912-V537-038",
+      "price": 3404.0,
+      "url": "https://s.shopee.com.br/1BOsHvHOvB",
+      "decision": "Descartado: qualidade 'comum_ou_ruim'",
+      "notified": false,
+      "created_at": "2026-12-24T07:23:15.752639+00:00"
+    },
+    "3753ddafc9e3f230dc9fea77": {
+      "source": "@mw_informatica",
+      "title": "https://s.click.aliexpress.com/e/_DBAX8s7",
+      "price": null,
+      "url": "https://s.click.aliexpress.com/e/_DBAX8s7",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T07:23:15.755552+00:00"
+    },
+    "806e39f2afb4896bfee7883d": {
+      "source": "@meupcnet",
+      "title": "Mousepad - Multilaser Warrior Cronos RGB [38% OFF]",
+      "price": 49.99,
+      "url": "https://meupc.net/link/Kabum/mk54pj?utm_source=bot_telegram",
+      "decision": "Categoria 'outro' fora das ativas",
+      "notified": false,
+      "created_at": "2026-12-24T07:23:15.936138+00:00"
+    },
+    "d3ac2511704a030f43e231c3": {
+      "source": "KaBuM! (Direto)",
+      "title": "Monitor Gamer ASUS TUF Gaming 27 Pol Full HD Fast IPS 260Hz 0.3ms VG279QM5F",
+      "price": 999.99,
+      "url": "https://www.kabum.com.br/produto/1017202",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T07:23:18.784033+00:00"
+    },
+    "6a463aef23196ce7805cb96d": {
+      "source": "@escolhasegura",
+      "title": "⚫️ ASUS VivoBook Go 15 Ryzen 5 7520U 256GB 8GB",
+      "price": 3001.05,
+      "url": "https://escolha.cc/BSSMw7",
+      "decision": "Categoria 'outro' fora das ativas",
+      "notified": false,
+      "created_at": "2026-12-24T07:23:19.375553+00:00"
+    },
+    "d344729d4a85383ba8ac6b34": {
+      "source": "@promobit",
+      "title": "Water Cooler Gigabyte Eagle 360 ARGB 360MM Preto",
+      "price": 285.0,
+      "url": "https://s.shopee.com.br/7fawIkKuoQ",
+      "decision": "Aprovado (gabinete, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T07:23:20.910663+00:00"
+    },
+    "ce82aa2b44528f9099921b19": {
+      "source": "@mw_informatica",
+      "title": "https://youtu.be/GH55AWU6N3Q",
+      "price": null,
+      "url": "https://t.me/mw_informatica/226",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T07:23:21.314437+00:00"
+    },
+    "cff9bb7eca92d2b3638d4d51": {
+      "source": "@meupcnet",
+      "title": "Monitor LG UltraGear 27G411B",
+      "price": 744.18,
+      "url": "https://meupc.net/link/Amazon/rV10h5?utm_source=bot_telegram",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T07:23:23.419132+00:00"
+    },
+    "45ecaf4bce7f0e332c22ffea": {
+      "source": "KaBuM! (Direto)",
+      "title": "Monitor Gamer ASUS TUF 27\", QHD, 255Hz, 0.3ms, Fast IPS - VG27AQME5F",
+      "price": 1349.99,
+      "url": "https://www.kabum.com.br/produto/1017203",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T07:23:25.444584+00:00"
+    },
+    "4a7387ac687082e3d2bb2806": {
+      "source": "@escolhasegura",
+      "title": "🤑 _BARATO DO DIA!_",
+      "price": 3799.05,
+      "url": "https://escolha.cc/IN9G0H",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T07:23:25.848419+00:00"
+    },
+    "bd117ebc4494355abe4a4816": {
+      "source": "@promobit",
+      "title": "Air Cooler MACH1 BOREAL Digital ARGB 120mm Preto",
+      "price": 107.0,
+      "url": "https://s.shopee.com.br/gRBOMCuPR",
+      "decision": "Aprovado (gabinete, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T07:23:28.580296+00:00"
+    },
+    "61c1a7a3e1c7724dec85e0d1": {
+      "source": "@mw_informatica",
+      "title": "https://youtu.be/d2Mw0_NERb0",
+      "price": null,
+      "url": "https://t.me/mw_informatica/225",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T07:23:28.984075+00:00"
+    },
+    "84d8f658c830cd3159baca51": {
+      "source": "@meupcnet",
+      "title": "Mousepad - Checkpoint MP-100 Rainbow 6 Siege Stylish Design [58% OFF]",
+      "price": 49.99,
+      "url": "https://meupc.net/link/Kabum/ttFw23?utm_source=bot_telegram",
+      "decision": "Categoria 'outro' fora das ativas",
+      "notified": false,
+      "created_at": "2026-12-24T07:23:29.176006+00:00"
+    },
+    "51ac44ffe4cfd7bd5b1f47e8": {
+      "source": "KaBuM! (Direto)",
+      "title": "Mouse Gamer sem Fio Attack Shark X6 Ultraleve Preto",
+      "price": 209.99,
+      "url": "https://www.kabum.com.br/produto/904354",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T07:23:30.471516+00:00"
+    },
+    "5a2d06d470065066e40e014b": {
+      "source": "@escolhasegura",
+      "title": "⚫️ Philco PAF15C Fritadeira Air Fryer Oven 15 Litros Revestimento Redstone Porta Removível Luz Interna 10 Funções Preta",
+      "price": 449.0,
+      "url": "https://escolha.cc/fe9cUp",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T07:23:30.875525+00:00"
+    },
+    "803d953a7ae4d9e370cb2b94": {
+      "source": "@promobit",
+      "title": "Teclado Magnético Akko Tac75 He Preto",
+      "price": 205.0,
+      "url": "https://a.aliexpress.com/_c4eMj7ih",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T07:24:01.265454+00:00"
+    },
+    "ceb8b99f1eae35e2939169ab": {
+      "source": "@mw_informatica",
+      "title": "Fone de ouvido sem fio gamer Lenovo XT81",
+      "price": 59.12,
+      "url": "https://t.me/mw_informatica/224",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T07:24:04.502841+00:00"
+    },
+    "674ef2b36b1620998b00ea5f": {
+      "source": "@meupcnet",
+      "title": "Placa-mãe ASRock B760M-H2",
+      "price": 679.0,
+      "url": "https://meupc.net/link/Amazon/rsLKRs?utm_source=bot_telegram",
+      "decision": "Aprovado (mobo, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T07:24:08.245953+00:00"
+    },
+    "42806fe6b4c96e10d4c99370": {
+      "source": "KaBuM! (Direto)",
+      "title": "Mousepad Gamer Rise Mode RGB, Estendido (900x300mm), Preto - RM-MP-07-RGB",
+      "price": 39.99,
+      "url": "https://www.kabum.com.br/produto/103960",
+      "decision": "Categoria 'outro' fora das ativas",
+      "notified": false,
+      "created_at": "2026-12-24T07:24:08.842777+00:00"
+    },
+    "e719a79329c3e4c62e3d8378": {
+      "source": "@escolhasegura",
+      "title": "⚫️ Air Fryer Philco 9l 2000w Cesto Quadrado Gold Paf90b Cor Preto",
+      "price": 350.55,
+      "url": "https://escolha.cc/xkrPQv",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T07:24:08.846114+00:00"
+    },
+    "e43ff7feaf3ae633979b6244": {
+      "source": "@promobit",
+      "title": "Memória RAM CUSU DDR4 3200mhz XMP 1.35v",
+      "price": 316.0,
+      "url": "https://a.aliexpress.com/_c3emLbqd",
+      "decision": "Aprovado (ram, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T07:24:10.412324+00:00"
+    },
+    "a6a5327b06b23ad400b90845": {
+      "source": "@mw_informatica",
+      "title": "https://s.click.aliexpress.com/e/_De65cWn",
+      "price": null,
+      "url": "https://s.click.aliexpress.com/e/_De65cWn",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T07:24:10.815943+00:00"
+    },
+    "ca4256c8c8c71c0b86866534": {
+      "source": "@meupcnet",
+      "title": "Placa-mãe Asus B650M-AYW",
+      "price": 649.0,
+      "url": "https://meupc.net/link/Amazon/DJsY7F?utm_source=bot_telegram",
+      "decision": "Aprovado (mobo, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T07:24:13.805280+00:00"
+    },
+    "50b3af96758821e6c58180cc": {
+      "source": "KaBuM! (Direto)",
+      "title": "Suporte de Mesa Articulado para 2 Monitores de 17\" a 32\" Ergofirst, Ajuste com Pistão a Gás, Preto - G16-C024",
+      "price": 154.99,
+      "url": "https://www.kabum.com.br/produto/905108",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T07:24:14.209978+00:00"
+    },
+    "c71c447a7e60b4941afd67e3": {
+      "source": "@escolhasegura",
+      "title": "⚫️ Redmi Note 17 4G 256GB 4GB Ram",
+      "price": 1633.05,
+      "url": "https://escolha.cc/PLKrin",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T07:24:14.213397+00:00"
+    },
+    "4de2a9e26ee03ba3b3864c14": {
+      "source": "@promobit",
+      "title": "Kit 5 Fans ARGB 120mm Gabinete Gamer 5V 3 Pinos",
+      "price": 99.0,
+      "url": "https://s.shopee.com.br/W7Qf88w3Y",
+      "decision": "Aprovado (gabinete, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T07:24:16.282534+00:00"
+    },
+    "97b0f65d5f436e5e5507dffd": {
+      "source": "@mw_informatica",
+      "title": "Water Cooler Kllisre 120mm",
+      "price": 184.5,
+      "url": "https://t.me/mw_informatica/222",
+      "decision": "Aprovado (gabinete, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T07:24:19.525954+00:00"
+    },
+    "56a2fa6aa08951d6e71f73de": {
+      "source": "@meupcnet",
+      "title": "Mouse Pichau Star Sprint",
+      "price": 54.99,
+      "url": "https://meupc.net/link/Pichau/tlPZry?utm_source=bot_telegram",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T07:24:23.431921+00:00"
+    },
+    "84f26121a6350b1865563abe": {
+      "source": "KaBuM! (Direto)",
+      "title": "Mouse com fio USB Logitech M90",
+      "price": 32.99,
+      "url": "https://www.kabum.com.br/produto/49461",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T07:24:26.533619+00:00"
+    },
+    "0bdb0855b6a873fcb926cec1": {
+      "source": "@escolhasegura",
+      "title": "🤑 _BARATO DO DIA!_",
+      "price": 4299.9,
+      "url": "https://escolha.cc/TSYOfF",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T07:24:26.937574+00:00"
+    },
+    "677617cb1503afeb91b27e91": {
+      "source": "@promobit",
+      "title": "Monitor Gamer MSI MAG 25\" 200Hz 0.5ms Rapid IPS MAG 255F E20",
+      "price": 623.0,
+      "url": "https://s.shopee.com.br/4qICw5Psph",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T07:24:28.674809+00:00"
+    },
+    "49ad2e6b010f78d12fe445eb": {
+      "source": "@mw_informatica",
+      "title": "https://s.click.aliexpress.com/e/_Dm2ncMF",
+      "price": null,
+      "url": "https://s.click.aliexpress.com/e/_Dm2ncMF",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T07:24:29.078655+00:00"
+    },
+    "0c8732c5824f0ebc26bec9b3": {
+      "source": "@meupcnet",
+      "title": "Mouse Pichau Starlight",
+      "price": 39.99,
+      "url": "https://meupc.net/link/Pichau/2jBXJe?utm_source=bot_telegram",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T07:24:30.625996+00:00"
+    },
+    "fa52067ce052955fcfb5b3bb": {
+      "source": "KaBuM! (Direto)",
+      "title": "Teclado Mecânico Gamer Husky Anchorage Full Size, RGB, Switch Gateron EF Red, ABNT2, Preto - HTG200PTVR",
+      "price": 219.99,
+      "url": "https://www.kabum.com.br/produto/538689",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T07:24:32.807879+00:00"
+    },
+    "5e8ced2dfde2d72df29649f4": {
+      "source": "@escolhasegura",
+      "title": "⚫️ Colchão BF Colchões Ortopédico Espuma D33 Solteiro",
+      "price": 629.0,
+      "url": "https://escolha.cc/P7GRu1",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T07:24:33.212052+00:00"
+    },
+    "74ab73277b9fee443078cc06": {
+      "source": "@promobit",
+      "title": "Kit 3 Ventoinha Cooler Fan ARGB Estilo Ring Anel 120mm Gabinete PC Gamer",
+      "price": 55.0,
+      "url": "https://s.shopee.com.br/6L70c3aAyU",
+      "decision": "Aprovado (gabinete, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T07:24:34.624436+00:00"
+    },
+    "e1c3c47278b59aa0bb48c7de": {
+      "source": "@mw_informatica",
+      "title": "Oneodio A10 Híbrido, Bluetooth, Sem fio, A tecnologia de cancelamento de ruído avançado bloqueia até 95% dos ruídos de frequência de baixo e médio alcance. Ideal para viagens de av",
+      "price": null,
+      "url": "https://t.me/mw_informatica/220",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T07:24:35.028195+00:00"
+    },
+    "b793fd94a43e4d5ae98770a9": {
+      "source": "@meupcnet",
+      "title": "Monitor AOC Agon Quad 32",
+      "price": 989.9,
+      "url": "https://meupc.net/link/Amazon/qxFq9g?utm_source=bot_telegram",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T07:24:37.965396+00:00"
+    },
+    "1c3ed648156e1dcc6266583d": {
+      "source": "KaBuM! (Direto)",
+      "title": "Mouse Gamer Sem Fio Logitech G305 LIGHTSPEED, 12000 DPI, Preto",
+      "price": 170.99,
+      "url": "https://www.kabum.com.br/produto/97092",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T07:24:40.917926+00:00"
+    },
+    "cb40808d46aa6ed0ce429550": {
+      "source": "@escolhasegura",
+      "title": "Novos cupons no Mercado Livre!",
+      "price": 500.0,
+      "url": "https://meli.la/1UwrFic",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T07:24:41.322011+00:00"
+    },
+    "290c21e0e6fd8598f6195d8c": {
+      "source": "@promobit",
+      "title": "Placa Mãe ASUS B650M-AYW Wi-Fi, AM5, mATX, DDR5",
+      "price": 674.0,
+      "url": "https://s.shopee.com.br/1W0UxXwLI3",
+      "decision": "Aprovado (mobo, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T07:25:00.992543+00:00"
+    },
+    "cbe2840941c50032aa5fe50a": {
+      "source": "@mw_informatica",
+      "title": "https://s.click.aliexpress.com/e/_Dn18xnl",
+      "price": null,
+      "url": "https://s.click.aliexpress.com/e/_Dn18xnl",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T07:25:01.396569+00:00"
     }
   }
 }
