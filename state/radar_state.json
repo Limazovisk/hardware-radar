@@ -2404,6 +2404,330 @@
       "decision": "Aprovado (mobo, novo)",
       "notified": true,
       "created_at": "2026-12-24T08:28:04.124208+00:00"
+    },
+    "c86e5e701817fd2c599f1af7": {
+      "source": "KaBuM! (Direto)",
+      "title": "Fonte ATX SQUAD Anchor 600W, Bivolt Manual, Ventoinha 120mm, Com Cabo, Preto - SFN600",
+      "price": 139.99,
+      "url": "https://www.kabum.com.br/produto/1056527",
+      "decision": "Descartado: qualidade 'comum_ou_ruim'",
+      "notified": false,
+      "created_at": "2026-12-24T08:41:05.281809+00:00"
+    },
+    "6351c10f4324fdf9629dfe64": {
+      "source": "KaBuM! (Direto)",
+      "title": "Fonte MSI MAG GN65A, 650W, 80 Plus Gold",
+      "price": 369.99,
+      "url": "https://www.kabum.com.br/produto/1051920",
+      "decision": "Aprovado (fonte, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T08:41:09.499839+00:00"
+    },
+    "9a181ca37a845c9043a9c505": {
+      "source": "KaBuM! (Direto)",
+      "title": "Placa-Mãe MSI B550M Gaming Plus WiFi6E",
+      "price": 699.99,
+      "url": "https://www.kabum.com.br/produto/1047423",
+      "decision": "Aprovado (mobo, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T08:41:15.913605+00:00"
+    },
+    "d9414d0a39e04a61b3307048": {
+      "source": "KaBuM! (Direto)",
+      "title": "SSD Kingston A400, 960GB, 2.5\", SATA III",
+      "price": 1049.99,
+      "url": "https://www.kabum.com.br/produto/95217",
+      "decision": "Aprovado (ssd, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T08:41:18.023079+00:00"
+    },
+    "94b69c4ac2f3b6c00e1035b9": {
+      "source": "KaBuM! (Direto)",
+      "title": "SSD ADATA Legend 710, 256GB, M.2 2280, PCIe 3.0, NVMe",
+      "price": 529.99,
+      "url": "https://www.kabum.com.br/produto/593419",
+      "decision": "Aprovado (ssd, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T08:41:24.238379+00:00"
+    },
+    "72f6144e13473cda6b67c551": {
+      "source": "KaBuM! (Direto)",
+      "title": "SSD Husky ThunderBoost, 512GB, M.2 2280, PCIe 3.0 x4, NVMe",
+      "price": 699.99,
+      "url": "https://www.kabum.com.br/produto/626785",
+      "decision": "Aprovado (ssd, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T08:41:26.729859+00:00"
+    },
+    "e9a46e09239d1fe8187ae487": {
+      "source": "KaBuM! (Direto)",
+      "title": "SSD Rise Mode Gamer Line, 240GB, 2.5",
+      "price": 239.99,
+      "url": "https://www.kabum.com.br/produto/105105",
+      "decision": "Aprovado (ssd, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T08:41:28.548049+00:00"
+    },
+    "acddd9acde133b64e8537552": {
+      "source": "KaBuM! (Direto)",
+      "title": "Memória PCYes 8GB, DDR3, 1600MHz, UDIMM - PM081600D3",
+      "price": 119.99,
+      "url": "https://www.kabum.com.br/produto/1068067",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T08:41:28.951880+00:00"
+    },
+    "6d35bba5b26268fe7eda7253": {
+      "source": "KaBuM! (Direto)",
+      "title": "Memória RAM para Notebook Rise Mode Value Series, 4GB, 1600MHz, DDR3, CL11 - RM-D3-4G1600NL",
+      "price": 49.99,
+      "url": "https://www.kabum.com.br/produto/466802",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T08:41:28.955393+00:00"
+    },
+    "ba6be4bb6aaa9d020aac0d82": {
+      "source": "KaBuM! (Direto)",
+      "title": "Memória RAM Corsair Vengeance LPX 16GB 3000Mhz DDR4 C16 Black - CMK16GX4M1D3000C16",
+      "price": 999.99,
+      "url": "https://www.kabum.com.br/produto/110765",
+      "decision": "Descartado: qualidade 'comum_ou_ruim'",
+      "notified": false,
+      "created_at": "2026-12-24T08:41:29.145884+00:00"
+    },
+    "fe16d6d89a2681fc18e2360e": {
+      "source": "KaBuM! (Direto)",
+      "title": "Memória RAM Kingston Fury Beast, 8GB, 3200MHz, DDR4, CL16, Preto - KF432C16BB/8",
+      "price": 669.99,
+      "url": "https://www.kabum.com.br/produto/172365",
+      "decision": "Descartado: qualidade 'comum_ou_ruim'",
+      "notified": false,
+      "created_at": "2026-12-24T08:41:29.335103+00:00"
+    },
+    "21fdbc0450b17d9955dda5ab": {
+      "source": "KaBuM! (Direto)",
+      "title": "Memória XPG Spectrix D35G, 8GB, RGB, DDR4, 3200 Mhz, CL16, Preto - AX4U32008G16A-SBKD35G",
+      "price": 588.99,
+      "url": "https://www.kabum.com.br/produto/943844",
+      "decision": "Descartado: qualidade 'comum_ou_ruim'",
+      "notified": false,
+      "created_at": "2026-12-24T08:41:29.521706+00:00"
+    },
+    "f8583897c622c0bae486ebcf": {
+      "source": "KaBuM! (Direto)",
+      "title": "Processador Intel Core i5-12600KF",
+      "price": 979.99,
+      "url": "https://www.kabum.com.br/produto/241047",
+      "decision": "Aprovado (cpu, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T08:41:35.343227+00:00"
+    },
+    "1bc495c1e0c7bddbea850743": {
+      "source": "KaBuM! (Direto)",
+      "title": "Processador Intel Core i7-12700KF, LGA 1700",
+      "price": 1399.99,
+      "url": "https://www.kabum.com.br/produto/241049",
+      "decision": "Aprovado (cpu, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T08:41:41.627676+00:00"
+    },
+    "97dd649ae424c211e0ee8de4": {
+      "source": "KaBuM! (Direto)",
+      "title": "Processador Intel Core i5-14400F",
+      "price": 1199.99,
+      "url": "https://www.kabum.com.br/produto/904658",
+      "decision": "Aprovado (cpu, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T08:41:46.951065+00:00"
+    },
+    "129721083670ba65717421c1": {
+      "source": "KaBuM! (Direto)",
+      "title": "Processador Intel Core i7-12700K LGA 1700",
+      "price": 1499.99,
+      "url": "https://www.kabum.com.br/produto/241048",
+      "decision": "Aprovado (cpu, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T08:41:48.915576+00:00"
+    },
+    "558e267b68141bd8bc613acf": {
+      "source": "KaBuM! (Direto)",
+      "title": "Processador Intel Core i7-14700F LGA 1700",
+      "price": 1999.99,
+      "url": "https://www.kabum.com.br/produto/904660",
+      "decision": "Aprovado (cpu, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T08:41:50.852541+00:00"
+    },
+    "2333937d61798ae15900a4e2": {
+      "source": "KaBuM! (Direto)",
+      "title": "Processador Intel Core Ultra 5 245K, LGA 1851",
+      "price": 999.99,
+      "url": "https://www.kabum.com.br/produto/645180",
+      "decision": "Aprovado (cpu, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T08:41:53.087792+00:00"
+    },
+    "4acf2ef51d6a5450cfd82211": {
+      "source": "KaBuM! (Direto)",
+      "title": "Processador AMD Ryzen 5 7600X3D",
+      "price": 1599.99,
+      "url": "https://www.kabum.com.br/produto/1048336",
+      "decision": "Aprovado (cpu, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T08:41:55.928515+00:00"
+    },
+    "8dca721cfa423d1c7c6f6c4e": {
+      "source": "KaBuM! (Direto)",
+      "title": "Processador Intel Core Ultra 5 225F",
+      "price": 699.99,
+      "url": "https://www.kabum.com.br/produto/697000",
+      "decision": "Aprovado (cpu, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T08:41:58.584624+00:00"
+    },
+    "9098a068368c3fc52ae71b67": {
+      "source": "KaBuM! (Direto)",
+      "title": "Processador AMD Ryzen 5 7600X, AM5, 4.7GHz, Com Vídeo Integrado",
+      "price": 1299.99,
+      "url": "https://www.kabum.com.br/produto/378414",
+      "decision": "Aprovado (cpu, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T08:42:04.172592+00:00"
+    },
+    "a3aa8d3306e44fae2364e461": {
+      "source": "KaBuM! (Direto)",
+      "title": "Processador AMD Ryzen 7 5800XT, AM4, Sem Vídeo Integrado",
+      "price": 1699.99,
+      "url": "https://www.kabum.com.br/produto/938498",
+      "decision": "Aprovado (cpu, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T08:43:04.346608+00:00"
+    },
+    "597175fed46c6fd672523598": {
+      "source": "KaBuM! (Direto)",
+      "title": "Processador Intel Core Ultra 5 245KF",
+      "price": 999.99,
+      "url": "https://www.kabum.com.br/produto/645181",
+      "decision": "Aprovado (cpu, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T08:43:06.138113+00:00"
+    },
+    "c4c5fa5a7d2ba0470629fb16": {
+      "source": "KaBuM! (Direto)",
+      "title": "Processador AMD Ryzen 9 9900X",
+      "price": 2399.99,
+      "url": "https://www.kabum.com.br/produto/609952",
+      "decision": "Aprovado (cpu, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T08:43:10.173069+00:00"
+    },
+    "2cfde9aa3094afa8321abb52": {
+      "source": "KaBuM! (Direto)",
+      "title": "Processador AMD Ryzen 5 9600X",
+      "price": 1499.99,
+      "url": "https://www.kabum.com.br/produto/609956",
+      "decision": "Aprovado (cpu, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T08:43:11.907837+00:00"
+    },
+    "4f5e67c5606ecd91669275d0": {
+      "source": "KaBuM! (Direto)",
+      "title": "Processador Intel Core i3-14100",
+      "price": 799.99,
+      "url": "https://www.kabum.com.br/produto/904655",
+      "decision": "Aprovado (cpu, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T08:43:19.784129+00:00"
+    },
+    "f2c4eee80d88f4c59057e50c": {
+      "source": "KaBuM! (Direto)",
+      "title": "Processador Intel Core i5-12400F, 2.5GHz, LGA 1700",
+      "price": 899.99,
+      "url": "https://www.kabum.com.br/produto/283718",
+      "decision": "Aprovado (cpu, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T08:43:21.578233+00:00"
+    },
+    "213c453adb7a733c5ad1ee85": {
+      "source": "KaBuM! (Direto)",
+      "title": "Processador Intel Core i3-12100",
+      "price": 649.99,
+      "url": "https://www.kabum.com.br/produto/283715",
+      "decision": "Aprovado (cpu, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T08:44:27.454986+00:00"
+    },
+    "a796039cbe2f75098931ca04": {
+      "source": "KaBuM! (Direto)",
+      "title": "Processador Intel Core i5-14600K",
+      "price": 1299.99,
+      "url": "https://www.kabum.com.br/produto/497578",
+      "decision": "Aprovado (cpu, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T08:44:33.873871+00:00"
+    },
+    "52d648e6ed3250365035c3e3": {
+      "source": "KaBuM! (Direto)",
+      "title": "Processador AMD Ryzen 3 3200G, AM4, Video Integrado",
+      "price": 439.99,
+      "url": "https://www.kabum.com.br/produto/102248",
+      "decision": "Aprovado (cpu, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T08:44:35.723127+00:00"
+    },
+    "cbaed7bc7dbac339b7143a95": {
+      "source": "KaBuM! (Direto)",
+      "title": "Processador Intel Core i5-12400",
+      "price": 999.99,
+      "url": "https://www.kabum.com.br/produto/283713",
+      "decision": "Aprovado (cpu, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T08:44:40.972351+00:00"
+    },
+    "64bcec7d1f8ade0c36eb61b9": {
+      "source": "KaBuM! (Direto)",
+      "title": "Processador AMD Ryzen 7 7800X3D",
+      "price": 2149.99,
+      "url": "https://www.kabum.com.br/produto/426262",
+      "decision": "Aprovado (cpu, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T08:44:42.861886+00:00"
+    },
+    "97b8839343d67366313ecd33": {
+      "source": "KaBuM! (Direto)",
+      "title": "Processador AMD Ryzen 7 9800X3D",
+      "price": 2399.99,
+      "url": "https://www.kabum.com.br/produto/662405",
+      "decision": "Aprovado (cpu, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T08:44:48.586228+00:00"
+    },
+    "0504a0ef6b60e3ac5160fcc1": {
+      "source": "KaBuM! (Direto)",
+      "title": "Processador AMD Ryzen 7 5700X, 3.4GHz, AM4",
+      "price": 1399.99,
+      "url": "https://www.kabum.com.br/produto/320797",
+      "decision": "Aprovado (cpu, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T08:44:53.547499+00:00"
+    },
+    "8035ca8bcfe03797f939e367": {
+      "source": "KaBuM! (Direto)",
+      "title": "Processador AMD Ryzen 5 5500",
+      "price": 599.99,
+      "url": "https://www.kabum.com.br/produto/320799",
+      "decision": "Aprovado (cpu, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T08:45:00.425808+00:00"
+    },
+    "56da4c3d00193a9146f73c06": {
+      "source": "KaBuM! (Direto)",
+      "title": "Processador AMD Ryzen 7 5800X3D, AM4, Sem Vídeo Integrado",
+      "price": 2299.99,
+      "url": "https://www.kabum.com.br/produto/1053828",
+      "decision": "Aprovado (cpu, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T08:45:04.005626+00:00"
     }
   }
 }
