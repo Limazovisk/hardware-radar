@@ -2899,6 +2899,87 @@
       "decision": "Aprovado (cpu, novo)",
       "notified": true,
       "created_at": "2026-12-24T11:41:10.857595+00:00"
+    },
+    "979e48ec632898791c4be807": {
+      "source": "@promobit",
+      "title": "Placa de Vídeo Zotac Gaming RTX 5060 Twin Edge OC 8GB GDDR7",
+      "price": 3255.0,
+      "url": "https://ofertou.ai/pNTZ-Kabum",
+      "decision": "Duplicado de produto ja enviado (KaBuM! (Direto))",
+      "notified": false,
+      "created_at": "2026-12-24T12:06:09.139415+00:00"
+    },
+    "ffcf71a0f4adad90ff82311d": {
+      "source": "@iskandarsouza",
+      "title": "✨ Novo Cupom Mercado Livre ✨",
+      "price": 40.0,
+      "url": "https://meli.la/2iAPj1T",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T12:06:09.142340+00:00"
+    },
+    "1398bdf460899a4de6abf28e": {
+      "source": "@promocoesdehardware",
+      "title": "Placa de Vídeo Zotac Gaming RTX 5060 Twin Edge OC 8GB",
+      "price": 3255.0,
+      "url": "https://ofertou.ai/pNTZ-Kabum",
+      "decision": "Duplicado de produto ja enviado (KaBuM! (Direto))",
+      "notified": false,
+      "created_at": "2026-12-24T12:06:09.915235+00:00"
+    },
+    "0fe6c9e909a538dea3facf4b": {
+      "source": "@peperaiohardware",
+      "title": "🔥 Cupom Shopee",
+      "price": 25.0,
+      "url": "https://s.shopee.com.br/9ARDZyubQW",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T12:06:09.917594+00:00"
+    },
+    "6853f67e7bb70842632180a9": {
+      "source": "@guigapromos",
+      "title": "Bommmmm diaaaaaaa",
+      "price": null,
+      "url": "https://t.me/guigapromos/38464",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T12:06:09.919594+00:00"
+    },
+    "d90b1597df01f13ea636b65d": {
+      "source": "@peperaiohardware",
+      "title": "🔥 Cupom Mercado Livre",
+      "price": 40.0,
+      "url": "https://meli.la/1DAGM8y",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T12:06:09.921462+00:00"
+    },
+    "0f6a9ec5bec27702c3b18ed5": {
+      "source": "KaBuM! (Direto)",
+      "title": "Mouse Gamer Logitech G203 LIGHTSYNC RGB Preto",
+      "price": 119.99,
+      "url": "https://www.kabum.com.br/produto/112948",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T12:06:11.115809+00:00"
+    },
+    "c462dde931c629e18121ecdc": {
+      "source": "KaBuM! (Direto)",
+      "title": "SSD Husky ThunderBoost, 512GB, M.2 2280, PCIe 3.0 x4, NVMe, Leitura: 2200 MB/s, Gravação: 1600 MB/s, Preto - HSSD002512",
+      "price": 649.99,
+      "url": "https://www.kabum.com.br/produto/626785",
+      "decision": "Duplicado de oferta ja enviada (KaBuM! (Direto))",
+      "notified": false,
+      "created_at": "2026-12-24T12:06:11.525608+00:00"
+    },
+    "cd488ab11ae67cbfd2a5f76a": {
+      "source": "KaBuM! (Direto)",
+      "title": "Processador Intel Core Ultra 5 245KF",
+      "price": 799.99,
+      "url": "https://www.kabum.com.br/produto/645181",
+      "decision": "Aprovado (cpu, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T12:06:12.606754+00:00"
     }
   }
 }
