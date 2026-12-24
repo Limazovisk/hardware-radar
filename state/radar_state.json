@@ -3484,6 +3484,15 @@
       "decision": "Aprovado (cpu, novo)",
       "notified": true,
       "created_at": "2026-12-24T15:46:29.070952+00:00"
+    },
+    "f6dc8499c84c830624e5267f": {
+      "source": "KaBuM! (Direto)",
+      "title": "Headset Gamer Havit, Drivers 53mm,  Microfone Plugável, 3.5mm, PC, PS4, XBOX ONE, Preto - HV-H2002D",
+      "price": 199.99,
+      "url": "https://www.kabum.com.br/produto/102770",
+      "decision": "Duplicado de oferta ja enviada (KaBuM! (Direto))",
+      "notified": false,
+      "created_at": "2026-12-24T15:56:05.229135+00:00"
     }
   }
 }
