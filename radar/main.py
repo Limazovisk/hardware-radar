@@ -2,9 +2,11 @@ from __future__ import annotations
 
 import argparse
 import asyncio
+from datetime import datetime
 import html
 import os
 from pathlib import Path
+import sys
 import time
 
 from dotenv import load_dotenv
@@ -22,6 +24,28 @@ from .telegram_bot import TelegramRadarBot, fmt_brl
 
 DEFAULT_STATE_PATH = Path("state") / "radar_state.json"
 DEFAULT_OLX_LOCAL_STATE_PATH = Path("state") / "olx_local_state.json"
+HEADLESS_LOG_MAX_BYTES = 200_000
+
+
+def _configure_headless_logging(
+    project_root: Path, log_name: str = "olx_local.log"
+) -> None:
+    """
+    Quando executado via pythonw.exe (sem console, ex.: Agendador de Tarefas do Windows),
+    sys.stdout/sys.stderr são None. Redireciona para um log leve com rotação simples.
+    """
+    if sys.stdout is not None and sys.stderr is not None:
+        return
+    log_path = project_root / "state" / log_name
+    log_path.parent.mkdir(parents=True, exist_ok=True)
+    if log_path.exists() and log_path.stat().st_size > HEADLESS_LOG_MAX_BYTES:
+        log_path.write_text("", encoding="utf-8")
+    stream = open(log_path, "a", encoding="utf-8", buffering=1)
+    if sys.stdout is None:
+        sys.stdout = stream
+    if sys.stderr is None:
+        sys.stderr = stream
+    print(f"\n=== [{datetime.now().isoformat(timespec='seconds')}] Run iniciado ===", flush=True)
 
 
 def format_alert_message(
@@ -350,11 +374,26 @@ async def async_main(
             else os.getenv("POLL_INTERVAL_SECONDS", "180")
         ),
     )
-    max_alerts = max(1, int(os.getenv("MAX_ALERTS_PER_RUN", "10")))
-    bootstrap_max = max(1, int(os.getenv("BOOTSTRAP_MAX_ALERTS", "5")))
-    max_ai_evals = max(1, int(os.getenv("MAX_AI_EVALS_PER_RUN", "18")))
-    bootstrap_max_ai_evals = max(1, int(os.getenv("BOOTSTRAP_MAX_AI_EVALS", "12")))
-    time_budget = max(15.0, float(os.getenv("SCAN_TIME_BUDGET_SECONDS", "90")))
+    max_alerts = max(
+        1,
+        int(os.getenv("MAX_ALERTS_PER_RUN", "5" if only_olx else "10")),
+    )
+    bootstrap_max = max(
+        1,
+        int(os.getenv("BOOTSTRAP_MAX_ALERTS", "3" if only_olx else "5")),
+    )
+    max_ai_evals = max(
+        1,
+        int(os.getenv("MAX_AI_EVALS_PER_RUN", "10" if only_olx else "18")),
+    )
+    bootstrap_max_ai_evals = max(
+        1,
+        int(os.getenv("BOOTSTRAP_MAX_AI_EVALS", "8" if only_olx else "12")),
+    )
+    time_budget = max(
+        15.0,
+        float(os.getenv("SCAN_TIME_BUDGET_SECONDS", "45" if only_olx else "90")),
+    )
     default_state = DEFAULT_OLX_LOCAL_STATE_PATH if only_olx else DEFAULT_STATE_PATH
     state_file = (
         os.getenv("OLX_LOCAL_STATE_PATH", str(default_state))
@@ -377,11 +416,13 @@ async def async_main(
 
     async def safe_scan() -> str:
         async with scan_lock:
-            override = (
-                [s for s in db.list_sources(only_enabled=True) if s.kind == "olx"]
-                if only_olx
-                else None
-            )
+            if only_olx:
+                override = [s for s in db.list_sources(only_enabled=True) if s.kind == "olx"]
+            elif cloud_once:
+                # OLX bloqueia IPs de datacenter (403); fica a cargo do monitor local leve.
+                override = [s for s in db.list_sources(only_enabled=True) if s.kind != "olx"]
+            else:
+                override = None
             return await run_scan_once(
                 db,
                 ai_filter,
@@ -447,6 +488,9 @@ async def async_main(
 
 
 def main() -> None:
+    project_root = Path(__file__).resolve().parent.parent
+    _configure_headless_logging(project_root)
+
     parser = argparse.ArgumentParser(description="Radar Automático de Hardware")
     parser.add_argument(
         "--once",
