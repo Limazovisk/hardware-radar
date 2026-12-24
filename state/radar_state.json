@@ -3556,6 +3556,15 @@
       "decision": "Aprovado (cpu, novo)",
       "notified": true,
       "created_at": "2026-12-24T17:26:14.232795+00:00"
+    },
+    "612a712af54f9dbc87a8530d": {
+      "source": "@peperaiohardware",
+      "title": "Water Cooler Round5 Eurus Black, ARGB, 360mm, Preto",
+      "price": 193.0,
+      "url": "https://oferta.peperaio.com/000IMt1L-Terabyte",
+      "decision": "Duplicado de produto ja enviado (@iskandarsouza)",
+      "notified": false,
+      "created_at": "2026-12-24T17:46:08.961004+00:00"
     }
   }
 }
