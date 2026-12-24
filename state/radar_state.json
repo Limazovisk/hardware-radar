@@ -3367,6 +3367,15 @@
       "decision": "Descartado no pre-filtro local",
       "notified": false,
       "created_at": "2026-12-24T14:11:01.133801+00:00"
+    },
+    "f5dadc465e43f99aa7cfad31": {
+      "source": "@iskandarsouza",
+      "title": "Teclado Mecanico Gamer Freewolf F75 Tri-Mode 4000mAh",
+      "price": 229.0,
+      "url": "https://seuhardware.com/s/6GFXv1y",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T14:15:59.957491+00:00"
     }
   }
 }
