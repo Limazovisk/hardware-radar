@@ -37,8 +37,9 @@ Todas já vêm **ativadas por padrão** (condição `ambos`: novos e usados em b
    - Ele cria um repositório privado `hardware-radar` no seu GitHub, pede `GEMINI_API_KEY`, `TELEGRAM_BOT_TOKEN` e `TELEGRAM_CHAT_ID` com entrada oculta, salva como **GitHub Secrets** (nunca no código!) e já dispara a 1ª varredura.
    - Frequência padrão: **a cada 5 min** (em repositório público os minutos são gratuitos e ilimitados no GitHub Actions).
 
-## Opção 2: Tarefa Agendada Silenciosa no Windows só para OLX (Garantia)
+## Opção 2: Tarefa Agendada Silenciosa no Windows (OLX Garantia + gatilho da nuvem)
 Como a OLX bloqueia IPs de datacenter com `403` (inclusive em servidores de São Paulo como Vercel `gru1` e no GitHub Actions), a forma gratuita mais limpa é rodar **somente a OLX** em segundo plano via `pythonw.exe` (100% invisível, sem janela preta): roda por ~8–15 segundos a cada **5 minutos** e encerra (**0 MB RAM** no resto do tempo, **0% GPU**), sem conflitar com o GitHub Actions (`state/olx_local_state.json` isolado e logs em `state/olx_local.log`).
+- Quando o repositório remoto do GitHub (`origin`) está configurado e o `gh` CLI está autenticado, a tarefa também dispara silenciosamente o workflow na nuvem (`KaBuM!` + 10 canais) se não houver execução ativa ou recente (últimos 3,5 min), mantendo o `schedule` nativo do GitHub como backup quando o PC estiver desligado.
 
 - **Instalar e ativar:**
   ```powershell

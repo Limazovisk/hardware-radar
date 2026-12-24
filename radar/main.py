@@ -2,10 +2,13 @@ from __future__ import annotations
 
 import argparse
 import asyncio
-from datetime import datetime
+from datetime import datetime, timezone
 import html
+import json
 import os
 from pathlib import Path
+import shutil
+import subprocess
 import sys
 import time
 
@@ -368,10 +371,112 @@ async def run_scan_once(
     return summary
 
 
+def trigger_cloud_workflow_if_due(
+    repo: str,
+    workflow: str = "hardware-radar.yml",
+    min_interval_seconds: int = 210,
+) -> None:
+    """
+    Dispara silenciosamente o workflow do GitHub Actions via `gh` CLI quando não há
+    execução ativa/enfileirada nem execução recente dentro de `min_interval_seconds`.
+    Nunca interrompe a varredura local da OLX em caso de falha.
+    """
+    repo = repo.strip()
+    if not repo:
+        return
+    try:
+        gh_bin = shutil.which("gh")
+        if not gh_bin:
+            for candidate in (
+                r"C:\Program Files\GitHub CLI\gh.exe",
+                r"C:\Program Files (x86)\GitHub CLI\gh.exe",
+            ):
+                if Path(candidate).exists():
+                    gh_bin = candidate
+                    break
+        if not gh_bin:
+            print("[CloudTrigger] gh CLI nao encontrado; pulando disparo.", flush=True)
+            return
+
+        creationflags = getattr(subprocess, "CREATE_NO_WINDOW", 0)
+        check = subprocess.run(
+            [
+                gh_bin,
+                "run",
+                "list",
+                "-R",
+                repo,
+                "--workflow",
+                workflow,
+                "--limit",
+                "1",
+                "--json",
+                "status,createdAt",
+            ],
+            capture_output=True,
+            text=True,
+            timeout=15,
+            creationflags=creationflags,
+        )
+        if check.returncode == 0 and check.stdout.strip():
+            try:
+                runs = json.loads(check.stdout)
+            except json.JSONDecodeError:
+                runs = []
+            if isinstance(runs, list) and runs:
+                last = runs[0] or {}
+                status = str(last.get("status") or "").lower()
+                if status in {"in_progress", "queued", "waiting", "pending", "requested"}:
+                    print(
+                        f"[CloudTrigger] Execucao ja ativa/enfileirada ({status}); pulando disparo.",
+                        flush=True,
+                    )
+                    return
+                created_raw = str(last.get("createdAt") or "").strip()
+                if created_raw:
+                    try:
+                        created_dt = datetime.fromisoformat(
+                            created_raw.replace("Z", "+00:00")
+                        )
+                        age = (datetime.now(timezone.utc) - created_dt).total_seconds()
+                        if age < min_interval_seconds:
+                            print(
+                                f"[CloudTrigger] Ultima execucao recente "
+                                f"({age:.0f}s < {min_interval_seconds}s); pulando disparo.",
+                                flush=True,
+                            )
+                            return
+                    except ValueError:
+                        pass
+
+        run = subprocess.run(
+            [gh_bin, "workflow", "run", workflow, "-R", repo],
+            capture_output=True,
+            text=True,
+            timeout=15,
+            creationflags=creationflags,
+        )
+        if run.returncode == 0:
+            print(
+                f"[CloudTrigger] Workflow '{workflow}' disparado em {repo}.",
+                flush=True,
+            )
+        else:
+            err = (run.stderr or run.stdout or "").strip().replace("\n", " ")[:180]
+            print(
+                f"[CloudTrigger] Falha ao disparar '{workflow}' em {repo} "
+                f"(exit={run.returncode}): {err}",
+                flush=True,
+            )
+    except Exception as exc:
+        print(f"[CloudTrigger] Erro inesperado: {exc}", flush=True)
+
+
 async def async_main(
     once: bool = False,
     cloud_once: bool = False,
     only_olx: bool = False,
+    trigger_cloud_repo: str = "",
 ) -> None:
     project_root = Path(__file__).resolve().parent.parent
     load_dotenv(project_root / ".env")
@@ -462,6 +567,8 @@ async def async_main(
         return
 
     if once:
+        if trigger_cloud_repo.strip():
+            await asyncio.to_thread(trigger_cloud_workflow_if_due, trigger_cloud_repo.strip())
         summary = await safe_scan()
         print(summary, flush=True)
         return
@@ -474,6 +581,10 @@ async def async_main(
         )
         while True:
             try:
+                if trigger_cloud_repo.strip():
+                    await asyncio.to_thread(
+                        trigger_cloud_workflow_if_due, trigger_cloud_repo.strip()
+                    )
                 await safe_scan()
             except asyncio.CancelledError:
                 raise
@@ -520,9 +631,21 @@ def main() -> None:
         action="store_true",
         help="Monitora apenas a OLX Brasil (com Garantia) usando estado isolado, sem disputar getUpdates do bot.",
     )
+    parser.add_argument(
+        "--trigger-cloud-repo",
+        default="",
+        help="Dispara também o workflow do GitHub Actions (ex.: owner/repo) quando não houver execução recente.",
+    )
     args = parser.parse_args()
     try:
-        asyncio.run(async_main(once=args.once, cloud_once=args.cloud_once, only_olx=args.only_olx))
+        asyncio.run(
+            async_main(
+                once=args.once,
+                cloud_once=args.cloud_once,
+                only_olx=args.only_olx,
+                trigger_cloud_repo=args.trigger_cloud_repo,
+            )
+        )
     except KeyboardInterrupt:
         print("\n[Radar] Encerrado pelo usuario.", flush=True)
 

@@ -42,9 +42,27 @@ if (-not (Test-Path $envFile)) {
     Write-Host ""
 }
 
+$repoSlug = ""
+try {
+    $remoteUrl = (& git -C $proj remote get-url origin 2>$null)
+    if ($LASTEXITCODE -eq 0 -and $remoteUrl) {
+        $remoteUrl = "$remoteUrl".Trim()
+        if ($remoteUrl -match 'github\.com[:/]([^/]+/[^/]+?)(?:\.git)?$') {
+            $repoSlug = $Matches[1]
+        }
+    }
+} catch {
+    $repoSlug = ""
+}
+
+$taskArg = "-m radar.main --only-olx --once"
+if ($repoSlug) {
+    $taskArg = "-m radar.main --only-olx --once --trigger-cloud-repo $repoSlug"
+}
+
 $action = New-ScheduledTaskAction `
     -Execute $pythonw `
-    -Argument "-m radar.main --only-olx --once" `
+    -Argument $taskArg `
     -WorkingDirectory $proj
 
 $triggerRepeat = New-ScheduledTaskTrigger `
@@ -67,10 +85,13 @@ Register-ScheduledTask `
     -Action $action `
     -Trigger @($triggerRepeat, $triggerLogon) `
     -Settings $settings `
-    -Description "Monitora anuncios da OLX Brasil com Garantia da OLX a cada 5 min (invisivel, envia ao bot do Telegram)." `
+    -Description "Monitora OLX Brasil com Garantia e aciona o workflow da nuvem (KaBuM + canais) a cada 5 min, de forma invisivel." `
     -Force | Out-Null
 
 Write-Host "Tarefa agendada '$taskName' instalada com sucesso!" -ForegroundColor Green
+if ($repoSlug) {
+    Write-Host "Gatilho silencioso da nuvem ativado para: $repoSlug" -ForegroundColor Cyan
+}
 Write-Host "Disparando um teste silencioso agora e aguardando 15 segundos..." -ForegroundColor Cyan
 
 Start-ScheduledTask -TaskName $taskName
@@ -85,5 +106,6 @@ if (Test-Path $logFile) {
 }
 
 Write-Host ""
-Write-Host "Pronto! A partir de agora a OLX roda invisivel a cada 5 min sempre que o PC estiver ligado." -ForegroundColor Green
+Write-Host "Pronto! Com o PC ligado, OLX e nuvem (KaBuM + 10 canais) rodam a cada 5 min sem janela visivel." -ForegroundColor Green
+Write-Host "Com o PC desligado, o agendamento nativo do GitHub Actions continua como backup." -ForegroundColor DarkGray
 Write-Host "Para remover depois: powershell -ExecutionPolicy Bypass -File `"$proj\Desinstalar-Tarefa-OLX-Windows.ps1`"" -ForegroundColor DarkGray
