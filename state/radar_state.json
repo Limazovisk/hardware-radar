@@ -3169,6 +3169,168 @@
       "decision": "Descartado no pre-filtro local",
       "notified": false,
       "created_at": "2026-12-24T12:50:58.431738+00:00"
+    },
+    "321ed3a50a71a568342859e1": {
+      "source": "@promobit",
+      "title": "Processador AMD Ryzen 5 7600X3D",
+      "price": 1407.0,
+      "url": "https://ofertou.ai/2tNa-Kabum",
+      "decision": "Aprovado (cpu, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T13:56:10.161213+00:00"
+    },
+    "1d96f156344d0b7132b59193": {
+      "source": "@iskandarsouza",
+      "title": "Placa de Vídeo Zotac Gaming RTX 5060 Twin Edge OC 8GB GDDR7",
+      "price": 3255.99,
+      "url": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=1062989&clickref=iskandar&ued=https%3A%2F%2Fwww.kabum.com.br%2Fproduto%2F1078272",
+      "decision": "Duplicado de produto ja enviado (KaBuM! (Direto))",
+      "notified": false,
+      "created_at": "2026-12-24T13:56:11.525392+00:00"
+    },
+    "93caa073f1979d5a4076ad40": {
+      "source": "@promocoesdehardware",
+      "title": "Processador AMD Ryzen 5 7600X3D",
+      "price": 1407.0,
+      "url": "https://ofertou.ai/2tNa-Kabum",
+      "decision": "Aprovado (cpu, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T13:56:13.727289+00:00"
+    },
+    "1efcc218a38ef27adcc17cae": {
+      "source": "@peperaiohardware",
+      "title": "🔥 Cupom Shopee",
+      "price": 20.0,
+      "url": "https://s.shopee.com.br/3VmqtX9GWY",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T13:56:14.132015+00:00"
+    },
+    "ed900b4e7bf6e03fb43cde18": {
+      "source": "@iskandarsouza",
+      "title": "Monitor Dr. Office 20 Pol HD+ 60Hz",
+      "price": 209.99,
+      "url": "https://www.terabyteshop.com.br/produto/42319/monitor-dr-office-20-pol-hd-60hz-hdmivga-preto-do-mn-pd20hsfb1b?p=680355",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T13:56:16.444875+00:00"
+    },
+    "6145f2335ab42376d3feb0df": {
+      "source": "@iskandarsouza",
+      "title": "caiu o preço da cadeira",
+      "price": 599.99,
+      "url": "https://www.terabyteshop.com.br/produto/39819/cadeira-de-escritorio-dr-office-business-mesh-3d-ajustavel-suporta-ate-120kg-preto-e-cinza-dr-ch-bnr3dbgf?p=680355",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T13:56:16.849725+00:00"
+    },
+    "2545323d44f2116c712ba642": {
+      "source": "@iskandarsouza",
+      "title": "Gabinete Gamer Spectrum Infinity 500, Mid Tower, Vidro Temperado, ATX, Preto",
+      "price": 319.99,
+      "url": "https://www.terabyteshop.com.br/produto/44479/gabinete-gamer-spectrum-infinity-500-mid-tower-vidro-temperado-atx-sem-fans-sem-fonte-preto-st-cs-inf50mabsf?p=680355",
+      "decision": "Aprovado (gabinete, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T13:56:18.673916+00:00"
+    },
+    "7fec8990eece45fe784d641f": {
+      "source": "@iskandarsouza",
+      "title": "Water Cooler Round5 Eurus Black, ARGB, 360mm, Intel-AMD, Preto",
+      "price": 199.99,
+      "url": "https://www.terabyteshop.com.br/produto/40460/water-cooler-round5-eurus-black-argb-360mm-intel-amd-pwm-preto-r5-wc-eurus-360b-2232?p=680355",
+      "decision": "Aprovado (gabinete, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T13:56:21.298625+00:00"
+    },
+    "2d78f99b95311eb90b305f3f": {
+      "source": "@iskandarsouza",
+      "title": "tem de mesa e de parede",
+      "price": 59.99,
+      "url": "https://www.terabyteshop.com.br/produto/38929/suporte-de-parede-dr-office-titan-z115-white-articulado-com-pistao-para-monitores-de-ate-32-pol-branco-dr-ma-z11w1m0k32inn10wn?p=680355",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T13:56:21.703493+00:00"
+    },
+    "7a476b56f932fba796aa68f9": {
+      "source": "@iskandarsouza",
+      "title": "Gabinete Gamer Spectrum Infinity 500, Mid Tower, Vidro Temperado, ATX, 7 Fans ARGB Inclusas, Preto",
+      "price": 464.99,
+      "url": "https://www.terabyteshop.com.br/produto/44481/gabinete-gamer-spectrum-infinity-500-mid-tower-vidro-temperado-atx-7-fans-argb-inclusas-sem-fonte-preto-st-cs-inf50mab7fa?p=680355",
+      "decision": "Duplicado de produto ja enviado (@iskandarsouza)",
+      "notified": false,
+      "created_at": "2026-12-24T13:56:23.576031+00:00"
+    },
+    "03cbc28f1d112faeb3ca2a69": {
+      "source": "@iskandarsouza",
+      "title": "Water Cooler Round5 Eurus Black, ARGB, 240mm, Intel-AMD, PWM, Preto",
+      "price": 172.99,
+      "url": "https://www.terabyteshop.com.br/produto/40396/water-cooler-round5-eurus-black-argb-240mm-intel-amd-pwm-preto-r5-wc-eurus-240b-2230?p=680355",
+      "decision": "Aprovado (gabinete, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T13:56:24.894731+00:00"
+    },
+    "883cdbcd5f8568d63dea5e2a": {
+      "source": "@iskandarsouza",
+      "title": "Teclado Gamer Coibeu Wireless Mecânico 101 Teclas RGB Switch Prata",
+      "price": 193.0,
+      "url": "https://a.aliexpress.com/_c2JhmnYq",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T13:56:26.592240+00:00"
+    },
+    "66a3751d3b25004e2263f7db": {
+      "source": "@iskandarsouza",
+      "title": "Kit Xeon 2682v4 (X99 Soyo D4 + Xeon 2682 V4 + 8GB DDR4)",
+      "price": 560.0,
+      "url": "https://a.aliexpress.com/_c4KoDFto",
+      "decision": "Aprovado (cpu, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T13:56:29.613388+00:00"
+    },
+    "d2c0b6e329e5b3d043d651e1": {
+      "source": "@iskandarsouza",
+      "title": "🔥 Memória RAM para Servidor Samsung DDR3 2x8GB ou 2x16GB 1866mhz REG ECC Registrada - Para Xeon x79 e x99 DDR3",
+      "price": 115.0,
+      "url": "https://a.aliexpress.com/_c2RiNWPn",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T13:56:30.039267+00:00"
+    },
+    "8a1917cdf9794cf129f62b0b": {
+      "source": "@iskandarsouza",
+      "title": "2x Mouse Gamer Bluetooth SMAILWOLF RS6 PAW3311 2.4G",
+      "price": 131.0,
+      "url": "https://a.aliexpress.com/_c4koRahy",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T13:57:01.655143+00:00"
+    },
+    "708dee80e170978bbc291bfe": {
+      "source": "@iskandarsouza",
+      "title": "2x Mouse SMAILWOLF RS7 sem fio PAW3311 20000dpi",
+      "price": 117.0,
+      "url": "https://a.aliexpress.com/_c4UIjf5o",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T13:57:03.369617+00:00"
+    },
+    "cbe1617ebcae4d50c0c07b42": {
+      "source": "KaBuM! (Direto)",
+      "title": "Memória PCYes 8GB, DDR3, 1600MHz, UDIMM - PM081600D3",
+      "price": 114.99,
+      "url": "https://www.kabum.com.br/produto/1068067",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T13:57:03.774059+00:00"
+    },
+    "e3207360218da6a9436fe27e": {
+      "source": "KaBuM! (Direto)",
+      "title": "Memória RAM Corsair Vengeance RGB, 32GB (2x16GB), 6000MHz, DDR5, CL38, Branco - CMH32GX5M2D6000Z38W",
+      "price": 5099.99,
+      "url": "https://www.kabum.com.br/produto/1074525",
+      "decision": "Descartado: qualidade 'comum_ou_ruim'",
+      "notified": false,
+      "created_at": "2026-12-24T13:57:03.969478+00:00"
     }
   }
 }
