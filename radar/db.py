@@ -15,6 +15,32 @@ DEFAULT_TELEGRAM_CHANNELS = [
     "promocoesdehardware",
     "iskandarsouza",
     "ofertaspcgamer",
+    "meupcnet",
+    "mw_informatica",
+    "promobit",
+    "escolhasegura",
+]
+
+DEFAULT_EXTRA_SOURCES = [
+    # OLX Brasil com Garantia da OLX / Entrega Fácil (todos os estados)
+    ("olx", "https://www.olx.com.br/informatica/pecas-de-hardware?opst=2&sf=1"),
+    ("olx", "https://www.olx.com.br/informatica/perifericos-de-computador?opst=2&sf=1"),
+    ("olx", "https://www.olx.com.br/informatica/monitores?opst=2&sf=1"),
+    # KaBuM! API JSON oficial (9 categorias)
+    ("kabum", "hardware/placa-de-video-vga"),
+    ("kabum", "hardware/processadores"),
+    ("kabum", "hardware/memoria-ram"),
+    ("kabum", "hardware/ssd-2-5"),
+    ("kabum", "hardware/placas-mae"),
+    ("kabum", "hardware/fontes"),
+    ("kabum", "perifericos/gabinetes"),
+    ("kabum", "perifericos"),
+    ("kabum", "computadores/monitores"),
+    # Guerra Digital (loja direta)
+    ("guerradigital", "https://www.guerradigital.com.br/hardware/placa-de-video/"),
+    ("guerradigital", "https://www.guerradigital.com.br/hardware/memoria/"),
+    ("guerradigital", "https://www.guerradigital.com.br/hardware/placa-mae/"),
+    ("guerradigital", "https://www.guerradigital.com.br/hardware/fonte/"),
 ]
 
 AUTO_CATEGORY_ORDER = [
@@ -64,25 +90,40 @@ class SourceItem:
 
 def _default_state() -> dict[str, Any]:
     now = datetime.now(timezone.utc).isoformat()
-    return {
-        "version": 2,
-        "next_watch_id": 1,
-        "next_source_id": len(DEFAULT_TELEGRAM_CHANNELS) + 1,
-        "telegram_offset": 0,
-        "bootstrapped": False,
-        "auto_condition": "ambos",
-        "auto_categories": {cat: True for cat in AUTO_CATEGORY_ORDER},
-        "watchlist": [],
-        "sources": [
+    sources: list[dict[str, Any]] = []
+    sid = 1
+    for ch in DEFAULT_TELEGRAM_CHANNELS:
+        sources.append(
             {
-                "id": idx + 1,
+                "id": sid,
                 "kind": "telegram",
                 "target": ch.lower(),
                 "enabled": True,
                 "created_at": now,
             }
-            for idx, ch in enumerate(DEFAULT_TELEGRAM_CHANNELS)
-        ],
+        )
+        sid += 1
+    for kind, target in DEFAULT_EXTRA_SOURCES:
+        sources.append(
+            {
+                "id": sid,
+                "kind": kind,
+                "target": target,
+                "enabled": True,
+                "created_at": now,
+            }
+        )
+        sid += 1
+    return {
+        "version": 3,
+        "next_watch_id": 1,
+        "next_source_id": sid,
+        "telegram_offset": 0,
+        "bootstrapped": False,
+        "auto_condition": "ambos",
+        "auto_categories": {cat: True for cat in AUTO_CATEGORY_ORDER},
+        "watchlist": [],
+        "sources": sources,
         "seen_offers": {},
     }
 
@@ -146,6 +187,38 @@ class RadarDB:
 
         if not isinstance(self._state.get("watchlist"), list):
             self._state["watchlist"] = []
+            changed = True
+
+        # Migração segura v2 -> v3: adiciona novos canais Telegram e fontes diretas (OLX/KaBuM/Guerra Digital)
+        if int(self._state.get("version", 0)) < 3:
+            existing_targets = {
+                (str(s.get("kind", "")).lower(), str(s.get("target", "")).lower())
+                for s in self._state["sources"]
+            }
+            next_id = max(
+                [int(self._state.get("next_source_id", 1))]
+                + [int(s.get("id", 0)) + 1 for s in self._state["sources"]]
+            )
+            now = datetime.now(timezone.utc).isoformat()
+            desired = [("telegram", ch.lower()) for ch in DEFAULT_TELEGRAM_CHANNELS] + list(
+                DEFAULT_EXTRA_SOURCES
+            )
+            for kind, target in desired:
+                key = (kind.lower(), target.lower())
+                if key not in existing_targets:
+                    self._state["sources"].append(
+                        {
+                            "id": next_id,
+                            "kind": kind,
+                            "target": target,
+                            "enabled": True,
+                            "created_at": now,
+                        }
+                    )
+                    existing_targets.add(key)
+                    next_id += 1
+            self._state["next_source_id"] = next_id
+            self._state["version"] = 3
             changed = True
 
         if changed:

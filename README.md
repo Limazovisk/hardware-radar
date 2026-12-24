@@ -14,11 +14,17 @@ Todas já vêm **ativadas por padrão** (condição `ambos`: novos e usados em b
 - `periferico` — 🎧 Monitor, mouse, teclado, headset, microfone, webcam, controle
 
 ## Como funciona (custo zero)
-1. **Coletores leves:** leem canais públicos brasileiros de ofertas (`@guigapromos`, `@benchpromos`, `@peperaiohardware`, `@promocoesdehardware`, `@iskandarsouza`, `@ofertaspcgamer`) + qualquer outro canal público do Telegram ou feed RSS adicionado via bot.
-2. **Pré-filtro local (0 API):** descarta spam, avisos de cupom esgotado, chaves OEM de Windows e produtos fora de hardware antes de chamar a IA.
-3. **Filtro cirúrgico (`gemini-decision-2` — 10.000/dia grátis):** em **1 única chamada** verifica se é oferta ativa, classifica a categoria exata, a condição (`novo`, `usado_bom` ou `defeito_ou_sucata`) e a qualidade da promoção.
-4. **Extração limpa (`gemma-4-31b-it` — 14.400/dia grátis, fallback `gemini-3.5-flash-lite`):** formata título limpo, preço final, loja, cupom e observação.
-5. **Persistência na nuvem (`state/radar_state.json`):** o próprio GitHub Actions salva o histórico de ofertas vistas, suas categorias/metas e o `telegram_offset`, sem precisar de banco de dados externo nem repetir alertas.
+1. **Coletores paralelos (26+ fontes):**
+   - **10 canais públicos brasileiros no Telegram:** `@guigapromos`, `@benchpromos`, `@peperaiohardware`, `@promocoesdehardware`, `@iskandarsouza`, `@ofertaspcgamer`, `@meupcnet`, `@mw_informatica`, `@promobit`, `@escolhasegura` (cobrindo Shopee, KaBuM, Pichau, Terabyte, Amazon e Mercado Livre).
+   - **OLX Brasil (todos os estados, somente com Garantia da OLX / Entrega Fácil `?opst=2&sf=1`):** Peças de Hardware, Periféricos, Monitores + buscas automáticas por cada meta do `/add`.
+   - **KaBuM! (API JSON oficial):** 9 categorias filtrando itens em estoque com desconto real (`>= 20%`) ou OpenBox.
+   - **Guerra Digital (loja direta):** GPUs, CPUs, RAM e SSDs disponíveis em estoque.
+   - Qualquer outro canal público do Telegram ou feed RSS que você adicionar via `/addchannel` ou `/addrss`.
+2. **Links Shopee com dupla proteção:** separa o link de **produto** do link de **resgate de cupom** tanto pelo contexto do texto quanto pela verificação real do redirecionamento HTTP `301/302` (`Location`), garantindo que páginas `/m/...` de cupom nunca fiquem no botão **Abrir produto**.
+3. **Pré-filtro local (0 API):** descarta spam, avisos de cupom esgotado, chaves OEM de Windows e produtos fora de hardware antes de chamar a IA.
+4. **Filtro cirúrgico (`gemini-decision-2` — 10.000/dia grátis):** em **1 única chamada** verifica se é oferta ativa, classifica a categoria exata, a condição (`novo`, `usado_bom` ou `defeito_ou_sucata`) e a qualidade da promoção.
+5. **Extração limpa (`gemini-3.5-flash-lite` — fallback `gemma-4-31b-it`):** formata título limpo, preço final, loja, cupom e observação.
+6. **Persistência na nuvem (`state/radar_state.json`):** o próprio GitHub Actions salva o histórico de ofertas vistas, suas categorias/metas e o `telegram_offset`, sem precisar de banco de dados externo nem repetir alertas.
    - Na 1ª execução (`bootstrap`), envia no máximo **5** ofertas recentes aprovadas para evitar flood.
 
 ## Opção 1 (Recomendada): Rodar 24/7 no GitHub Actions (sem PC ligado)

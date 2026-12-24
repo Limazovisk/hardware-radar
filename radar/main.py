@@ -15,6 +15,7 @@ from .collectors import (
     collect_all_offers,
     looks_like_hardware_candidate,
     quick_match_offer,
+    verify_shopee_links,
 )
 from .db import CATEGORY_LABELS, RadarDB, WatchItem
 from .telegram_bot import TelegramRadarBot, fmt_brl
@@ -47,6 +48,8 @@ def format_alert_message(
     ]
     if verdict.store:
         lines.append(f"🏬 <b>Loja:</b> {html.escape(verdict.store)}")
+    if "olx" in offer.source.lower() or "olx.com.br" in offer.url.lower():
+        lines.append("🛡️ <b>Garantia da OLX / Entrega Fácil</b>")
     if verdict.coupon:
         lines.append(f"🎟️ <b>Cupom:</b> <code>{html.escape(verdict.coupon)}</code>")
     if verdict.note:
@@ -75,6 +78,8 @@ def format_category_alert_message(
     ]
     if verdict.store:
         lines.append(f"🏬 <b>Loja:</b> {html.escape(verdict.store)}")
+    if "olx" in offer.source.lower() or "olx.com.br" in offer.url.lower():
+        lines.append("🛡️ <b>Garantia da OLX / Entrega Fácil</b>")
     if verdict.coupon:
         lines.append(f"🎟️ <b>Cupom:</b> <code>{html.escape(verdict.coupon)}</code>")
     if verdict.note:
@@ -86,6 +91,26 @@ def format_category_alert_message(
     if offer.post_url and offer.post_url != offer.url:
         lines.append(f'💬 <a href="{html.escape(offer.post_url)}">Ver post original</a>')
     return "\n".join(lines)
+
+
+def _interleave_by_source(offers: list[RawOffer]) -> list[RawOffer]:
+    """Intercala (round-robin) ofertas de diferentes fontes para evitar monopólio de um único canal/loja."""
+    buckets: dict[str, list[RawOffer]] = {}
+    for o in offers:
+        buckets.setdefault(o.source, []).append(o)
+    result: list[RawOffer] = []
+    keys = list(buckets.keys())
+    idx = 0
+    while True:
+        added = False
+        for k in keys:
+            if idx < len(buckets[k]):
+                result.append(buckets[k][idx])
+                added = True
+        if not added:
+            break
+        idx += 1
+    return result
 
 
 async def run_scan_once(
@@ -123,10 +148,10 @@ async def run_scan_once(
         flush=True,
     )
 
-    offers = await collect_all_offers(sources)
-    print(f"[Radar] Coletados {len(offers)} posts totais.", flush=True)
-    # Processa as mais recentes primeiro dentro da lista coletada
-    offers_ordered = list(reversed(offers))
+    offers = await collect_all_offers(sources, watches=watches)
+    print(f"[Radar] Coletados {len(offers)} itens totais.", flush=True)
+    # Processa as mais recentes primeiro e intercala por fonte (round-robin)
+    offers_ordered = _interleave_by_source(list(reversed(offers)))
 
     checked_ai = 0
     sent_watch_alerts = 0
@@ -152,6 +177,7 @@ async def run_scan_once(
                 continue
 
             if verdict.approved:
+                await verify_shopee_links(offer)
                 is_record = False
                 if verdict.price_brl is not None:
                     is_record = db.update_best_price(watch.id, verdict.price_brl)
@@ -246,6 +272,7 @@ async def run_scan_once(
                 continue
 
             if verdict.approved:
+                await verify_shopee_links(offer)
                 msg = format_category_alert_message(offer, verdict)
                 sent = await bot.send_message(msg)
                 db.mark_seen(

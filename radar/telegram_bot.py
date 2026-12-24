@@ -368,10 +368,34 @@ class TelegramRadarBot:
 
     async def _cmd_channels(self) -> None:
         sources = self.db.list_sources(only_enabled=False)
-        lines = ["📡 <b>Fontes monitoradas:</b>"]
+        grouped: dict[str, list[str]] = {}
         for s in sources:
             prefix = "@" if s.kind == "telegram" else ""
-            lines.append(f"• [{s.kind}] <code>{prefix}{html.escape(s.target)}</code>")
+            grouped.setdefault(s.kind, []).append(f"{prefix}{s.target}")
+
+        lines = [f"📡 <b>Fontes monitoradas ({len(sources)}):</b>"]
+        labels = {
+            "telegram": "💬 Canais Telegram",
+            "olx": "🛡️ OLX Brasil (Garantia)",
+            "kabum": "🛒 KaBuM! (API oficial)",
+            "guerradigital": "⚔️ Guerra Digital",
+            "rss": "📰 Feeds RSS",
+        }
+        for kind in ("telegram", "olx", "kabum", "guerradigital", "rss"):
+            items = grouped.pop(kind, [])
+            if not items:
+                continue
+            lines.append(f"\n<b>{labels.get(kind, kind)} ({len(items)}):</b>")
+            if kind == "telegram":
+                lines.append(", ".join(f"<code>{html.escape(x)}</code>" for x in items))
+            else:
+                for x in items:
+                    short = x if len(x) <= 58 else x[:55] + "..."
+                    lines.append(f"• <code>{html.escape(short)}</code>")
+        for kind, items in grouped.items():
+            lines.append(f"\n<b>{html.escape(kind)} ({len(items)}):</b>")
+            for x in items:
+                lines.append(f"• <code>{html.escape(x[:58])}</code>")
         lines.append("\nPara adicionar: <code>/addchannel @canal</code> ou <code>/addrss https://...</code>")
         await self.send_message("\n".join(lines), disable_preview=True)
 

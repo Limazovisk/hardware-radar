@@ -342,16 +342,18 @@ class HardwareAIFilter:
                     "type": "choice",
                     "instructions": (
                         "Avalie se o anuncio parece uma boa oferta/promocao real de hardware "
-                        "(com preco, desconto, cupom ou parcelamento atrativo) e nao propaganda vazia ou suspeita."
+                        "(com preco, desconto, cupom ou parcelamento atrativo) e nao propaganda vazia ou suspeita. "
+                        "Anuncios da OLX com 'Garantia da OLX / Entrega Fácil' a preco justo e ofertas da KaBuM "
+                        "com desconto real (>= 20% ou OpenBox) devem ser avaliados como 'boa_oferta'."
                     ),
                     "criteria": {
                         "boa_oferta": (
-                            "Anuncio claro de produto real com preco informado ou link direto de loja confiavel "
-                            "em contexto de promocao/cupom/oportunidade."
+                            "Anuncio claro de produto real com preco informado em contexto de promocao/cupom, "
+                            "KaBuM com desconto >= 20% ou OpenBox, ou OLX com Garantia da OLX a preco razoavel."
                         ),
                         "comum_ou_ruim": (
-                            "Anuncio incompleto, sem produto claro, preco absurdo/suspeito, link apenas para "
-                            "grupo de promocoes ou aviso promocional vazio."
+                            "Anuncio incompleto, sem produto claro, preco absurdo/inflacionado/suspeito, "
+                            "OLX sem garantia, link apenas para grupo de promocoes ou aviso promocional vazio."
                         ),
                     },
                 },
