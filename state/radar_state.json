@@ -3511,6 +3511,33 @@
       "decision": "Descartado no pre-filtro local",
       "notified": false,
       "created_at": "2026-12-24T16:06:00.258243+00:00"
+    },
+    "bbcd4a12b1a930652aba58f4": {
+      "source": "@meupcnet",
+      "title": "Processador Intel Core Ultra 5 225",
+      "price": 699.99,
+      "url": "https://meupc.net/link/Kabum/tYUOR7?utm_source=bot_telegram",
+      "decision": "Aprovado (cpu, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T16:26:08.970318+00:00"
+    },
+    "8cc890eacdd15a19a3216221": {
+      "source": "@iskandarsouza",
+      "title": "🆘 #Terabyte - Pendrive Adata UV240 64GB USB 2.0 Branco",
+      "price": 48.99,
+      "url": "https://www.terabyteshop.com.br/produto/43533/pendrive-adata-uv240-64gb-usb-20-branco-auv240-64g-rwh?p=680355",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T16:26:09.374765+00:00"
+    },
+    "2203b0d978f3147992a3fe02": {
+      "source": "@iskandarsouza",
+      "title": "Water Cooler ASUS LC 360 ARGB, 360mm, Preto",
+      "price": 303.0,
+      "url": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=1062989&clickref=iskandar&ued=https%3A%2F%2Fwww.kabum.com.br%2Fproduto%2F1059784",
+      "decision": "Duplicado de produto ja enviado (@promobit)",
+      "notified": false,
+      "created_at": "2026-12-24T16:26:15.174251+00:00"
     }
   }
 }
