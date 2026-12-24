@@ -1,0 +1,8 @@
+{
+  "regions": ["gru1"],
+  "functions": {
+    "api/scan_olx.py": {
+      "maxDuration": 60
+    }
+  }
+}

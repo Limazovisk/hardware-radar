@@ -36,13 +36,31 @@ Todas já vêm **ativadas por padrão** (condição `ambos`: novos e usados em b
    - Ele cria um repositório privado `hardware-radar` no seu GitHub, pede `GEMINI_API_KEY`, `TELEGRAM_BOT_TOKEN` e `TELEGRAM_CHAT_ID` com entrada oculta, salva como **GitHub Secrets** (nunca no código!) e já dispara a 1ª varredura.
    - Frequência padrão: **a cada 15 min** (cabe folgado na cota gratuita de 2.000 min/mês em repo privado). Se usar repositório público, pode mudar o cron em `.github/workflows/hardware-radar.yml` para `*/5 * * * *`.
 
-## Opção 2: Monitor Local super leve só para OLX (Garantia)
+## Opção 2: OLX na Nuvem (Vercel `gru1` São Paulo + `cron-job.org` — grátis, sem cartão)
+O projeto inclui a função serverless `api/scan_olx.py` configurada para a região **`gru1` (São Paulo)** via `vercel.json`:
+1. Acesse [vercel.com](https://vercel.com), entre com sua conta do GitHub e importe o repositório privado **`Limazovisk/hardware-radar`**.
+2. Em **Settings → Environment Variables**, adicione:
+   - `GEMINI_API_KEY` — sua chave do Google AI Studio
+   - `TELEGRAM_BOT_TOKEN` — token do `@OfertasAnti_bot`
+   - `TELEGRAM_CHAT_ID` — seu Chat ID (`8619087712`)
+   - `CRON_SECRET` — uma senha aleatória qualquer (ex.: `meu-segredo-radar-2026`)
+   - *(Opcional, para não repetir anúncios entre reinícios da Vercel)*: `GH_STATE_TOKEN` (PAT com permissão `contents:write` no repo) e `GH_STATE_REPO` (`Limazovisk/hardware-radar`).
+3. Faça o **Deploy** e teste primeiro se o IP de São Paulo passa na OLX abrindo no navegador:
+   ```text
+   https://SEU-PROJETO.vercel.app/api/scan_olx?secret=SUA_SENHA&probe=1
+   ```
+4. Se retornar `"ok": true` com `olx_items_with_garantia > 0`, crie uma conta grátis em [cron-job.org](https://cron-job.org) e agende um `GET` a cada **15 min** para:
+   ```text
+   https://SEU-PROJETO.vercel.app/api/scan_olx?secret=SUA_SENHA
+   ```
+
+## Opção 3: Monitor Local super leve só para OLX (Garantia)
 Como a OLX bloqueia IPs de datacenter dos EUA (GitHub Actions) com `403`, você pode rodar **somente a OLX** no seu PC (~40 MB RAM, 0% GPU, a cada 10 min) sem conflitar com o GitHub Actions (`state/olx_local_state.json` isolado e sem disputar `getUpdates`):
 ```powershell
 powershell -ExecutionPolicy Bypass -File "C:\Users\Pedro\.gemini\antigravity\scratch\hardware-radar\Radar-OLX-Local.ps1"
 ```
 
-## Opção 3: Rodar tudo localmente no PC
+## Opção 4: Rodar tudo localmente no PC
 ```powershell
 powershell -ExecutionPolicy Bypass -File "C:\Users\Pedro\.gemini\antigravity\scratch\hardware-radar\Iniciar-Radar.ps1"
 ```
