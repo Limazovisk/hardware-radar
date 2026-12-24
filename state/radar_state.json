@@ -1,7 +1,7 @@
 {
-  "version": 2,
+  "version": 3,
   "next_watch_id": 1,
-  "next_source_id": 7,
+  "next_source_id": 27,
   "telegram_offset": 703627027,
   "bootstrapped": true,
   "auto_condition": "ambos",
@@ -58,6 +58,146 @@
       "target": "ofertaspcgamer",
       "enabled": true,
       "created_at": "2026-12-24T06:09:10.588677+00:00"
+    },
+    {
+      "id": 7,
+      "kind": "telegram",
+      "target": "meupcnet",
+      "enabled": true,
+      "created_at": "2026-12-24T06:21:02.170199+00:00"
+    },
+    {
+      "id": 8,
+      "kind": "telegram",
+      "target": "mw_informatica",
+      "enabled": true,
+      "created_at": "2026-12-24T06:21:02.170199+00:00"
+    },
+    {
+      "id": 9,
+      "kind": "telegram",
+      "target": "promobit",
+      "enabled": true,
+      "created_at": "2026-12-24T06:21:02.170199+00:00"
+    },
+    {
+      "id": 10,
+      "kind": "telegram",
+      "target": "escolhasegura",
+      "enabled": true,
+      "created_at": "2026-12-24T06:21:02.170199+00:00"
+    },
+    {
+      "id": 11,
+      "kind": "olx",
+      "target": "https://www.olx.com.br/informatica/pecas-de-hardware?opst=2&sf=1",
+      "enabled": true,
+      "created_at": "2026-12-24T06:21:02.170199+00:00"
+    },
+    {
+      "id": 12,
+      "kind": "olx",
+      "target": "https://www.olx.com.br/informatica/perifericos-de-computador?opst=2&sf=1",
+      "enabled": true,
+      "created_at": "2026-12-24T06:21:02.170199+00:00"
+    },
+    {
+      "id": 13,
+      "kind": "olx",
+      "target": "https://www.olx.com.br/informatica/monitores?opst=2&sf=1",
+      "enabled": true,
+      "created_at": "2026-12-24T06:21:02.170199+00:00"
+    },
+    {
+      "id": 14,
+      "kind": "kabum",
+      "target": "hardware/placa-de-video-vga",
+      "enabled": true,
+      "created_at": "2026-12-24T06:21:02.170199+00:00"
+    },
+    {
+      "id": 15,
+      "kind": "kabum",
+      "target": "hardware/processadores",
+      "enabled": true,
+      "created_at": "2026-12-24T06:21:02.170199+00:00"
+    },
+    {
+      "id": 16,
+      "kind": "kabum",
+      "target": "hardware/memoria-ram",
+      "enabled": true,
+      "created_at": "2026-12-24T06:21:02.170199+00:00"
+    },
+    {
+      "id": 17,
+      "kind": "kabum",
+      "target": "hardware/ssd-2-5",
+      "enabled": true,
+      "created_at": "2026-12-24T06:21:02.170199+00:00"
+    },
+    {
+      "id": 18,
+      "kind": "kabum",
+      "target": "hardware/placas-mae",
+      "enabled": true,
+      "created_at": "2026-12-24T06:21:02.170199+00:00"
+    },
+    {
+      "id": 19,
+      "kind": "kabum",
+      "target": "hardware/fontes",
+      "enabled": true,
+      "created_at": "2026-12-24T06:21:02.170199+00:00"
+    },
+    {
+      "id": 20,
+      "kind": "kabum",
+      "target": "perifericos/gabinetes",
+      "enabled": true,
+      "created_at": "2026-12-24T06:21:02.170199+00:00"
+    },
+    {
+      "id": 21,
+      "kind": "kabum",
+      "target": "perifericos",
+      "enabled": true,
+      "created_at": "2026-12-24T06:21:02.170199+00:00"
+    },
+    {
+      "id": 22,
+      "kind": "kabum",
+      "target": "computadores/monitores",
+      "enabled": true,
+      "created_at": "2026-12-24T06:21:02.170199+00:00"
+    },
+    {
+      "id": 23,
+      "kind": "guerradigital",
+      "target": "https://www.guerradigital.com.br/hardware/placa-de-video/",
+      "enabled": true,
+      "created_at": "2026-12-24T06:21:02.170199+00:00"
+    },
+    {
+      "id": 24,
+      "kind": "guerradigital",
+      "target": "https://www.guerradigital.com.br/hardware/memoria/",
+      "enabled": true,
+      "created_at": "2026-12-24T06:21:02.170199+00:00"
+    },
+    {
+      "id": 25,
+      "kind": "guerradigital",
+      "target": "https://www.guerradigital.com.br/hardware/placa-mae/",
+      "enabled": true,
+      "created_at": "2026-12-24T06:21:02.170199+00:00"
+    },
+    {
+      "id": 26,
+      "kind": "guerradigital",
+      "target": "https://www.guerradigital.com.br/hardware/fonte/",
+      "enabled": true,
+      "created_at": "2026-12-24T06:21:02.170199+00:00"
     }
   ],
   "seen_offers": {
@@ -996,6 +1136,159 @@
       "decision": "Ignorado no bootstrap inicial (limite de tempo/eval)",
       "notified": false,
       "created_at": "2026-12-24T06:09:25.058927+00:00"
+    },
+    "838abc6877f4e01b6e506080": {
+      "source": "KaBuM! (Direto)",
+      "title": "Monitor Gamer ASUS TUF 27\", QHD, 320Hz, 0.3ms, Fast IPS - VG27AQML5F",
+      "price": 1899.99,
+      "url": "https://www.kabum.com.br/produto/1017205",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T06:21:07.471111+00:00"
+    },
+    "c029e6710391c748920f1a23": {
+      "source": "@escolhasegura",
+      "title": "⚫️ Samsung Galaxy Watch Ultra2 Smartwatch 47mm Lte",
+      "price": 2474.0,
+      "url": "https://meli.la/2bB2tru",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T06:21:07.560319+00:00"
+    },
+    "408afe6868f703d92a25d55a": {
+      "source": "@promobit",
+      "title": "Monitor Lenovo 19.5 LED E201b Vga/Hdmi/Vesa",
+      "price": 313.0,
+      "url": "https://link.amazon/B0fJx6hZJ",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T06:21:09.587972+00:00"
+    },
+    "9f38411039571d3d781fed02": {
+      "source": "@mw_informatica",
+      "title": "\"KIT RYZEN B450M com RYZEN 5 5600 e 16GB DDR4 3200MHZ ARGB.*",
+      "price": 1180.71,
+      "url": "https://t.me/mw_informatica/238",
+      "decision": "Baixa confianca de categoria (mobo, conf=0.37)",
+      "notified": false,
+      "created_at": "2026-12-24T06:21:09.789414+00:00"
+    },
+    "8ef863011d099a683b52ee9c": {
+      "source": "@meupcnet",
+      "title": "Gabinete Cooler Master HAF 500",
+      "price": 579.99,
+      "url": "https://meupc.net/link/Terabyte/s47VVu?utm_source=bot_telegram",
+      "decision": "Aprovado (gabinete, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T06:21:10.968018+00:00"
+    },
+    "7a31e3990014ba2966f4b6dc": {
+      "source": "KaBuM! (Direto)",
+      "title": "Monitor Gamer TCL Mini LED 25\", 300Hz, 1ms, HDR 600 - 25G64",
+      "price": 1499.99,
+      "url": "https://www.kabum.com.br/produto/929597",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T06:21:12.215456+00:00"
+    },
+    "73801ba998faadf6f9952c83": {
+      "source": "@escolhasegura",
+      "title": "⚫️ iPhone Air 512GB - Dourado-claro - somente eSIM - Distribuidor Autorizado",
+      "price": 5669.1,
+      "url": "https://meli.la/1NZtqim",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T06:21:12.218085+00:00"
+    },
+    "9e966a60f7cf35b9427f50ac": {
+      "source": "@promobit",
+      "title": "➡️ Fone de Ouvido Bluetooth Samsung Buds Core com Microfone Cancelamento de Ruído",
+      "price": 159.0,
+      "url": "https://ofertou.ai/wRL7-Magalu",
+      "decision": "Categoria 'outro' fora das ativas",
+      "notified": false,
+      "created_at": "2026-12-24T06:21:12.400031+00:00"
+    },
+    "511cadab408f088ff752d621": {
+      "source": "@mw_informatica",
+      "title": "https://s.click.aliexpress.com/e/_DchLGbp",
+      "price": null,
+      "url": "https://s.click.aliexpress.com/e/_DchLGbp",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T06:21:12.402319+00:00"
+    },
+    "db554ac36622b2452afe43e1": {
+      "source": "@meupcnet",
+      "title": "Teclado Razer Huntsman V3 Pro TKL",
+      "price": 1224.51,
+      "url": "https://meupc.net/link/Amazon/jvjkaG?utm_source=bot_telegram",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T06:21:14.037715+00:00"
+    },
+    "3b83d0fd95927b048fa89f4d": {
+      "source": "KaBuM! (Direto)",
+      "title": "Monitor Gamer MSI MAG 25\", Full HD, 200Hz, Rapid IPS - MAG 255F E20",
+      "price": 699.99,
+      "url": "https://www.kabum.com.br/produto/993242",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T06:21:15.799516+00:00"
+    },
+    "d12b0bc822875dc344493b80": {
+      "source": "@escolhasegura",
+      "title": "🎁 Bundle Nintendo Switch + Super Mario Bros. Wonder + 3 Meses de Assinatura Nintendo Switch Online",
+      "price": 1599.0,
+      "url": "https://link.amazon/B08yACC0R",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T06:21:15.801954+00:00"
+    },
+    "c82b13c15caadef0829f69d8": {
+      "source": "@promobit",
+      "title": "Monitor Gamer TCL 25G64 25\" Full HD",
+      "price": 999.0,
+      "url": "https://s.shopee.com.br/2qW2rSIDYl",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T06:21:17.338775+00:00"
+    },
+    "d84ae6bdbcbcae2c04c383bf": {
+      "source": "@mw_informatica",
+      "title": "Fonte De Alimentacao Gamemax Gp650, 650w, 80 Plus",
+      "price": 275.75,
+      "url": "https://t.me/mw_informatica/236",
+      "decision": "Aprovado (fonte, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T06:21:19.845756+00:00"
+    },
+    "4c4613bf7fa81e2450ed9cbe": {
+      "source": "@meupcnet",
+      "title": "Mouse SteelSeries Rival 3 Gen 2 Black",
+      "price": 194.95,
+      "url": "https://meupc.net/link/Amazon/WFUYbE?utm_source=bot_telegram",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T06:21:22.528061+00:00"
+    },
+    "859456ddc880d48813c77b55": {
+      "source": "KaBuM! (Direto)",
+      "title": "Monitor Gamer MSI MAG 272PF X24, 27\", Full HD, 240Hz",
+      "price": 999.99,
+      "url": "https://www.kabum.com.br/produto/1049931",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T06:21:25.744031+00:00"
+    },
+    "1225b4f0b9e7ee3ad111f34e": {
+      "source": "@escolhasegura",
+      "title": "Novos cupons Mercado Livre!",
+      "price": 100.0,
+      "url": "https://meli.la/1DcafME",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T06:21:25.747049+00:00"
     }
   }
 }
