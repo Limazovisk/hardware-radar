@@ -3439,6 +3439,51 @@
       "decision": "Aprovado (gpu, novo)",
       "notified": true,
       "created_at": "2026-12-24T15:21:07.307756+00:00"
+    },
+    "99896e6830a65b36498f0eee": {
+      "source": "@promobit",
+      "title": "Water Cooler Asus Lc 360 ARGB, 360mm",
+      "price": 303.0,
+      "url": "https://ofertou.ai/Ph3N-Kabum",
+      "decision": "Aprovado (gabinete, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T15:46:20.882287+00:00"
+    },
+    "67b2618e21f4d6e756aa00f6": {
+      "source": "@promocoesdehardware",
+      "title": "➡️ Water Cooler Asus Lc 360 ARGB, 360mm, AMD e INTEL, Preto",
+      "price": 303.0,
+      "url": "https://ofertou.ai/Ph3N-Kabum",
+      "decision": "Duplicado de oferta ja enviada (@promobit)",
+      "notified": false,
+      "created_at": "2026-12-24T15:46:21.296917+00:00"
+    },
+    "3901d1e157e9774f37f44330": {
+      "source": "@peperaiohardware",
+      "title": "Water Cooler ASUS LC 360 ARGB, 360mm, Preto",
+      "price": 303.0,
+      "url": "https://oferta.peperaio.com/000QgY3V-Kabum",
+      "decision": "Duplicado de produto ja enviado (@promobit)",
+      "notified": false,
+      "created_at": "2026-12-24T15:46:25.956201+00:00"
+    },
+    "bb2c206640142c466f0c1a35": {
+      "source": "@promobit",
+      "title": "Ryzen 5 5600x Novo",
+      "price": 711.0,
+      "url": "https://a.aliexpress.com/_c4VlrPbl",
+      "decision": "Aprovado (cpu, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T15:46:27.238646+00:00"
+    },
+    "3b2612edbbfdfdfa24f391e0": {
+      "source": "@promocoesdehardware",
+      "title": "Ryzen 5 5600x",
+      "price": 711.0,
+      "url": "https://a.aliexpress.com/_c4VlrPbl",
+      "decision": "Aprovado (cpu, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T15:46:29.070952+00:00"
     }
   }
 }
