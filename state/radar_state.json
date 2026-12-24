@@ -3565,6 +3565,24 @@
       "decision": "Duplicado de produto ja enviado (@iskandarsouza)",
       "notified": false,
       "created_at": "2026-12-24T17:46:08.961004+00:00"
+    },
+    "c70b6c111ea3631c01db595f": {
+      "source": "@promobit",
+      "title": "➡️ Placa de Video MSI RTX 5060 Shadow 2X OC, 8GB, GDDR7-912-V537-037 8GB GDDR7 (28Gbps/128-bit), PCIe 5.0 HDMI 2.1b, 3 x DisplayPort 2.1b",
+      "price": 3519.0,
+      "url": "https://link.amazon/B07UuqnMK",
+      "decision": "Descartado: qualidade 'comum_ou_ruim'",
+      "notified": false,
+      "created_at": "2026-12-24T17:55:59.370049+00:00"
+    },
+    "32a1e3ccb221a35e4b8aae91": {
+      "source": "@promocoesdehardware",
+      "title": "➡️ Placa de Video MSI RTX 5060 Shadow 2X OC, 8GB, GDDR7-912-V537-037 8GB GDDR7 (28Gbps/128-bit), PCIe 5.0 HDMI 2.1b, 3 x DisplayPort 2.1b",
+      "price": 3519.0,
+      "url": "https://link.amazon/B07UuqnMK",
+      "decision": "Descartado: qualidade 'comum_ou_ruim'",
+      "notified": false,
+      "created_at": "2026-12-24T17:55:59.566362+00:00"
     }
   }
 }
