@@ -3331,6 +3331,24 @@
       "decision": "Descartado: qualidade 'comum_ou_ruim'",
       "notified": false,
       "created_at": "2026-12-24T13:57:03.969478+00:00"
+    },
+    "a5885017323c3740bda250a3": {
+      "source": "@iskandarsouza",
+      "title": "🔥 Fone de Ouvido Lenovo XT53, TWS Bluetooth sem Fio, versão atualizada do GM2 Pro",
+      "price": 77.55,
+      "url": "https://a.aliexpress.com/_c2I0V0jj",
+      "decision": "Baixa confianca de categoria (periferico, conf=0.51)",
+      "notified": false,
+      "created_at": "2026-12-24T14:01:13.276353+00:00"
+    },
+    "6ea0584f8c16cb0bdf1c444e": {
+      "source": "@iskandarsouza",
+      "title": "🆘 #Shopee - (APP) Console Nintendo Switch OLED Bundle Super Mario Bros Wonder",
+      "price": 90.0,
+      "url": "https://s.shopee.com.br/2qXA9tRn4W",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T14:01:13.282015+00:00"
     }
   }
 }
