@@ -3547,6 +3547,15 @@
       "decision": "Aprovado (gabinete, novo)",
       "notified": true,
       "created_at": "2026-12-24T16:36:11.696716+00:00"
+    },
+    "9c2b579e5abd3530e498b446": {
+      "source": "@meupcnet",
+      "title": "Processador Intel Core Ultra 5 250KF PLUS",
+      "price": 1119.99,
+      "url": "https://meupc.net/link/Terabyte/4rFhUD?utm_source=bot_telegram",
+      "decision": "Aprovado (cpu, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T17:26:14.232795+00:00"
     }
   }
 }
