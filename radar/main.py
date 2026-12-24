@@ -1,0 +1,364 @@
+from __future__ import annotations
+
+import argparse
+import asyncio
+import html
+import os
+from pathlib import Path
+
+from dotenv import load_dotenv
+
+from .ai_filter import CategoryVerdict, FilterVerdict, HardwareAIFilter
+from .collectors import (
+    RawOffer,
+    collect_all_offers,
+    looks_like_hardware_candidate,
+    quick_match_offer,
+)
+from .db import CATEGORY_LABELS, RadarDB, WatchItem
+from .telegram_bot import TelegramRadarBot, fmt_brl
+
+DEFAULT_STATE_PATH = Path("state") / "radar_state.json"
+
+
+def format_alert_message(
+    watch: WatchItem,
+    offer: RawOffer,
+    verdict: FilterVerdict,
+    is_record: bool,
+) -> str:
+    cond_label = "Novo" if verdict.condition == "novo" else "Usado (bom estado)"
+    record_line = "🏆 <b>NOVO MENOR PREÇO!</b>\n" if is_record else ""
+
+    savings_line = ""
+    if verdict.price_brl is not None and watch.max_price > 0:
+        diff = watch.max_price - verdict.price_brl
+        if diff > 0:
+            pct = (diff / watch.max_price) * 100
+            savings_line = f" (<b>{fmt_brl(diff)}</b> / {pct:.0f}% abaixo da meta)"
+
+    lines = [
+        f"🎯 <b>BATEU SUA META!</b>\n{record_line}🔥 <b>{html.escape(verdict.clean_title)}</b>",
+        "",
+        f"💰 <b>Preço:</b> {fmt_brl(verdict.price_brl)}{savings_line}",
+        f"📌 <b>Seu alerta:</b> {html.escape(watch.name)} (até {fmt_brl(watch.max_price)})",
+        f"📦 <b>Condição:</b> {cond_label} · <i>confiança IA {verdict.confidence:.0%}</i>",
+    ]
+    if verdict.store:
+        lines.append(f"🏬 <b>Loja:</b> {html.escape(verdict.store)}")
+    if verdict.coupon:
+        lines.append(f"🎟️ <b>Cupom:</b> <code>{html.escape(verdict.coupon)}</code>")
+    if verdict.note:
+        lines.append(f"📝 <b>Obs:</b> {html.escape(verdict.note)}")
+    lines.append(f"📡 <b>Fonte:</b> {html.escape(offer.source)}")
+    lines.append(f'🔗 <a href="{html.escape(offer.url)}">Abrir oferta</a>')
+    if offer.post_url and offer.post_url != offer.url:
+        lines.append(f'💬 <a href="{html.escape(offer.post_url)}">Ver post original</a>')
+    return "\n".join(lines)
+
+
+def format_category_alert_message(
+    offer: RawOffer,
+    verdict: CategoryVerdict,
+) -> str:
+    cat_label = CATEGORY_LABELS.get(verdict.category, verdict.category.upper())
+    cond_label = "Novo" if verdict.condition == "novo" else "Usado (bom estado)"
+
+    lines = [
+        f"{cat_label} · <b>{html.escape(verdict.clean_title)}</b>",
+        "",
+        f"💰 <b>Preço:</b> {fmt_brl(verdict.price_brl)}",
+        f"📦 <b>Condição:</b> {cond_label} · <i>confiança IA {verdict.confidence:.0%}</i>",
+    ]
+    if verdict.store:
+        lines.append(f"🏬 <b>Loja:</b> {html.escape(verdict.store)}")
+    if verdict.coupon:
+        lines.append(f"🎟️ <b>Cupom:</b> <code>{html.escape(verdict.coupon)}</code>")
+    if verdict.note:
+        lines.append(f"📝 <b>Obs:</b> {html.escape(verdict.note)}")
+    lines.append(f"📡 <b>Fonte:</b> {html.escape(offer.source)}")
+    lines.append(f'🔗 <a href="{html.escape(offer.url)}">Abrir oferta</a>')
+    if offer.post_url and offer.post_url != offer.url:
+        lines.append(f'💬 <a href="{html.escape(offer.post_url)}">Ver post original</a>')
+    return "\n".join(lines)
+
+
+async def run_scan_once(
+    db: RadarDB,
+    ai_filter: HardwareAIFilter,
+    bot: TelegramRadarBot,
+    max_alerts_per_run: int = 10,
+    bootstrap_max_alerts: int = 5,
+) -> str:
+    watches = db.list_watches(only_enabled=True)
+    sources = db.list_sources(only_enabled=True)
+    enabled_cats = db.get_categories()
+    accepted_condition = db.get_auto_condition()
+    any_cat_enabled = any(enabled_cats.values())
+
+    if not sources:
+        return "⚠️ Nenhuma fonte cadastrada. Use <code>/addchannel @canal</code>."
+    if not watches and not any_cat_enabled:
+        return (
+            "⚠️ Nenhuma categoria automática nem meta específica está ativa.\n"
+            "Use <code>/cats</code> ou <code>/add Produto Preco</code>."
+        )
+
+    is_bootstrap = not db.is_bootstrapped()
+    alert_limit = bootstrap_max_alerts if is_bootstrap else max_alerts_per_run
+
+    offers = await collect_all_offers(sources)
+    # Processa as mais recentes primeiro dentro da lista coletada
+    offers_ordered = list(reversed(offers))
+
+    checked_ai = 0
+    sent_watch_alerts = 0
+    sent_cat_alerts = 0
+    skipped_seen = 0
+    notified_hashes_this_run: set[str] = set()
+
+    # 1) Metas específicas (/add) — sempre têm prioridade
+    for offer in offers_ordered:
+        for watch in watches:
+            pair_hash = f"{offer.offer_hash}::w{watch.id}"
+            if db.is_seen(pair_hash):
+                skipped_seen += 1
+                continue
+            if not quick_match_offer(offer, watch):
+                continue
+
+            checked_ai += 1
+            try:
+                verdict = await asyncio.to_thread(ai_filter.evaluate_offer, offer, watch)
+            except Exception as exc:
+                print(f"[Radar] Erro IA (watch) em '{offer.title}': {exc}", flush=True)
+                continue
+
+            if verdict.approved:
+                is_record = False
+                if verdict.price_brl is not None:
+                    is_record = db.update_best_price(watch.id, verdict.price_brl)
+                msg = format_alert_message(watch, offer, verdict, is_record)
+                sent = await bot.send_message(msg)
+                db.mark_seen(
+                    pair_hash,
+                    offer.source,
+                    verdict.clean_title,
+                    verdict.price_brl,
+                    offer.url,
+                    verdict.reason,
+                    notified=sent,
+                )
+                if sent:
+                    sent_watch_alerts += 1
+                    notified_hashes_this_run.add(offer.offer_hash)
+                    db.mark_seen(
+                        offer.offer_hash,
+                        offer.source,
+                        verdict.clean_title,
+                        verdict.price_brl,
+                        offer.url,
+                        f"Enviado via meta #{watch.id}",
+                        notified=True,
+                    )
+            else:
+                db.mark_seen(
+                    pair_hash,
+                    offer.source,
+                    offer.title,
+                    verdict.price_brl,
+                    offer.url,
+                    verdict.reason,
+                    notified=False,
+                )
+
+    # 2) Envio automático pelas categorias selecionadas
+    if any_cat_enabled:
+        for offer in offers_ordered:
+            if offer.offer_hash in notified_hashes_this_run:
+                continue
+            if db.is_seen(offer.offer_hash):
+                skipped_seen += 1
+                continue
+
+            if not looks_like_hardware_candidate(offer):
+                db.mark_seen(
+                    offer.offer_hash,
+                    offer.source,
+                    offer.title,
+                    offer.price_brl,
+                    offer.url,
+                    "Descartado no pre-filtro local",
+                    notified=False,
+                )
+                continue
+
+            if sent_cat_alerts >= alert_limit:
+                if is_bootstrap:
+                    # No primeiro run (bootstrap), evita flood marcando as demais antigas como vistas
+                    db.mark_seen(
+                        offer.offer_hash,
+                        offer.source,
+                        offer.title,
+                        offer.price_brl,
+                        offer.url,
+                        "Ignorado no bootstrap inicial (anti-flood)",
+                        notified=False,
+                    )
+                    continue
+                # Em execuções normais, deixa as restantes para o próximo ciclo
+                break
+
+            checked_ai += 1
+            try:
+                verdict = await asyncio.to_thread(
+                    ai_filter.evaluate_category_offer,
+                    offer,
+                    enabled_cats,
+                    accepted_condition,
+                )
+            except Exception as exc:
+                print(f"[Radar] Erro IA (categoria) em '{offer.title}': {exc}", flush=True)
+                continue
+
+            if verdict.approved:
+                msg = format_category_alert_message(offer, verdict)
+                sent = await bot.send_message(msg)
+                db.mark_seen(
+                    offer.offer_hash,
+                    offer.source,
+                    verdict.clean_title,
+                    verdict.price_brl,
+                    offer.url,
+                    verdict.reason,
+                    notified=sent,
+                )
+                if sent:
+                    sent_cat_alerts += 1
+                    notified_hashes_this_run.add(offer.offer_hash)
+            else:
+                db.mark_seen(
+                    offer.offer_hash,
+                    offer.source,
+                    offer.title,
+                    verdict.price_brl,
+                    offer.url,
+                    verdict.reason,
+                    notified=False,
+                )
+
+    if is_bootstrap:
+        db.set_bootstrapped(True)
+    db.trim_seen(2000)
+
+    total_sent = sent_watch_alerts + sent_cat_alerts
+    summary = (
+        f"✅ Varredura concluída:\n"
+        f"• Fontes lidas: <b>{len(sources)}</b> ({len(offers)} posts)\n"
+        f"• Avaliados pela IA: <b>{checked_ai}</b>\n"
+        f"• Metas atingidas: <b>{sent_watch_alerts}</b>\n"
+        f"• Ofertas por categoria: <b>{sent_cat_alerts}</b>"
+        + (" (bootstrap inicial)" if is_bootstrap else "")
+    )
+    print(
+        f"[Radar] Scan ok: fontes={len(sources)} posts={len(offers)} "
+        f"ia={checked_ai} metas={sent_watch_alerts} cats={sent_cat_alerts} "
+        f"total={total_sent} vistos={skipped_seen} bootstrap={is_bootstrap}",
+        flush=True,
+    )
+    return summary
+
+
+async def async_main(once: bool = False, cloud_once: bool = False) -> None:
+    project_root = Path(__file__).resolve().parent.parent
+    load_dotenv(project_root / ".env")
+
+    gemini_key = os.getenv("GEMINI_API_KEY", "").strip()
+    tg_token = os.getenv("TELEGRAM_BOT_TOKEN", "").strip()
+    tg_chat_id = os.getenv("TELEGRAM_CHAT_ID", "").strip()
+    poll_interval = max(60, int(os.getenv("POLL_INTERVAL_SECONDS", "180")))
+    max_alerts = max(1, int(os.getenv("MAX_ALERTS_PER_RUN", "10")))
+    bootstrap_max = max(1, int(os.getenv("BOOTSTRAP_MAX_ALERTS", "5")))
+    state_file = os.getenv("RADAR_STATE_PATH", str(DEFAULT_STATE_PATH))
+    state_path = Path(state_file)
+    if not state_path.is_absolute():
+        state_path = project_root / state_path
+
+    if not gemini_key:
+        raise SystemExit("Erro: defina GEMINI_API_KEY no arquivo .env ou nos GitHub Secrets")
+    if not tg_token:
+        raise SystemExit("Erro: defina TELEGRAM_BOT_TOKEN no arquivo .env ou nos GitHub Secrets")
+
+    db = RadarDB(state_path)
+    ai_filter = HardwareAIFilter(api_key=gemini_key)
+
+    scan_lock = asyncio.Lock()
+
+    async def safe_scan() -> str:
+        async with scan_lock:
+            return await run_scan_once(
+                db,
+                ai_filter,
+                bot,
+                max_alerts_per_run=max_alerts,
+                bootstrap_max_alerts=bootstrap_max,
+            )
+
+    bot = TelegramRadarBot(
+        token=tg_token,
+        owner_chat_id=tg_chat_id,
+        db=db,
+        on_manual_check=safe_scan,
+    )
+
+    if cloud_once:
+        await bot.process_pending_updates()
+        summary = await safe_scan()
+        print(summary, flush=True)
+        return
+
+    if once:
+        summary = await safe_scan()
+        print(summary, flush=True)
+        return
+
+    print(
+        f"[Radar] Iniciado! Intervalo de varredura: {poll_interval}s | "
+        f"Modelos: Gemini Decision 2 + Gemma 4 31B | Estado: {state_path}",
+        flush=True,
+    )
+
+    async def periodic_scanner() -> None:
+        while True:
+            try:
+                await safe_scan()
+            except asyncio.CancelledError:
+                raise
+            except Exception as exc:
+                print(f"[Radar] Erro na varredura periodica: {exc}", flush=True)
+            await asyncio.sleep(poll_interval)
+
+    await asyncio.gather(bot.poll_forever(), periodic_scanner())
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description="Radar Automático de Hardware")
+    parser.add_argument(
+        "--once",
+        action="store_true",
+        help="Executa apenas uma varredura e encerra.",
+    )
+    parser.add_argument(
+        "--cloud-once",
+        action="store_true",
+        help="Processa comandos pendentes no Telegram, executa uma varredura e encerra (GitHub Actions 24/7).",
+    )
+    args = parser.parse_args()
+    try:
+        asyncio.run(async_main(once=args.once, cloud_once=args.cloud_once))
+    except KeyboardInterrupt:
+        print("\n[Radar] Encerrado pelo usuario.", flush=True)
+
+
+if __name__ == "__main__":
+    main()
