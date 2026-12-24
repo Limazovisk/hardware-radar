@@ -2836,6 +2836,15 @@
       "decision": "Aprovado (gabinete, novo)",
       "notified": true,
       "created_at": "2026-12-24T09:26:02.915690+00:00"
+    },
+    "5fed78d1787f7a0c66b0917b": {
+      "source": "@meupcnet",
+      "title": "Cadeira - BRX Impact [31% OFF]",
+      "price": 309.0,
+      "url": "https://meupc.net/link/Amazon/9LY4h4?utm_source=bot_telegram",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T10:26:10.499171+00:00"
     }
   }
 }
