@@ -3403,6 +3403,24 @@
       "decision": "Descartado no pre-filtro local",
       "notified": false,
       "created_at": "2026-12-24T15:01:19.432107+00:00"
+    },
+    "6e0036f51141665dab3ecc88": {
+      "source": "@iskandarsouza",
+      "title": "✨ Placa de Vídeo Palit RTX 5080 INFINITY 3 16GB GDDR7 - NE75080019T2-GB2035S",
+      "price": 11439.0,
+      "url": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=1062989&clickref=vevsfps&ued=https%3A%2F%2Fwww.kabum.com.br%2Fproduto%2F1078394",
+      "decision": "Descartado: qualidade 'comum_ou_ruim'",
+      "notified": false,
+      "created_at": "2026-12-24T15:11:04.505169+00:00"
+    },
+    "dbe02b4984d746134fa6f5ca": {
+      "source": "@iskandarsouza",
+      "title": "✨ Novo Cupom Kabum ✨",
+      "price": null,
+      "url": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=1062989&clickref=vevsfps&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FBOTAFORA",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T15:11:04.510519+00:00"
     }
   }
 }
