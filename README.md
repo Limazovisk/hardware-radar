@@ -26,6 +26,7 @@ Todas já vêm **ativadas por padrão** (condição `ambos`: novos e usados em b
 6. **Persistência na nuvem (`state/radar_state.json`):** o próprio GitHub Actions salva o histórico de ofertas vistas (até 5.000 hashes), suas categorias/metas e o `telegram_offset`, sem precisar de banco de dados externo nem repetir alertas.
    - Na 1ª execução (`bootstrap`), envia no máximo **5** ofertas recentes aprovadas para evitar flood.
    - Após o bootstrap inicial, **não há teto artificial de quantidade**: todos os anúncios novos e válidos encontrados em cada ciclo (OLX, KaBuM! e canais) são enviados, respeitando apenas o orçamento de tempo de segurança do ciclo (eventuais sobras ficam pendentes para a próxima rodada de 5 min, sem perder nem repetir nada).
+   - **Regra anti-repetição (7 dias):** além do hash exato de cada post, o radar deduplica produtos equivalentes entre canais e lojas por **URL canônica de loja** (KaBuM!, OLX, Amazon, Mercado Livre, Terabyte e Pichau — ignorando encurtadores genéricos como `s.shopee.com.br`) e por **similaridade segura de título**, liberando novo envio apenas se o preço cair **20% ou mais** abaixo do menor preço já enviado.
 
 ## Opção 1 (Recomendada): Rodar 24/7 no GitHub Actions (sem PC ligado)
 1. Crie seu bot no Telegram em **`@BotFather`** → `/newbot` e copie o **token**.

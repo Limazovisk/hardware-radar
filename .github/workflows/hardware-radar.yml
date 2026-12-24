@@ -47,13 +47,18 @@ jobs:
         run: python -u -m radar.main --cloud-once
 
       - name: Commit updated radar state
+        if: always()
         run: |
           if [ -f state/radar_state.json ] && [ -n "$(git status --porcelain state/radar_state.json)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add state/radar_state.json
             git commit -m "chore: update radar state [skip ci]"
-            git push
+            for i in 1 2 3; do
+              git pull --rebase origin "${{ github.ref_name }}" && git push origin "HEAD:${{ github.ref_name }}" && break
+              echo "Tentativa $i de push falhou; aguardando 3s..."
+              sleep 3
+            done
           else
             echo "No state changes to commit."
           fi

@@ -213,10 +213,30 @@ async def run_scan_once(
                 continue
 
             if verdict.approved:
-                await verify_shopee_links(offer)
                 is_record = False
                 if verdict.price_brl is not None:
                     is_record = db.update_best_price(watch.id, verdict.price_brl)
+                dup = db.find_duplicate_notified(
+                    verdict.clean_title, offer.url, verdict.price_brl
+                )
+                if dup and not is_record:
+                    db.mark_seen(
+                        pair_hash,
+                        offer.source,
+                        verdict.clean_title,
+                        verdict.price_brl,
+                        offer.url,
+                        f"Duplicado de produto ja enviado ({dup.get('source', '')})",
+                        notified=False,
+                    )
+                    print(
+                        f"[Radar] Duplicata bloqueada (watch): "
+                        f"'{verdict.clean_title[:55]}' == '{str(dup.get('title', ''))[:45]}' "
+                        f"({dup.get('source', '')})",
+                        flush=True,
+                    )
+                    continue
+                await verify_shopee_links(offer)
                 msg = format_alert_message(watch, offer, verdict, is_record)
                 sent = await bot.send_message(msg)
                 db.mark_seen(
@@ -273,6 +293,25 @@ async def run_scan_once(
                 )
                 continue
 
+            dup = db.find_duplicate_notified(offer.title, offer.url, offer.price_brl)
+            if dup:
+                db.mark_seen(
+                    offer.offer_hash,
+                    offer.source,
+                    offer.title,
+                    offer.price_brl,
+                    offer.url,
+                    f"Duplicado de oferta ja enviada ({dup.get('source', '')})",
+                    notified=False,
+                )
+                print(
+                    f"[Radar] Duplicata bloqueada (pre-IA): "
+                    f"'{offer.title[:55]}' == '{str(dup.get('title', ''))[:45]}' "
+                    f"({dup.get('source', '')})",
+                    flush=True,
+                )
+                continue
+
             reached_alert_limit = alert_limit > 0 and sent_cat_alerts >= alert_limit
             reached_eval_limit = eval_limit > 0 and checked_ai >= eval_limit
             reached_time_budget = time_budget_seconds > 0 and (
@@ -312,6 +351,26 @@ async def run_scan_once(
                 continue
 
             if verdict.approved:
+                dup = db.find_duplicate_notified(
+                    verdict.clean_title, offer.url, verdict.price_brl
+                )
+                if dup:
+                    db.mark_seen(
+                        offer.offer_hash,
+                        offer.source,
+                        verdict.clean_title,
+                        verdict.price_brl,
+                        offer.url,
+                        f"Duplicado de produto ja enviado ({dup.get('source', '')})",
+                        notified=False,
+                    )
+                    print(
+                        f"[Radar] Duplicata bloqueada (pos-IA): "
+                        f"'{verdict.clean_title[:55]}' == '{str(dup.get('title', ''))[:45]}' "
+                        f"({dup.get('source', '')})",
+                        flush=True,
+                    )
+                    continue
                 await verify_shopee_links(offer)
                 msg = format_category_alert_message(offer, verdict)
                 sent = await bot.send_message(msg)

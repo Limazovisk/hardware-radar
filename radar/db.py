@@ -1,12 +1,14 @@
 from __future__ import annotations
 
 from dataclasses import dataclass
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 import json
 import os
 from pathlib import Path
+import re
 import tempfile
 from typing import Any, Optional
+import unicodedata
 
 DEFAULT_TELEGRAM_CHANNELS = [
     "guigapromos",
@@ -62,6 +64,169 @@ CATEGORY_LABELS = {
 
 VALID_CONDITIONS = {"novo", "usado", "ambos"}
 VALID_CATEGORIES = set(AUTO_CATEGORY_ORDER) | {"geral"}
+
+_DEDUP_STOPWORDS = {
+    "placa", "de", "video", "mae", "processador", "memoria", "ram", "monitor",
+    "gamer", "gabinete", "fonte", "ssd", "hd", "kit", "com", "para", "pc",
+    "novo", "usado", "original", "promocao", "oferta", "off", "desconto",
+    "frete", "gratis", "revisao", "rev", "edicao", "edition", "nvidia", "amd",
+    "intel", "geforce", "radeon", "series", "rgb", "argb", "full", "quad",
+    "ultra", "preto", "branco", "black", "white", "gddr6", "gddr7", "gddr6x",
+    "do", "da", "em", "no", "na", "por", "sem", "fio",
+}
+
+_DEDUP_SINGULAR_MAP = {
+    "ventoinhas": "ventoinha",
+    "coolers": "cooler",
+    "fans": "fan",
+    "teclados": "teclado",
+    "mouses": "mouse",
+    "monitores": "monitor",
+    "memorias": "memoria",
+    "placas": "placa",
+    "fontes": "fonte",
+    "gabinetes": "gabinete",
+    "processadores": "processador",
+}
+
+_CRITICAL_VARIANTS = {"ti", "xt", "xtx", "super", "x3d", "lite", "mini", "pro"}
+_SPEC_UNIT_RE = re.compile(r"^\d+(?:gb|tb|mb|hz|w|ms)$")
+
+
+def canonical_product_key(url: str) -> Optional[str]:
+    """
+    Extrai chave canônica apenas de URLs diretas de loja (nunca de encurtadores
+    como s.shopee.com.br, amzn.to, meli.la ou tidd.ly).
+    """
+    raw = (url or "").strip()
+    if not raw:
+        return None
+    low = raw.lower()
+    if any(short in low for short in ("s.shopee.com.br", "amzn.to", "meli.la", "tidd.ly")):
+        return None
+
+    m = re.search(r"kabum\.com\.br/produto/(\d+)", low)
+    if m:
+        return f"kabum:{m.group(1)}"
+
+    m = re.search(r"olx\.com\.br/.*-(\d{7,14})(?:$|\?)", low)
+    if m:
+        return f"olx:{m.group(1)}"
+
+    m = re.search(r"amazon\.com\.br/(?:.*/)?(?:dp|gp/product)/([a-z0-9]{10})", low)
+    if m:
+        return f"amazon:{m.group(1)}"
+
+    m = re.search(r"mercadolivre\.com\.br/.*(mlb-?\d+)", low)
+    if m:
+        return f"ml:{m.group(1).replace('-', '')}"
+
+    m = re.search(r"terabyteshop\.com\.br/produto/(\d+)", low)
+    if m:
+        return f"terabyte:{m.group(1)}"
+
+    m = re.search(r"pichau\.com\.br/([^?#]+)", low)
+    if m:
+        path = m.group(1).strip("/")
+        if len(path) >= 8:
+            return f"pichau:{path}"
+
+    return None
+
+
+def _normalize_title_raw(title: str) -> str:
+    nfkd = unicodedata.normalize("NFKD", title or "")
+    s = "".join(c for c in nfkd if not unicodedata.combining(c)).lower()
+    s = s.replace("wi-fi", "wifi").replace("m.2", "m2")
+    s = re.sub(r"[^a-z0-9]+", " ", s)
+    return re.sub(r"\s+", " ", s).strip()
+
+
+def _normalize_product_tokens(title: str) -> set[str]:
+    norm = _normalize_title_raw(title)
+    if not norm:
+        return set()
+    tokens: set[str] = set()
+    for tok in norm.split():
+        if len(tok) < 2:
+            continue
+        tok = _DEDUP_SINGULAR_MAP.get(tok, tok)
+        if tok in _DEDUP_STOPWORDS:
+            continue
+        tokens.add(tok)
+    return tokens
+
+
+def _extract_model_codes(tokens: set[str]) -> set[str]:
+    codes: set[str] = set()
+    for tok in tokens:
+        if len(tok) >= 3 and any(ch.isdigit() for ch in tok):
+            if _SPEC_UNIT_RE.match(tok):
+                continue
+            codes.add(tok)
+    return codes
+
+
+def _extract_unit_specs(norm: str) -> dict[str, set[str]]:
+    return {
+        "mem": set(re.findall(r"\b\d+(?:gb|tb|mb)\b", norm)),
+        "hz": set(re.findall(r"\b\d+hz\b", norm)),
+        "w": set(re.findall(r"\b\d+w\b", norm)),
+    }
+
+
+def is_same_product_title(title_a: str, title_b: str) -> bool:
+    """
+    Compara dois títulos de anúncio tentando evitar tanto duplicatas entre canais/lojas
+    quanto falsos positivos entre modelos/variantes diferentes.
+    """
+    norm_a = _normalize_title_raw(title_a)
+    norm_b = _normalize_title_raw(title_b)
+    if not norm_a or not norm_b:
+        return False
+
+    # 1) Variantes críticas (ex.: Ti vs não-Ti, XT vs não-XT, X3D, Super, Lite, Mini, Pro)
+    raw_set_a = set(norm_a.split())
+    raw_set_b = set(norm_b.split())
+    if (raw_set_a & _CRITICAL_VARIANTS) != (raw_set_b & _CRITICAL_VARIANTS):
+        return False
+
+    # 2) Capacidades/especificações numéricas por unidade (GB/TB/MB, Hz, W)
+    specs_a = _extract_unit_specs(norm_a)
+    specs_b = _extract_unit_specs(norm_b)
+    for unit_key in ("mem", "hz", "w"):
+        if specs_a[unit_key] and specs_b[unit_key] and specs_a[unit_key] != specs_b[unit_key]:
+            return False
+
+    toks_a = _normalize_product_tokens(title_a)
+    toks_b = _normalize_product_tokens(title_b)
+    if not toks_a or not toks_b:
+        return False
+
+    # 3) Códigos de modelo (tokens com dígitos de 3+ chars, excluindo unidades)
+    codes_a = _extract_model_codes(toks_a)
+    codes_b = _extract_model_codes(toks_b)
+    if codes_a and codes_b:
+        if not (codes_a & codes_b):
+            return False
+        long_a = {c for c in codes_a if len(c) >= 4}
+        long_b = {c for c in codes_b if len(c) >= 4}
+        if long_a and long_b and long_a != long_b:
+            return False
+
+    # 4) Similaridade de tokens significativos
+    inter = toks_a & toks_b
+    union = toks_a | toks_b
+    if not union:
+        return False
+    jaccard = len(inter) / len(union)
+    containment = len(inter) / min(len(toks_a), len(toks_b))
+
+    if jaccard >= 0.72 and len(inter) >= 3:
+        return True
+    if containment >= 0.88 and len(inter) >= 4:
+        return True
+    return False
 
 
 @dataclass
@@ -435,6 +600,64 @@ class RadarDB:
 
     def is_seen(self, offer_hash: str) -> bool:
         return offer_hash in self._state["seen_offers"]
+
+    def find_duplicate_notified(
+        self,
+        title: str,
+        url: str = "",
+        price_brl: Optional[float] = None,
+        window_hours: float = 168.0,
+        min_price_drop_pct: float = 20.0,
+    ) -> Optional[dict[str, Any]]:
+        """
+        Verifica se um produto equivalente já foi enviado recentemente (padrão: 7 dias)
+        por URL canônica de loja OU similaridade segura de título.
+        Libera novo envio somente se o preço cair pelo menos `min_price_drop_pct`%
+        abaixo do menor preço já enviado.
+        """
+        now = datetime.now(timezone.utc)
+        cutoff = now - timedelta(hours=window_hours)
+        cand_key = canonical_product_key(url)
+
+        matches: list[dict[str, Any]] = []
+        for rec in self._state.get("seen_offers", {}).values():
+            if not isinstance(rec, dict) or not rec.get("notified"):
+                continue
+            created_raw = str(rec.get("created_at") or "").strip()
+            if created_raw:
+                try:
+                    created_dt = datetime.fromisoformat(created_raw.replace("Z", "+00:00"))
+                    if created_dt.tzinfo is None:
+                        created_dt = created_dt.replace(tzinfo=timezone.utc)
+                    if created_dt < cutoff:
+                        continue
+                except ValueError:
+                    pass
+
+            rec_url = str(rec.get("url") or "")
+            rec_title = str(rec.get("title") or "")
+            rec_key = canonical_product_key(rec_url)
+
+            if cand_key and rec_key and cand_key == rec_key:
+                matches.append(rec)
+            elif title and rec_title and is_same_product_title(title, rec_title):
+                matches.append(rec)
+
+        if not matches:
+            return None
+
+        if price_brl is not None and price_brl > 0:
+            prev_prices = [
+                float(m["price"])
+                for m in matches
+                if m.get("price") is not None and float(m["price"]) > 0
+            ]
+            if prev_prices:
+                prev_min = min(prev_prices)
+                if price_brl <= prev_min * (1.0 - min_price_drop_pct / 100.0):
+                    return None
+
+        return matches[0]
 
     def mark_seen(
         self,
