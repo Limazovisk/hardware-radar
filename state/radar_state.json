@@ -1999,6 +1999,411 @@
       "decision": "Descartado no pre-filtro local",
       "notified": false,
       "created_at": "2026-12-24T07:25:01.396569+00:00"
+    },
+    "8f5c8f170fa7ef434c51a11b": {
+      "source": "@meupcnet",
+      "title": "Cooler de processador - Thermaltake TH240 V2 Ultra",
+      "price": 805.16,
+      "url": "https://meupc.net/link/Amazon/U39sr2?utm_source=bot_telegram",
+      "decision": "Aprovado (gabinete, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T08:24:07.806426+00:00"
+    },
+    "817cbf357225c3831b58d433": {
+      "source": "KaBuM! (Direto)",
+      "title": "Teclado Magnético Gamer Attack Shark X68 HE, 65%, Black",
+      "price": 279.99,
+      "url": "https://www.kabum.com.br/produto/904387",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T08:24:09.450905+00:00"
+    },
+    "d3c697874aa946f6997d2e0a": {
+      "source": "KaBuM! (Direto)",
+      "title": "Suporte de Mesa Articulado para Monitor de 17\" a 32\" North Bayou, com Pistão a Gás, VESA, Preto - A5 NB",
+      "price": 99.99,
+      "url": "https://www.kabum.com.br/produto/1027316",
+      "decision": "Categoria 'outro' fora das ativas",
+      "notified": false,
+      "created_at": "2026-12-24T08:24:10.052301+00:00"
+    },
+    "ce2814a50ddd179d158b35ba": {
+      "source": "KaBuM! (Direto)",
+      "title": "Apoio Ergonômico para os pés Multivisão, MDF, Preto, Desmontado - Apoio-PR",
+      "price": 41.99,
+      "url": "https://www.kabum.com.br/produto/24339",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T08:24:10.055202+00:00"
+    },
+    "6514301c2efb9af77085c4a7": {
+      "source": "KaBuM! (Direto)",
+      "title": "Mouse Gamer Sem Fio Logitech G703 LIGHTSPEED RGB LIGHTSYNC",
+      "price": 379.99,
+      "url": "https://www.kabum.com.br/produto/102651",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T08:24:11.245926+00:00"
+    },
+    "7892ef1e571339cce1fae681": {
+      "source": "KaBuM! (Direto)",
+      "title": "Mouse Gamer sem Fio Attack Shark R1 Preto",
+      "price": 109.99,
+      "url": "https://www.kabum.com.br/produto/904351",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T08:24:12.921104+00:00"
+    },
+    "60eef6e4b47c2b35a0083d64": {
+      "source": "KaBuM! (Direto)",
+      "title": "Headset Gamer Havit, Drivers 53mm, Microfone Plugável, 3.5mm, PC, PS4, XBOX ONE, Preto - HV-H2002D",
+      "price": 189.99,
+      "url": "https://www.kabum.com.br/produto/102770",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T08:24:14.546275+00:00"
+    },
+    "a6af5e7c6b252efcdc11a655": {
+      "source": "KaBuM! (Direto)",
+      "title": "Teclado Mecânico Gamer Husky Anchorage Full Size, RGB, Switch Gateron EF Brown, ABNT2, Preto - HTG200PTMA",
+      "price": 199.99,
+      "url": "https://www.kabum.com.br/produto/538690",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T08:24:19.216400+00:00"
+    },
+    "59a9ab9a79ce6f1b3d49caa9": {
+      "source": "KaBuM! (Direto)",
+      "title": "Mousepad Gamer Husky Black Frost, Control, Extra Grande, (900x400mm), Preto - HMSP003",
+      "price": 25.99,
+      "url": "https://www.kabum.com.br/produto/149803",
+      "decision": "Categoria 'outro' fora das ativas",
+      "notified": false,
+      "created_at": "2026-12-24T08:24:19.817832+00:00"
+    },
+    "f564c19d24257f216283943e": {
+      "source": "KaBuM! (Direto)",
+      "title": "Mousepad Gamer Husky Black Frost, Speed, Extra Grande (900x400mm), Preto - HMSP002",
+      "price": 29.99,
+      "url": "https://www.kabum.com.br/produto/99474",
+      "decision": "Categoria 'outro' fora das ativas",
+      "notified": false,
+      "created_at": "2026-12-24T08:24:20.010109+00:00"
+    },
+    "6f7740773eef2e2b36f5b79d": {
+      "source": "KaBuM! (Direto)",
+      "title": "Teclado e Mouse Sem Fio Dell KM3322W USB ABNT2 Preto",
+      "price": 134.1,
+      "url": "https://www.kabum.com.br/produto/415702",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T08:24:29.663830+00:00"
+    },
+    "0aa0c32e648e2d3d322a0649": {
+      "source": "KaBuM! (Direto)",
+      "title": "Headset Gamer Sem Fio Havit H2002D Pro, Drivers 53mm",
+      "price": 249.99,
+      "url": "https://www.kabum.com.br/produto/1021193",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T08:24:36.060312+00:00"
+    },
+    "351341de9138f04d9463caec": {
+      "source": "KaBuM! (Direto)",
+      "title": "Mouse Gamer Sem Fio Redragon Invader Pro, RGB, 10000 DPI, 8 Botões, Wireless, Preto - M719RGB-PRO",
+      "price": 119.99,
+      "url": "https://www.kabum.com.br/produto/610298",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T08:24:38.056547+00:00"
+    },
+    "036fee1f333ff1de934c0425": {
+      "source": "KaBuM! (Direto)",
+      "title": "Mouse Gamer Sem Fio Havit Houyi-M4 Pro X",
+      "price": 99.99,
+      "url": "https://www.kabum.com.br/produto/1021206",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T08:24:39.656420+00:00"
+    },
+    "e2cf579482202d96e4171234": {
+      "source": "KaBuM! (Direto)",
+      "title": "Headset Gamer Sem Fio Havit Fuxi H3 Preto",
+      "price": 199.99,
+      "url": "https://www.kabum.com.br/produto/519934",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T08:24:44.207518+00:00"
+    },
+    "d39d3df622d8a1bc7da0b08a": {
+      "source": "KaBuM! (Direto)",
+      "title": "Mouse Gamer Redragon Cobra, Chroma RGB, 12400 DPI, 8 Botões, Preto - M711",
+      "price": 69.99,
+      "url": "https://www.kabum.com.br/produto/94555",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T08:24:49.297264+00:00"
+    },
+    "04f19c518d34d382fbe74561": {
+      "source": "KaBuM! (Direto)",
+      "title": "Mouse Gamer sem Fio Attack Shark X11 com Base RGB Branco",
+      "price": 149.99,
+      "url": "https://www.kabum.com.br/produto/904346",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T08:26:00.229678+00:00"
+    },
+    "3be06ead2a6cabc3973591a9": {
+      "source": "KaBuM! (Direto)",
+      "title": "Suporte de Mesa Articulado para Monitor de 17\" a 32\" Ergofirst, Ajuste com Pistão a Gás, Preto - G16-C012",
+      "price": 89.99,
+      "url": "https://www.kabum.com.br/produto/905107",
+      "decision": "Categoria 'outro' fora das ativas",
+      "notified": false,
+      "created_at": "2026-12-24T08:26:00.851390+00:00"
+    },
+    "2b2e152258ee6cd7c40984d6": {
+      "source": "KaBuM! (Direto)",
+      "title": "Mouse Gamer sem Fio Attack Shark X11 com Base RGB",
+      "price": 149.99,
+      "url": "https://www.kabum.com.br/produto/904345",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T08:26:02.199862+00:00"
+    },
+    "447b21f64b3cd3015cb17c3c": {
+      "source": "KaBuM! (Direto)",
+      "title": "Gabinete Gamer Husky Dome 20, Mini Tower, M-ATX, Lateral e Frontal em Vidro, USB 3.0, 3 Ventoinhas RGB, Preto",
+      "price": 149.99,
+      "url": "https://www.kabum.com.br/produto/992307",
+      "decision": "Aprovado (gabinete, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T08:26:03.863334+00:00"
+    },
+    "91552715bc19f4650b19ba9b": {
+      "source": "KaBuM! (Direto)",
+      "title": "Gabinete Gamer Redragon Wideload Lite, Mid Tower, ATX e M-ATX, Lateral e Frontal em Vidro Temperado, Branco",
+      "price": 329.99,
+      "url": "https://www.kabum.com.br/produto/473176",
+      "decision": "Aprovado (gabinete, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T08:26:07.238178+00:00"
+    },
+    "959737324323a2795b957cde": {
+      "source": "KaBuM! (Direto)",
+      "title": "Gabinete Gamer Redragon Wideload Extreme, Mid Tower, ATX, Lateral e Frontal em Vidro Temperado Curvo, Preto - CA-605B",
+      "price": 529.99,
+      "url": "https://www.kabum.com.br/produto/545902",
+      "decision": "Aprovado (gabinete, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T08:26:10.169616+00:00"
+    },
+    "d4db65fbd2b208dfd01d232a": {
+      "source": "KaBuM! (Direto)",
+      "title": "Fonte ATX SQUAD Anchor 200W, Bivolt Manual, Prata - SFN200",
+      "price": 49.99,
+      "url": "https://www.kabum.com.br/produto/1056524",
+      "decision": "Descartado: qualidade 'comum_ou_ruim'",
+      "notified": false,
+      "created_at": "2026-12-24T08:26:10.758947+00:00"
+    },
+    "44a2bc0f9ff37e8b98c61a1e": {
+      "source": "KaBuM! (Direto)",
+      "title": "Fonte Gamer Redragon Charge, 850W, ATX, 80 Plus Bronze, Preto",
+      "price": 439.99,
+      "url": "https://www.kabum.com.br/produto/994078",
+      "decision": "Aprovado (fonte, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T08:26:12.078777+00:00"
+    },
+    "d9bd8fb57dbd6a8bafd4333e": {
+      "source": "KaBuM! (Direto)",
+      "title": "Fonte Gamer Rise Mode Elektra, 650W, Bronze, PFC Ativo, Branco",
+      "price": 289.99,
+      "url": "https://www.kabum.com.br/produto/723224",
+      "decision": "Aprovado (fonte, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T08:26:16.720303+00:00"
+    },
+    "a744400f4cc3c9474872a7c5": {
+      "source": "KaBuM! (Direto)",
+      "title": "Fonte Montech Beta 2, 850W, Preto - BETA2850W",
+      "price": 399.99,
+      "url": "https://www.kabum.com.br/produto/993320",
+      "decision": "Aprovado (fonte, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T08:26:19.025662+00:00"
+    },
+    "f6a0b2d31ba5b7094ae9ff7e": {
+      "source": "KaBuM! (Direto)",
+      "title": "Fonte Husky Flow 650W, 80 Plus Bronze, PFC Ativo, Bivolt",
+      "price": 239.99,
+      "url": "https://www.kabum.com.br/produto/1027455",
+      "decision": "Aprovado (fonte, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T08:26:21.143497+00:00"
+    },
+    "0c36d6dbbfa37f72ac659aa2": {
+      "source": "KaBuM! (Direto)",
+      "title": "Fonte Corsair CX Series CX650, 650W, 80 Plus Bronze",
+      "price": 359.99,
+      "url": "https://www.kabum.com.br/produto/516056",
+      "decision": "Aprovado (fonte, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T08:26:26.296649+00:00"
+    },
+    "d5cb40d69f6bae7d12a23027": {
+      "source": "KaBuM! (Direto)",
+      "title": "Fonte MSI MAG BN65A, 650W, 80 Plus Bronze",
+      "price": 289.99,
+      "url": "https://www.kabum.com.br/produto/1051918",
+      "decision": "Aprovado (fonte, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T08:26:28.162615+00:00"
+    },
+    "8fea6c3a7aff713cc2cfe245": {
+      "source": "KaBuM! (Direto)",
+      "title": "Placa-Mãe ASUS B850M AYW GAMING WIFI, AMD AM5, mATX, DDR5",
+      "price": 1199.99,
+      "url": "https://www.kabum.com.br/produto/942936",
+      "decision": "Aprovado (mobo, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T08:26:33.151817+00:00"
+    },
+    "a4e7e8f3d9ac93dd78ee83ee": {
+      "source": "KaBuM! (Direto)",
+      "title": "Placa-Mãe ASRock B450M Steel Legend, AMD AM4, mATX, DDR4",
+      "price": 799.99,
+      "url": "https://www.kabum.com.br/produto/100672",
+      "decision": "Aprovado (mobo, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T08:26:37.961922+00:00"
+    },
+    "1a3199378fc02185a09ac32c": {
+      "source": "KaBuM! (Direto)",
+      "title": "Placa-Mãe ASUS TUF GAMING B760M-PLUS WIFI II, Intel, DDR5",
+      "price": 1399.99,
+      "url": "https://www.kabum.com.br/produto/523144",
+      "decision": "Aprovado (mobo, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T08:26:39.671803+00:00"
+    },
+    "172cbed6bef14237d11bf4c9": {
+      "source": "KaBuM! (Direto)",
+      "title": "Placa Mãe ASUS X870 MAX GAMING WIFI7, AMD, AM5, ATX, DDR5",
+      "price": 1999.99,
+      "url": "https://www.kabum.com.br/produto/992681",
+      "decision": "Aprovado (mobo, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T08:26:44.477723+00:00"
+    },
+    "dd34292cde3768526fe1ced4": {
+      "source": "KaBuM! (Direto)",
+      "title": "Placa-Mãe Gigabyte B650M Gaming WIFI, AMD AM5, mATX, DDR5",
+      "price": 749.99,
+      "url": "https://www.kabum.com.br/produto/513870",
+      "decision": "Aprovado (mobo, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T08:26:45.983126+00:00"
+    },
+    "9bbf5597a40cb2c5e7c90f15": {
+      "source": "KaBuM! (Direto)",
+      "title": "Placa Mãe ASUS B650M-AYW Wi-Fi, AM5, mATX, DDR5",
+      "price": 749.99,
+      "url": "https://www.kabum.com.br/produto/726929",
+      "decision": "Aprovado (mobo, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T08:26:47.967802+00:00"
+    },
+    "5159de4ec66ae30d979ec391": {
+      "source": "KaBuM! (Direto)",
+      "title": "Placa-Mãe Husky Nexus H610, LGA 1700, DDR4, Micro-ATX",
+      "price": 399.99,
+      "url": "https://www.kabum.com.br/produto/692458",
+      "decision": "Aprovado (mobo, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T08:27:31.211244+00:00"
+    },
+    "618c3d65f12aa74a5db5d3d3": {
+      "source": "KaBuM! (Direto)",
+      "title": "Placa-Mãe Husky Nexus B550, DDR4, Micro-ATX",
+      "price": 489.99,
+      "url": "https://www.kabum.com.br/produto/692460",
+      "decision": "Aprovado (mobo, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T08:27:36.148220+00:00"
+    },
+    "cbf7eb2a6fb073985cc00a34": {
+      "source": "KaBuM! (Direto)",
+      "title": "Placa-Mãe Gigabyte A520M K V2 Rev. 1.0, AMD, Micro ATX, DDR4",
+      "price": 389.99,
+      "url": "https://www.kabum.com.br/produto/448251",
+      "decision": "Aprovado (mobo, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T08:27:37.626239+00:00"
+    },
+    "871198fcd2574b6c099419da": {
+      "source": "KaBuM! (Direto)",
+      "title": "Placa Mãe Gigabyte H610M K DDR4, Intel LGA 1700, Micro ATX",
+      "price": 499.99,
+      "url": "https://www.kabum.com.br/produto/636798",
+      "decision": "Aprovado (mobo, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T08:27:39.219902+00:00"
+    },
+    "704b3b57ccb2b868f927168b": {
+      "source": "KaBuM! (Direto)",
+      "title": "Placa-Mãe ASUS Prime B760M-A, Intel LGA 1700, DDR4, mATX",
+      "price": 799.99,
+      "url": "https://www.kabum.com.br/produto/404816",
+      "decision": "Aprovado (mobo, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T08:27:43.034524+00:00"
+    },
+    "a5a33aa761de8cc925d31c84": {
+      "source": "KaBuM! (Direto)",
+      "title": "Placa-Mãe ASUS TUF Gaming B650M-E, WIFI, AMD AM5, B650, DDR5, Preto",
+      "price": 1199.99,
+      "url": "https://www.kabum.com.br/produto/523145",
+      "decision": "Aprovado (mobo, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T08:27:48.309748+00:00"
+    },
+    "5d44018c3ca5e053932d09bf": {
+      "source": "KaBuM! (Direto)",
+      "title": "Placa-Mãe ASUS ROG Strix B550-F Gaming II, AMD AM4, Wi-Fi, Preto",
+      "price": 1349.99,
+      "url": "https://www.kabum.com.br/produto/264899",
+      "decision": "Aprovado (mobo, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T08:27:53.562332+00:00"
+    },
+    "f1ac9e196c5b89ff87f956a5": {
+      "source": "KaBuM! (Direto)",
+      "title": "Placa-Mãe MSI B550 Gaming WiFi6E, AMD AM4, ATX, DDR4",
+      "price": 849.99,
+      "url": "https://www.kabum.com.br/produto/1047422",
+      "decision": "Aprovado (mobo, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T08:27:57.182477+00:00"
+    },
+    "1fcd88100bef2ac1b2caefed": {
+      "source": "KaBuM! (Direto)",
+      "title": "Placa-Mãe ASUS TUF Gaming B550M-Plus, AMD AM4, mATX, DDR4",
+      "price": 799.99,
+      "url": "https://www.kabum.com.br/produto/115216",
+      "decision": "Aprovado (mobo, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T08:27:58.701665+00:00"
+    },
+    "e7fec48c196cc3b717d381e3": {
+      "source": "KaBuM! (Direto)",
+      "title": "Placa-Mãe Gigabyte B550M Aorus Elite Rev. 1.3",
+      "price": 699.99,
+      "url": "https://www.kabum.com.br/produto/114781",
+      "decision": "Aprovado (mobo, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T08:28:04.124208+00:00"
     }
   }
 }
