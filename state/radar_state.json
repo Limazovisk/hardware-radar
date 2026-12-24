@@ -3007,6 +3007,24 @@
       "decision": "Duplicado de produto ja enviado (KaBuM! (Direto))",
       "notified": false,
       "created_at": "2026-12-24T12:11:11.829804+00:00"
+    },
+    "863f72f5c73f245c9592ab2f": {
+      "source": "@promobit",
+      "title": "Processador Intel Core Ultra 5 225",
+      "price": 615.0,
+      "url": "https://ofertou.ai/dXLj-Kabum",
+      "decision": "Aprovado (cpu, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T12:16:12.832650+00:00"
+    },
+    "82cdd7adcff9fd3b21884234": {
+      "source": "@promocoesdehardware",
+      "title": "Processador Intel Core Ultra 5 225",
+      "price": 615.0,
+      "url": "https://ofertou.ai/dXLj-Kabum",
+      "decision": "Aprovado (cpu, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T12:16:14.726352+00:00"
     }
   }
 }
