@@ -2881,6 +2881,15 @@
       "decision": "Aprovado (ssd, novo)",
       "notified": true,
       "created_at": "2026-12-24T11:16:11.649917+00:00"
+    },
+    "6be4f648f0098730ab54510b": {
+      "source": "@iskandarsouza",
+      "title": "Bom diaaaa, feliz Natal a todos 🤝",
+      "price": null,
+      "url": "https://t.me/IskandarSouza/205299",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T11:22:09.506412+00:00"
     }
   }
 }
