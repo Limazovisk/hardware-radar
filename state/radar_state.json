@@ -3646,6 +3646,33 @@
       "decision": "Aprovado (periferico, novo)",
       "notified": true,
       "created_at": "2026-12-24T19:51:20.248724+00:00"
+    },
+    "802b8e772ec439b7f98e6ea4": {
+      "source": "@iskandarsouza",
+      "title": "Monitor Gamer SuperFrame Precision Ultra V4 23.6\" Curvo Full HD VA 180Hz",
+      "price": 519.0,
+      "url": "https://www.terabyteshop.com.br/produto/38329/monitor-gamer-superframe-precision-ultra-v4-236-pol-curvo-full-hd-va-180hz-rgb-freesyncg-sync-hdmidp-sfpccb-24180-fhd?p=680355&tag=vevs",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T20:41:06.189303+00:00"
+    },
+    "f19575a63021a860f67d278e": {
+      "source": "@peperaiohardware",
+      "title": "PCYES GPU Rtx 4060 GDDR6 8GB 128BITS Full Size Dual Fan - PVR40608GR6DF2",
+      "price": 2736.0,
+      "url": "https://amzn.to/3XHpw3P",
+      "decision": "Descartado: qualidade 'comum_ou_ruim'",
+      "notified": false,
+      "created_at": "2026-12-24T20:41:06.788603+00:00"
+    },
+    "3d217a7d3eb352fda44a0b48": {
+      "source": "@guigapromos",
+      "title": "AMAZON PARCELADOOO !!!",
+      "price": 2736.0,
+      "url": "https://link.amazon/B05Tw5KdO",
+      "decision": "Descartado: qualidade 'comum_ou_ruim'",
+      "notified": false,
+      "created_at": "2026-12-24T20:41:06.992269+00:00"
     }
   }
 }
