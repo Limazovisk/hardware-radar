@@ -3151,6 +3151,24 @@
       "decision": "Aprovado (gpu, novo)",
       "notified": true,
       "created_at": "2026-12-24T12:44:36.095223+00:00"
+    },
+    "9d1cb4f0471eca9e3e0e58ef": {
+      "source": "@promobit",
+      "title": "🚨 Novo Cupom KABUM",
+      "price": null,
+      "url": "http://nerdofertas.com/",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T12:50:58.427895+00:00"
+    },
+    "69e744de2a716c5ca0f1af17": {
+      "source": "@promocoesdehardware",
+      "title": "🚨 Novo Cupom KABUM",
+      "price": null,
+      "url": "http://nerdofertas.com/",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T12:50:58.431738+00:00"
     }
   }
 }
