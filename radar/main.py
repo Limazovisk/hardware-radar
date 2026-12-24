@@ -52,7 +52,9 @@ def format_alert_message(
     if verdict.note:
         lines.append(f"📝 <b>Obs:</b> {html.escape(verdict.note)}")
     lines.append(f"📡 <b>Fonte:</b> {html.escape(offer.source)}")
-    lines.append(f'🔗 <a href="{html.escape(offer.url)}">Abrir oferta</a>')
+    lines.append(f'🛒 <a href="{html.escape(offer.url)}">Abrir produto</a>')
+    if offer.coupon_url and offer.coupon_url != offer.url:
+        lines.append(f'🎟️ <a href="{html.escape(offer.coupon_url)}">Resgatar cupom da loja</a>')
     if offer.post_url and offer.post_url != offer.url:
         lines.append(f'💬 <a href="{html.escape(offer.post_url)}">Ver post original</a>')
     return "\n".join(lines)
@@ -78,7 +80,9 @@ def format_category_alert_message(
     if verdict.note:
         lines.append(f"📝 <b>Obs:</b> {html.escape(verdict.note)}")
     lines.append(f"📡 <b>Fonte:</b> {html.escape(offer.source)}")
-    lines.append(f'🔗 <a href="{html.escape(offer.url)}">Abrir oferta</a>')
+    lines.append(f'🛒 <a href="{html.escape(offer.url)}">Abrir produto</a>')
+    if offer.coupon_url and offer.coupon_url != offer.url:
+        lines.append(f'🎟️ <a href="{html.escape(offer.coupon_url)}">Resgatar cupom da loja</a>')
     if offer.post_url and offer.post_url != offer.url:
         lines.append(f'💬 <a href="{html.escape(offer.post_url)}">Ver post original</a>')
     return "\n".join(lines)

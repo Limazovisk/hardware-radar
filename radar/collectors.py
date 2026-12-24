@@ -67,6 +67,66 @@ _HARDWARE_TERMS_RE = re.compile(
 )
 
 
+_IGNORED_LINK_DOMAINS = (
+    "t.me/",
+    "telegram.me/",
+    "whatsapp.com/",
+    "linktr.ee/",
+    "instagram.com/",
+    "youtube.com/",
+    "youtu.be/",
+    "tiktok.com/",
+    "twitter.com/",
+    "x.com/",
+    "discord.gg/",
+    "discord.com/",
+)
+
+_COUPON_CTX_MARKERS = (
+    "resgate",
+    "resgatem",
+    "cupom",
+    "cupons",
+    "desta pagina",
+    "dessa pagina",
+    "link do carrinho",
+    "carrinho",
+    "todos os cupons",
+)
+
+_PRODUCT_CTX_MARKERS = (
+    "link do produto",
+    "link produto",
+    "produto:",
+    "compre aqui",
+    "comprar",
+    "oferta",
+    "link:",
+)
+
+_PRODUCT_URL_DOMAINS = (
+    "benchpromos.com.br/promocao",
+    "kabum.com.br",
+    "pichau.com.br",
+    "terabyteshop.com.br",
+    "amzn.to",
+    "amazon.com.br",
+    "mercadolivre.com.br",
+    "meli.la",
+    "tidd.ly",
+    "ofertei.net",
+)
+
+_FOOTER_CTX_MARKERS = (
+    "mais grupos",
+    "todas as redes",
+    "link geral",
+    "nosso grupo",
+    "entre no grupo",
+    "canal de ofertas",
+)
+
+
 @dataclass
 class RawOffer:
     offer_hash: str
@@ -77,6 +137,7 @@ class RawOffer:
     coupon: Optional[str]
     url: str
     post_url: str
+    coupon_url: Optional[str] = None
 
 
 def normalize_text(text: str) -> str:
@@ -118,6 +179,116 @@ def make_offer_hash(source: str, unique_key: str) -> str:
     return hashlib.sha256(f"{source}::{unique_key}".encode("utf-8")).hexdigest()[:24]
 
 
+def classify_offer_links(
+    full_text: str,
+    links: list[str],
+    fallback_url: str,
+) -> tuple[str, Optional[str]]:
+    """
+    Separa o link principal do produto do link de página de cupom (Shopee/ML etc.)
+    e descarta links de rodapé, redes sociais ou convites de grupo.
+    Analisa o segmento de texto imediatamente anterior a cada link (entre o link anterior e o atual).
+    """
+    unique_links: list[str] = []
+    seen_href: set[str] = set()
+    for raw_href in links:
+        href = raw_href.strip()
+        if not href.startswith("http"):
+            continue
+        low = href.lower()
+        if any(dom in low for dom in _IGNORED_LINK_DOMAINS):
+            continue
+        if href in seen_href:
+            continue
+        seen_href.add(href)
+        unique_links.append(href)
+
+    if not unique_links:
+        return fallback_url, None
+
+    # Localiza as posições de cada link no texto para analisar o segmento imediatamente anterior
+    positions: list[tuple[str, int, int]] = []
+    search_from = 0
+    for href in unique_links:
+        idx = full_text.find(href, search_from)
+        if idx == -1:
+            idx = full_text.find(href)
+        if idx != -1:
+            positions.append((href, idx, idx + len(href)))
+            search_from = max(search_from, idx + len(href))
+        else:
+            positions.append((href, -1, -1))
+
+    coupon_candidates: list[str] = []
+    explicit_product_candidates: list[str] = []
+    non_coupon_candidates: list[str] = []
+
+    prev_end = 0
+    for href, start, end in positions:
+        low_href = href.lower()
+        if start != -1:
+            seg_raw = full_text[max(prev_end, start - 100) : start]
+            prev_end = max(prev_end, end)
+        else:
+            seg_raw = ""
+        seg_norm = normalize_text(seg_raw)
+
+        # Ignora links claramente de rodapé/redes (ex: "Mais grupos de ofertas e cupons: https://nerdofert...")
+        if any(m in seg_norm for m in _FOOTER_CTX_MARKERS):
+            continue
+
+        # Detecta contexto explícito de produto (inclui seta para baixo / carrinho de compra no texto cru)
+        has_prod_emoji = ("\u2b07" in seg_raw) or ("\U0001f6d2" in seg_raw)
+        has_prod_marker = any(m in seg_norm for m in _PRODUCT_CTX_MARKERS) or has_prod_emoji
+        is_prod_domain = any(d in low_href for d in _PRODUCT_URL_DOMAINS)
+
+        # Detecta contexto de página de cupom / carrinho
+        is_coupon_ctx = any(m in seg_norm for m in _COUPON_CTX_MARKERS)
+
+        # Se a mesma frase contiver "cupom" e depois "link do produto" / "⬇️" antes do link,
+        # o marcador mais próximo do link vence.
+        if is_coupon_ctx and (has_prod_marker or has_prod_emoji):
+            last_coupon = max((seg_norm.rfind(m) for m in _COUPON_CTX_MARKERS), default=-1)
+            last_prod = max((seg_norm.rfind(m) for m in _PRODUCT_CTX_MARKERS), default=-1)
+            if has_prod_emoji:
+                last_prod = max(last_prod, seg_raw.rfind("\u2b07"), seg_raw.rfind("\U0001f6d2"))
+            if last_prod > last_coupon:
+                is_coupon_ctx = False
+
+        # Domínios diretos de loja raramente são apenas página de cupom (salvo se disser explicitamente "resgate")
+        if is_prod_domain and not ("resgate" in seg_norm or "resgatem" in seg_norm):
+            is_coupon_ctx = False
+
+        if is_coupon_ctx:
+            coupon_candidates.append(href)
+        else:
+            non_coupon_candidates.append(href)
+            if has_prod_marker or is_prod_domain:
+                explicit_product_candidates.append(href)
+
+    coupon_url = coupon_candidates[0] if coupon_candidates else None
+
+    if explicit_product_candidates:
+        product_url = next(
+            (u for u in explicit_product_candidates if u != coupon_url),
+            explicit_product_candidates[0],
+        )
+    elif non_coupon_candidates:
+        product_url = next(
+            (u for u in non_coupon_candidates if u != coupon_url),
+            non_coupon_candidates[0],
+        )
+    elif len(unique_links) > 1:
+        product_url = unique_links[-1]
+    else:
+        product_url = unique_links[0]
+
+    if coupon_url == product_url:
+        coupon_url = None
+
+    return product_url, coupon_url
+
+
 async def fetch_telegram_channel(
     client: httpx.AsyncClient, channel: str
 ) -> list[RawOffer]:
@@ -149,19 +320,19 @@ async def fetch_telegram_channel(
             lines[0],
         )[:180]
 
-        # Extrai links externos da oferta (evitando links de convite/grupo do Telegram)
+        # Extrai links externos da oferta (classificando produto vs cupom e ignorando rodapé/redes)
         external_links: list[str] = []
         for a in text_div.find_all("a", href=True):
             href = a["href"].strip()
             if not href.startswith("http"):
                 continue
             low = href.lower()
-            if "t.me/" in low or "telegram.me/" in low or "whatsapp.com/" in low:
+            if any(dom in low for dom in _IGNORED_LINK_DOMAINS):
                 continue
             external_links.append(href)
 
         post_url = f"https://t.me/{post_id}" if post_id else url
-        offer_url = external_links[0] if external_links else post_url
+        offer_url, coupon_url = classify_offer_links(full_text, external_links, post_url)
         price = extract_price_brl(full_text)
         coupon = extract_coupon(full_text)
         offer_hash = make_offer_hash(f"tg:@{channel}", post_id or title)
@@ -176,6 +347,7 @@ async def fetch_telegram_channel(
                 coupon=coupon,
                 url=offer_url,
                 post_url=post_url,
+                coupon_url=coupon_url,
             )
         )
 
