@@ -1,0 +1,1001 @@
+{
+  "version": 2,
+  "next_watch_id": 1,
+  "next_source_id": 7,
+  "telegram_offset": 703627027,
+  "bootstrapped": true,
+  "auto_condition": "ambos",
+  "auto_categories": {
+    "gpu": true,
+    "cpu": true,
+    "ram": true,
+    "ssd": true,
+    "mobo": true,
+    "fonte": true,
+    "gabinete": true,
+    "periferico": true
+  },
+  "watchlist": [],
+  "sources": [
+    {
+      "id": 1,
+      "kind": "telegram",
+      "target": "guigapromos",
+      "enabled": true,
+      "created_at": "2026-12-24T06:09:10.588677+00:00"
+    },
+    {
+      "id": 2,
+      "kind": "telegram",
+      "target": "benchpromos",
+      "enabled": true,
+      "created_at": "2026-12-24T06:09:10.588677+00:00"
+    },
+    {
+      "id": 3,
+      "kind": "telegram",
+      "target": "peperaiohardware",
+      "enabled": true,
+      "created_at": "2026-12-24T06:09:10.588677+00:00"
+    },
+    {
+      "id": 4,
+      "kind": "telegram",
+      "target": "promocoesdehardware",
+      "enabled": true,
+      "created_at": "2026-12-24T06:09:10.588677+00:00"
+    },
+    {
+      "id": 5,
+      "kind": "telegram",
+      "target": "iskandarsouza",
+      "enabled": true,
+      "created_at": "2026-12-24T06:09:10.588677+00:00"
+    },
+    {
+      "id": 6,
+      "kind": "telegram",
+      "target": "ofertaspcgamer",
+      "enabled": true,
+      "created_at": "2026-12-24T06:09:10.588677+00:00"
+    }
+  ],
+  "seen_offers": {
+    "f6b24ab7800fbf5e7cdd1290": {
+      "source": "@ofertaspcgamer",
+      "title": "Headset Gamer Redragon Zeus Pro Preto Sem Fio",
+      "price": 318.99,
+      "url": "https://amzn.to/4qC8DQF",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T06:09:14.511841+00:00"
+    },
+    "5e40b55a5bd3c73d7965552a": {
+      "source": "@ofertaspcgamer",
+      "title": "Caixa de Som Speaker Philco PBS45BT Extreme Bluetooth V5.3 40W",
+      "price": 149.9,
+      "url": "https://amzn.to/4aGMZpD",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:14.512882+00:00"
+    },
+    "299d2202ed4a7f5259dde79f": {
+      "source": "@ofertaspcgamer",
+      "title": "Caixa de Som HYPERBOOM 1000 WAAW by ALOK, À Prova D'Água, Até 12h de Autonomia, TWS, 180W RMS",
+      "price": 1197.0,
+      "url": "https://amzn.to/4qBKqKn",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:14.513611+00:00"
+    },
+    "483f06803e5704a89408658e": {
+      "source": "@ofertaspcgamer",
+      "title": "Channel photo updated",
+      "price": null,
+      "url": "https://t.me/ofertasPCGamer/2",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:14.514078+00:00"
+    },
+    "d1b46cc549802e8a684ad57d": {
+      "source": "@ofertaspcgamer",
+      "title": "Channel created",
+      "price": null,
+      "url": "https://t.me/ofertasPCGamer/1",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:14.514481+00:00"
+    },
+    "5603469264fd214a402bfdc0": {
+      "source": "@iskandarsouza",
+      "title": "Cupom ML MELIGE esgotado!",
+      "price": null,
+      "url": "https://t.me/IskandarSouza/205295",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:14.514925+00:00"
+    },
+    "6bb4905ade0db334dc70b48b": {
+      "source": "@iskandarsouza",
+      "title": "✨ Novo cupom Kabum ✨",
+      "price": null,
+      "url": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=1062989&clickref=vevsfps&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FKORUJAO",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:14.515375+00:00"
+    },
+    "46855eaa40ec38b69f866004": {
+      "source": "@iskandarsouza",
+      "title": "✨ Novo Cupom Shopee ✨",
+      "price": 30.0,
+      "url": "https://s.shopee.com.br/8AUdMMNQf9",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:14.515864+00:00"
+    },
+    "332a90aa540270fc036aa5c3": {
+      "source": "@iskandarsouza",
+      "title": "✨ Novo Cupom Mercado Livre ✨",
+      "price": 40.0,
+      "url": "https://meli.la/2iAPj1T",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:14.516311+00:00"
+    },
+    "0999edb1adc3f928d6bc6364": {
+      "source": "@iskandarsouza",
+      "title": "‼️ Vídeo NOVO no Canal!",
+      "price": null,
+      "url": "https://youtu.be/wGwFHMgDlmg",
+      "decision": "Descartado: nao e oferta ativa (nao_oferta)",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:14.667445+00:00"
+    },
+    "5b801e605f81e4722aa679f3": {
+      "source": "@iskandarsouza",
+      "title": "🔥 Console Nintendo Switch 2 Novo, Nacional com NF",
+      "price": 100.0,
+      "url": "https://s.shopee.com.br/8AUdMMNQf9",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:14.668244+00:00"
+    },
+    "b0d8baa0b08fc3b2ce73430f": {
+      "source": "@iskandarsouza",
+      "title": "🆘 #Shopee - Smart TV LG 4K UHD OLED evo AI WebOS 26 2026 55\"",
+      "price": 6025.13,
+      "url": "https://ofertei.net/shp/EOi2mgNk",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:14.668923+00:00"
+    },
+    "511bcba5b124d017e7649098": {
+      "source": "@iskandarsouza",
+      "title": "Placa Mãe ASUS B650M-AYW Wi-Fi, AM5, mATX, DDR5",
+      "price": 674.0,
+      "url": "https://s.shopee.com.br/8AUdMMNQf9",
+      "decision": "Aprovado (mobo, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T06:09:17.298022+00:00"
+    },
+    "36d91be7562e632f8ef0265b": {
+      "source": "@iskandarsouza",
+      "title": "Placa Mãe MSI B840M Gaming WiFi 6E AM5 DDR5 mATX",
+      "price": 642.0,
+      "url": "https://s.shopee.com.br/8AUdMMNQf9",
+      "decision": "Aprovado (mobo, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T06:09:19.113170+00:00"
+    },
+    "f67166cc1686b030e002e251": {
+      "source": "@iskandarsouza",
+      "title": "🔥 Inova caixa de som blootooth Portátil Go 4 Com Bateria Esportiva À Prova D 'Água pen drive FM TWS caixinha de som",
+      "price": 55.92,
+      "url": "https://s.shopee.com.br/8AUdMMNQf9",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:19.114173+00:00"
+    },
+    "db63fd072abff796e370df97": {
+      "source": "@iskandarsouza",
+      "title": "🔥 Volante Logitech G920 Driving Force para Xbox Series X|S, Xbox One e PC - 941-000122",
+      "price": 100.0,
+      "url": "https://s.shopee.com.br/8AUdMMNQf9",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:19.114924+00:00"
+    },
+    "27e932e450277c67ae8e19f5": {
+      "source": "@iskandarsouza",
+      "title": "Kit 3 Ventoinhas Cooler Fan ARGB Estilo Ring Anel 120mm",
+      "price": 55.9,
+      "url": "https://s.shopee.com.br/8AUdMMNQf9",
+      "decision": "Aprovado (gabinete, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T06:09:21.523668+00:00"
+    },
+    "61de39deda4fbd452260203c": {
+      "source": "@iskandarsouza",
+      "title": "Placa de Vídeo ASUS NVIDIA GeForce RTX 5060 Ti Dual OC Edition 8GB",
+      "price": 3882.0,
+      "url": "https://s.shopee.com.br/8AUdMMNQf9",
+      "decision": "Aprovado (gpu, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T06:09:24.992238+00:00"
+    },
+    "702b275609631cb0880dd657": {
+      "source": "@iskandarsouza",
+      "title": "🔥 RTX 5070 Placa de Video GeForce NVIDIA PALIT RTX5070 12GB INFINITY 3 GDDR7 NE75070019K9-GB2050S",
+      "price": 100.0,
+      "url": "https://s.shopee.com.br/8AUdMMNQf9",
+      "decision": "Ignorado no bootstrap inicial (limite de tempo/eval)",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:24.993168+00:00"
+    },
+    "a3cd9836cbe91031071e5500": {
+      "source": "@iskandarsouza",
+      "title": "🔥 Memoria Ram DDR5 8GB 4800mhz 5600mhz NOTEBOOKS Adata/Sk Hynix/Samsung/Zilia SODIMM",
+      "price": 100.0,
+      "url": "https://s.shopee.com.br/8AUdMMNQf9",
+      "decision": "Ignorado no bootstrap inicial (limite de tempo/eval)",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:24.993891+00:00"
+    },
+    "c57dff46f14a122172b06156": {
+      "source": "@iskandarsouza",
+      "title": "✨ Memória Ram DDR5 16GB 5600MHZ SODIMM, Para Notebook-Laptop Cl40 Sodimm Crucial/SK HYNIX/ADATA/SAMSUNG/ZILIA/HANA ELETRON",
+      "price": 1562.0,
+      "url": "https://s.shopee.com.br/8AUdMMNQf9",
+      "decision": "Ignorado no bootstrap inicial (limite de tempo/eval)",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:24.994432+00:00"
+    },
+    "7ee276ea02438e4646028cf4": {
+      "source": "@iskandarsouza",
+      "title": "🔥 YESOP Cadeira De Escritório Ergonômica Com Apoio Lombar E De Pernas Assento Zero Gravity Cor Preto",
+      "price": 781.0,
+      "url": "https://s.shopee.com.br/8AUdMMNQf9",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:24.994957+00:00"
+    },
+    "13ea4e7680d06686ea64a28a": {
+      "source": "@iskandarsouza",
+      "title": "🆘 #Shopee - Cadeira de Escritório Presidente Ergonômica Giratória Modelo Toledo Cor Preta Certificada NR17",
+      "price": 100.0,
+      "url": "https://ofertei.net/shp/fXx6rVmC",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:24.995625+00:00"
+    },
+    "b455d7b599a1e621e2f879bc": {
+      "source": "@iskandarsouza",
+      "title": "🔥 Water Cooler MACH1 PROMAX ARGB, 360mm, AMD e Intel, Preto - ICEM360BK Pro Max",
+      "price": 256.0,
+      "url": "https://s.shopee.com.br/8AUdMMNQf9",
+      "decision": "Ignorado no bootstrap inicial (limite de tempo/eval)",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:24.996176+00:00"
+    },
+    "3ab8baae0860a92f465998db": {
+      "source": "@promocoesdehardware",
+      "title": "➡️ Monitor Lenovo 19.5 LED E201b Vga/Hdmi/Vesa 63A0KAR1BR",
+      "price": 313.0,
+      "url": "https://link.amazon/B0fJx6hZJ",
+      "decision": "Ignorado no bootstrap inicial (limite de tempo/eval)",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:24.996734+00:00"
+    },
+    "e8d50d8536664cd9eee96999": {
+      "source": "@promocoesdehardware",
+      "title": "➡️ Fone de Ouvido Bluetooth Samsung Buds Core com Microfone Cancelamento de Ruído",
+      "price": 159.0,
+      "url": "https://ofertou.ai/wRL7-Magalu",
+      "decision": "Ignorado no bootstrap inicial (limite de tempo/eval)",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:24.997256+00:00"
+    },
+    "a6e7703b50b00c1244c338ea": {
+      "source": "@promocoesdehardware",
+      "title": "➡️ Monitor Gamer TCL 25G64 25\" Full HD Preto",
+      "price": 999.0,
+      "url": "https://s.shopee.com.br/8AXwFhsLYn",
+      "decision": "Ignorado no bootstrap inicial (limite de tempo/eval)",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:24.997809+00:00"
+    },
+    "3d0bac899e23c69b442c63a9": {
+      "source": "@promocoesdehardware",
+      "title": "➡️ Kit 3 Ventoinha Cooler Fan ARGB Estilo Ring Anel 120mm Gabinete PC Gamer 5V 3 Pinos Aura Sync 1300 RPM Silencioso",
+      "price": 55.0,
+      "url": "https://s.shopee.com.br/8AXwFhsLYn",
+      "decision": "Ignorado no bootstrap inicial (limite de tempo/eval)",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:24.998376+00:00"
+    },
+    "1c07f841fe2b447df5177557": {
+      "source": "@promocoesdehardware",
+      "title": "➡️ Monitor Gamer LG 25G523B-B.AWZM 25\" Full HD Preto UltraGear Bivolt",
+      "price": 606.0,
+      "url": "https://s.shopee.com.br/3qPbqOF8NH",
+      "decision": "Ignorado no bootstrap inicial (limite de tempo/eval)",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:24.998899+00:00"
+    },
+    "ec81f520b3a44faafa2871f7": {
+      "source": "@promocoesdehardware",
+      "title": "➡️ Monitor Gamer MSI Mag 25\", Full Hd, 200Hz, 0.5ms, Rapid IPS, FreeSync Premium, HDR Ready, Preto",
+      "price": 623.0,
+      "url": "https://s.shopee.com.br/3qPbqOF8NH",
+      "decision": "Ignorado no bootstrap inicial (limite de tempo/eval)",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:24.999453+00:00"
+    },
+    "cf9eabdc42a6bccb59ddfbf2": {
+      "source": "@promocoesdehardware",
+      "title": "🚨 Novo Cupom KABUM",
+      "price": null,
+      "url": "https://ofertou.ai/7nbX-Kabum",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:25.000048+00:00"
+    },
+    "c3a9a95daedd88deb73190e5": {
+      "source": "@promocoesdehardware",
+      "title": "➡️ Placa de Video Palit RTX 5070 INFINITY 3 NVIDIA GeForce, 12GB, GDDR7, 192bit 3-DP e HDMI NE75070019K9-GB2050S",
+      "price": 6159.99,
+      "url": "https://ofertou.ai/wbLQ-Kabum",
+      "decision": "Ignorado no bootstrap inicial (limite de tempo/eval)",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:25.000611+00:00"
+    },
+    "82a6dbf0b6667504854988e0": {
+      "source": "@promocoesdehardware",
+      "title": "➡️ Volante Logitech PRO WHEEL para Xbox Series X|S, Xbox One e PC 941-000193",
+      "price": 4979.0,
+      "url": "https://ofertou.ai/RWF6-Kabum",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:25.001180+00:00"
+    },
+    "6af95450169b846e44ad012b": {
+      "source": "@promocoesdehardware",
+      "title": "➡️ Volante Logitech PRO WHEEL para PS5, PS4 e PC 941-000176",
+      "price": 5513.0,
+      "url": "https://ofertou.ai/clqi-Kabum",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:25.001784+00:00"
+    },
+    "3d92bcee8f4fa35cec833d15": {
+      "source": "@promocoesdehardware",
+      "title": "🚨 Novo Cupom KABUM",
+      "price": null,
+      "url": "https://ofertou.ai/e1V3-Kabum",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:25.002390+00:00"
+    },
+    "b493041f95a7366876f5356e": {
+      "source": "@promocoesdehardware",
+      "title": "➡️ Placa de Vídeo MSI RTX 5060 Shadow 2X OC NVIDIA GeForce, 8GB, GDDR7, 128-bit 912-V537-038",
+      "price": 3404.0,
+      "url": "https://s.shopee.com.br/8AXwFhsLYn",
+      "decision": "Ignorado no bootstrap inicial (limite de tempo/eval)",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:25.002990+00:00"
+    },
+    "68ce5efcb2621e966add97f7": {
+      "source": "@promocoesdehardware",
+      "title": "➡️ Water Cooler Gigabyte Eagle 360 ARGB 360MM Preto",
+      "price": 285.0,
+      "url": "https://s.shopee.com.br/8AXwFhsLYn",
+      "decision": "Ignorado no bootstrap inicial (limite de tempo/eval)",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:25.003554+00:00"
+    },
+    "479d6e766a85198319a5e385": {
+      "source": "@promocoesdehardware",
+      "title": "➡️ Air Cooler MACH1 BOREAL, Digital, ARGB, AMD e Intel, 120mm, Preto B40-DIG-ARGB V2",
+      "price": 107.0,
+      "url": "https://s.shopee.com.br/8AXwFhsLYn",
+      "decision": "Ignorado no bootstrap inicial (limite de tempo/eval)",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:25.004134+00:00"
+    },
+    "332e00d593401087ae7f86fc": {
+      "source": "@promocoesdehardware",
+      "title": "➡️ Teclado Magnético Akko Tac75 He Preto 🇧🇷 Envio do Brasil",
+      "price": 205.0,
+      "url": "https://a.aliexpress.com/_c4eMj7ih",
+      "decision": "Ignorado no bootstrap inicial (limite de tempo/eval)",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:25.006158+00:00"
+    },
+    "c294237606352abb62492dcd": {
+      "source": "@promocoesdehardware",
+      "title": "➡️ Memória RAM CUSU DDR4 3200mhz XMP 1.35v",
+      "price": 316.0,
+      "url": "https://a.aliexpress.com/_c3emLbqd",
+      "decision": "Ignorado no bootstrap inicial (limite de tempo/eval)",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:25.006810+00:00"
+    },
+    "d8f9ff2170e5cca358e1801a": {
+      "source": "@promocoesdehardware",
+      "title": "➡️ Kit 5 Fans ARGB 120mm Gabinete Gamer 5V 3 Pinos 1300 RPM Silencioso Controle De Luz RGB PC Desktop",
+      "price": 99.0,
+      "url": "https://s.shopee.com.br/8AXwFhsLYn",
+      "decision": "Ignorado no bootstrap inicial (limite de tempo/eval)",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:25.007454+00:00"
+    },
+    "d4aa9a272a9c291a2bfd0543": {
+      "source": "@promocoesdehardware",
+      "title": "➡️ Monitor Gamer MSI MAG 25\", Full HD, 200Hz, 0.5ms, Rapid IPS, FreeSync Premium, HDR Ready, Preto MAG 255F E20",
+      "price": 623.0,
+      "url": "https://s.shopee.com.br/8AXwFhsLYn",
+      "decision": "Ignorado no bootstrap inicial (limite de tempo/eval)",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:25.008082+00:00"
+    },
+    "b274ba086e76096fed1c6b39": {
+      "source": "@promocoesdehardware",
+      "title": "➡️ Kit 3 Ventoinha Cooler Fan ARGB Estilo Ring Anel 120mm Gabinete PC Gamer 5V 3 Pinos Aura Sync 1300 RPM Silencioso",
+      "price": 55.0,
+      "url": "https://s.shopee.com.br/8AXwFhsLYn",
+      "decision": "Ignorado no bootstrap inicial (limite de tempo/eval)",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:25.008788+00:00"
+    },
+    "222d3ac095860aa61d17688a": {
+      "source": "@promocoesdehardware",
+      "title": "➡️ Placa Mãe ASUS B650M-AYW Wi-Fi, AM5, mATX, DDR5, Wi-fi, Bluetooth 90MB1KI0-M0EAY0",
+      "price": 674.0,
+      "url": "https://s.shopee.com.br/8AXwFhsLYn",
+      "decision": "Ignorado no bootstrap inicial (limite de tempo/eval)",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:25.009425+00:00"
+    },
+    "20d148cc6cdd0b81e4d6dfef": {
+      "source": "@peperaiohardware",
+      "title": "👀 Chaves de Windows e Office na GVGMall",
+      "price": 57.0,
+      "url": "https://br.gvgmall.com/gvg/GPH-10H",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:25.010066+00:00"
+    },
+    "b0952e7746e34189c3aaa686": {
+      "source": "@peperaiohardware",
+      "title": "🔥 Cupom Shopee",
+      "price": 30.0,
+      "url": "https://s.shopee.com.br/6L71bNr3YS",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:25.010709+00:00"
+    },
+    "af52a699ae91ae8895085768": {
+      "source": "@peperaiohardware",
+      "title": "🔥 Cupom Mercado Livre",
+      "price": 40.0,
+      "url": "https://mercadolivre.com/sec/1N9WRdF",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:25.011395+00:00"
+    },
+    "5065c2e4196cf341ef86abf1": {
+      "source": "@peperaiohardware",
+      "title": "Últimos minutos! Próximo Cupom Mercado Livre",
+      "price": 40.0,
+      "url": "https://meli.la/2tdsUbS",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:25.012116+00:00"
+    },
+    "d7140016f7018c99befd3941": {
+      "source": "@peperaiohardware",
+      "title": "Fone de Ouvido Bluetooth Samsung Buds Core com Microfone Cancelamento de Ruído Esportivo Intra-auricular True Wireless Branco",
+      "price": 159.0,
+      "url": "https://oferta.peperaio.com/001CWXQG-Magalu",
+      "decision": "Ignorado no bootstrap inicial (limite de tempo/eval)",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:25.012787+00:00"
+    },
+    "56267d96616498224367f832": {
+      "source": "@peperaiohardware",
+      "title": "Monitor LG UltraGear ™ OLED 27GX704A-B 27\" QHD 0.03ms (GtG) 240Hz NVIDIA G-SYNC AMD FreeSync Premium Pro Vesa Cle",
+      "price": 3335.0,
+      "url": "https://s.shopee.com.br/1gLBqCuo8G",
+      "decision": "Ignorado no bootstrap inicial (limite de tempo/eval)",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:25.013441+00:00"
+    },
+    "ee59e9484f4f627112b8f0e1": {
+      "source": "@peperaiohardware",
+      "title": "ARTBOX3D Suporte Vertical De Placa De Video 8cm-12cm Diversas Cores (Preto)",
+      "price": 25.0,
+      "url": "https://amzn.to/4lr2p7h",
+      "decision": "Ignorado no bootstrap inicial (limite de tempo/eval)",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:25.014073+00:00"
+    },
+    "1a98103047fc9d409063c910": {
+      "source": "@peperaiohardware",
+      "title": "Caixa de Som Speaker Philco PBS45BT Extreme Bluetooth V5.3 40W",
+      "price": 179.0,
+      "url": "https://s.shopee.com.br/LpoEZBh8A",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:25.014787+00:00"
+    },
+    "3fefcaf39aea1a3fc11d052f": {
+      "source": "@peperaiohardware",
+      "title": "Inova caixa de som blootooth Portátil Go 4 Com Bateria Esportiva À Prova D 'Água pen drive FM TWS caixinha de som",
+      "price": 55.0,
+      "url": "https://s.shopee.com.br/3qPgNot8pA",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:25.015523+00:00"
+    },
+    "ef1f999c9b0f8dd01727750b": {
+      "source": "@peperaiohardware",
+      "title": "🔥 Cupom Shopee",
+      "price": null,
+      "url": "https://s.shopee.com.br/20y2C3wY2Z",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:25.016209+00:00"
+    },
+    "28164fe6492431fb08df025f": {
+      "source": "@peperaiohardware",
+      "title": "Monitor Gamer LG 25G523B-B.AWZM 25\" Full HD Preto UltraGear Bivolt",
+      "price": 606.0,
+      "url": "https://s.shopee.com.br/20y2BH3D7b",
+      "decision": "Ignorado no bootstrap inicial (limite de tempo/eval)",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:25.016916+00:00"
+    },
+    "ee7239ba30e1cf1fe59dd0d8": {
+      "source": "@peperaiohardware",
+      "title": "Monitor Gamer MSI MAG 25\", Full HD, 200Hz, 0.5ms, Rapid IPS, FreeSync Premium, HDR Ready, Preto - MAG 255F E20",
+      "price": 623.0,
+      "url": "https://s.shopee.com.br/6VQRXXQ54m",
+      "decision": "Ignorado no bootstrap inicial (limite de tempo/eval)",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:25.017620+00:00"
+    },
+    "250966411b2b0a875e49a276": {
+      "source": "@peperaiohardware",
+      "title": "🔥 Cupom Shopee",
+      "price": 20.0,
+      "url": "https://s.shopee.com.br/8poMJO1E3E",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:25.018325+00:00"
+    },
+    "a70ecf777f1c50d409d4275d": {
+      "source": "@peperaiohardware",
+      "title": "Próximo Cupom Mercado Livre",
+      "price": 40.0,
+      "url": "https://meli.la/2tdsUbS",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:25.019100+00:00"
+    },
+    "6c7c12d9b000fb73f9019eb6": {
+      "source": "@peperaiohardware",
+      "title": "🔥 Cupom Shopee",
+      "price": 20.0,
+      "url": "https://s.shopee.com.br/4LLwq12zF9",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:25.019835+00:00"
+    },
+    "13a029583bbf03a04e4138d5": {
+      "source": "@peperaiohardware",
+      "title": "🔥 Cupom Mercado Livre",
+      "price": 30.0,
+      "url": "https://meli.la/1Kbgdri",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:25.020601+00:00"
+    },
+    "152da494435d49f2f2c06a05": {
+      "source": "@peperaiohardware",
+      "title": "Placa Mae Asus Prime A620Am K Amd Am5 Matx Ddr5 90Mb1Gx0 M0Eay0",
+      "price": 389.0,
+      "url": "https://oferta.peperaio.com/003Le6JM-Kabum",
+      "decision": "Ignorado no bootstrap inicial (limite de tempo/eval)",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:25.021320+00:00"
+    },
+    "e637ab9c64b3829c9c329421": {
+      "source": "@peperaiohardware",
+      "title": "Cadeira de Escritório Redragon Office Hela Cinza/Branco C214-W",
+      "price": 419.0,
+      "url": "https://amzn.to/4A6TLOU",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:25.022057+00:00"
+    },
+    "4886195cebb51cae3daf3794": {
+      "source": "@peperaiohardware",
+      "title": "Placa Mae Asus H610M Ayw D4 Intel Lga 1700 H610 Ddr4 M Atx 90Mb1Gf0 M0Eay0",
+      "price": 629.0,
+      "url": "https://oferta.peperaio.com/0048EZHG-Kabum",
+      "decision": "Ignorado no bootstrap inicial (limite de tempo/eval)",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:25.022862+00:00"
+    },
+    "f40139e98ebd3b8e56bfa53f": {
+      "source": "@peperaiohardware",
+      "title": "Monitor Gamer Msi Mag 25 Full Hd 200Hz 0 5Ms Rapid Ips Freesync Premium Hdr Ready Preto Mag 255F E20",
+      "price": 629.0,
+      "url": "https://oferta.peperaio.com/004shBfW-Kabum",
+      "decision": "Ignorado no bootstrap inicial (limite de tempo/eval)",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:25.023556+00:00"
+    },
+    "883eebe505c45bda8e06da97": {
+      "source": "@benchpromos",
+      "title": "⭐️ PARCELADO! ⭐️",
+      "price": 539.4,
+      "url": "https://benchpromos.com.br/promocao/fone-de-ouvido-sem-fio-gamer-sony-pulse-explore-bluetooth-cancelamento-de-ruido-pc-ps5-e-dispositivo-movel-branco--cfizwe1l/cmy0kdbqk000wqm073z7ngrkv",
+      "decision": "Ignorado no bootstrap inicial (limite de tempo/eval)",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:25.024303+00:00"
+    },
+    "44e2a4e5a857b6de46804544": {
+      "source": "@benchpromos",
+      "title": "🔥 Volante Logitech PRO WHEEL para Xbox Series X|S, Xbox One e PC - R$ 5.099,40 🔥 #anúncio",
+      "price": 5099.4,
+      "url": "https://benchpromos.com.br/promocao/volante-logitech-pro-wheel-para-xbox-series-xs-xbox-one-e-pc/cmy0kbyey000xsc086bkq9kpx",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:25.025099+00:00"
+    },
+    "040dfcdc29ce589a9d46548e": {
+      "source": "@benchpromos",
+      "title": "🔥 Console Nintendo Switch 2 The Legend of Zelda 40th Anniversary Edition (Importado Europa) - R$ 4.870,48 🔥 #anúncio",
+      "price": 4870.48,
+      "url": "https://benchpromos.com.br/promocao/console-nintendo-switch-2-the-legend-of-zelda-40th-anniversary-edition-importado-europa/cmxz3mat7000xlj07ykppd81z",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:25.025892+00:00"
+    },
+    "51b121a03d0e954a7718ece4": {
+      "source": "@benchpromos",
+      "title": "🔥 The Legend of Zelda: Ocarina of Time Nintendo Switch 2 (Capa Foil Limitada) - R$ 443,33 🔥 #anúncio",
+      "price": 443.33,
+      "url": "https://benchpromos.com.br/promocao/the-legend-of-zelda-ocarina-of-time-nintendo-switch-2-capa-foil-limitada/cmxz3jn26000lsc08qvo0t9rx",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:25.026698+00:00"
+    },
+    "dfae94551c1c676d473f3268": {
+      "source": "@benchpromos",
+      "title": "⭐️ LANÇAMENTO! ⭐️",
+      "price": 11969.15,
+      "url": "https://benchpromos.com.br/promocao/notebook-asus-tuf-gaming-16-fx610jmtu101w-intel-core-i7-14650hx-rtx-5050-16gb-ram-512gb-ssd-windows-11-home/cmxz3btt60014ms07t4dgkudm",
+      "decision": "Ignorado no bootstrap inicial (limite de tempo/eval)",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:25.027523+00:00"
+    },
+    "d7ed5ee4656e590bb755aebd": {
+      "source": "@benchpromos",
+      "title": "⭐️ LANÇAMENTO! ⭐️",
+      "price": 9404.15,
+      "url": "https://benchpromos.com.br/promocao/notebook-asus-tuf-gaming-16-fx610jhtu107w-intel-core-i5-14450hx-rtx-5050-16gb-ram-512gb-ssd-windows-11-home/cmxz382d6000qmk08i097z3tn",
+      "decision": "Ignorado no bootstrap inicial (limite de tempo/eval)",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:25.028390+00:00"
+    },
+    "b3f7bd3f7b3bc0b01602552b": {
+      "source": "@benchpromos",
+      "title": "🔥 Microfone Condensador Fifine AmpliGame AM6 - R$ 176,69 🔥 #anúncio",
+      "price": 176.69,
+      "url": "https://benchpromos.com.br/promocao/microfone-condensador-fifine-ampligame-am6/cmxz24806000wqv07cfh6ooqb",
+      "decision": "Ignorado no bootstrap inicial (limite de tempo/eval)",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:25.029165+00:00"
+    },
+    "9403eb7ce4d08f337a195e3a": {
+      "source": "@benchpromos",
+      "title": "🔥 Bundle Nintendo Switch 2 + Nintendo Switch Sports Resort + 3 Meses de Assinatura Nintendo Switch Online - R$ 3.599,10 🔥 #anúncio",
+      "price": 3599.1,
+      "url": "https://benchpromos.com.br/promocao/bundle-nintendo-switch-2--nintendo-switch-sports-resort--3-meses-de-assinatura-nintendo-switch-online/cmxz22ojm000qqm0757ud0pd3",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:25.030032+00:00"
+    },
+    "80bad14ebf7bdfa4ec0a29a4": {
+      "source": "@benchpromos",
+      "title": "🔥 Fones de ouvido Bluetooth Samsung Galaxy Buds Core, Branco - R$ 159,00 🔥 #anúncio",
+      "price": 159.0,
+      "url": "https://benchpromos.com.br/promocao/fones-de-ouvido-bluetooth-samsung-galaxy-buds-core-branco/cmxz02kli000poa07om1osg7k",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:25.030892+00:00"
+    },
+    "9faefdc1074ec836d543ab02": {
+      "source": "@benchpromos",
+      "title": "🔥 Elgato Stream Deck +, Tela LCD, 8 Teclas, 4 Dials, 1 tela touch, USB, Preto - 10GBD9901 - R$ 683,99 🔥 #anúncio",
+      "price": 683.99,
+      "url": "https://benchpromos.com.br/promocao/elgato-stream-deck--tela-lcd-8-teclas-4-dials-1-tela-touch-usb-preto--10gbd9901/cmxtg6osp000spc07ievd9iwu",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:25.031775+00:00"
+    },
+    "30b29682eab6b991aa0ccd46": {
+      "source": "@benchpromos",
+      "title": "⭐️ PREÇO HISTÓRICO! ⭐️",
+      "price": 773.99,
+      "url": "https://benchpromos.com.br/promocao/microfone-condesador-elgato-wave-3-mk2/cmxtg48ve000vqi07bls5c9bd",
+      "decision": "Ignorado no bootstrap inicial (limite de tempo/eval)",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:25.032603+00:00"
+    },
+    "e4d240d8afcc671fe4d9fcf9": {
+      "source": "@benchpromos",
+      "title": "🔥 Monitor ROG Strix XG34WCDMS 34\" OLED QHD 280Hz - R$ 6.649,99 🔥 #anúncio",
+      "price": 6649.99,
+      "url": "https://benchpromos.com.br/promocao/monitor-rog-strix-xg34wcdms-34-oled-qhd-280hz/cmxtg2wfj000rqi07a5m7av9n",
+      "decision": "Ignorado no bootstrap inicial (limite de tempo/eval)",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:25.033439+00:00"
+    },
+    "99918f515d36d9bbee711b6c": {
+      "source": "@benchpromos",
+      "title": "🔥 Monitor ASUS ROG Swift PG27AQWP-GR Edition 20 27\" OLED Dual Mode QHD 540Hz / HD 720Hz - R$ 9.499,99 🔥 #anúncio",
+      "price": 9499.99,
+      "url": "https://benchpromos.com.br/promocao/monitor-asus-rog-swift-pg27aqwpgr-edition-20-27-oled-dual-mode-qhd-540hz--hd-720hz/cmxtg2mj7000opc07kq79wt2z",
+      "decision": "Ignorado no bootstrap inicial (limite de tempo/eval)",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:25.034338+00:00"
+    },
+    "a6f8301ba1d23cfe161d2fa9": {
+      "source": "@benchpromos",
+      "title": "🔥 Monitor MSI MAG 275QF E20 27\" IPS QHD 200Hz - R$ 999,99 🔥 #anúncio",
+      "price": 999.99,
+      "url": "https://benchpromos.com.br/promocao/monitor-msi-mag-275qf-e20-27-ips-qhd-200hz/cmxtffpiv000vus07dhhiokq9",
+      "decision": "Ignorado no bootstrap inicial (limite de tempo/eval)",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:25.035168+00:00"
+    },
+    "4afae85bd25ee3a50e7e7d4a": {
+      "source": "@benchpromos",
+      "title": "🔥 Monitor Husky Boreal HMG00727 27\" OLED QHD 240Hz - R$ 2.399,99 🔥 #anúncio",
+      "price": 2399.99,
+      "url": "https://benchpromos.com.br/promocao/monitor-husky-boreal-hmg00727-27-oled-qhd-240hz/cmxtfapcr000nqi071krn0a1q",
+      "decision": "Ignorado no bootstrap inicial (limite de tempo/eval)",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:25.036080+00:00"
+    },
+    "028b066601918fb146d65035": {
+      "source": "@benchpromos",
+      "title": "🔥 Monitor LG UltraGear GX7 27GX790B-B 27\" OLED Dual Mode QHD 540Hz / HD 720Hz - R$ 5.034,05 🔥 #anúncio",
+      "price": 5034.05,
+      "url": "https://benchpromos.com.br/promocao/monitor-lg-ultragear-gx7-27gx790bb-27-oled-dual-mode-qhd-540hz--hd-720hz/cmxtekpzj000tmg07dcj8esni",
+      "decision": "Ignorado no bootstrap inicial (limite de tempo/eval)",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:25.036966+00:00"
+    },
+    "727fe0181c9a760a5a23b27b": {
+      "source": "@benchpromos",
+      "title": "🔥 Notebook Acer Nitro V15 ANV15-52-57MC i5 13420H RTX 4050 8GB RAM 512GB SSD Linux - R$ 4.844,15 🔥 #anúncio",
+      "price": 4844.15,
+      "url": "https://benchpromos.com.br/promocao/notebook-acer-nitro-v15-anv155257mc-i5-13420h-rtx-4050-8gb-ram-512gb-ssd-linux/cmxte539j000kpc078u1yqcfn",
+      "decision": "Ignorado no bootstrap inicial (limite de tempo/eval)",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:25.037839+00:00"
+    },
+    "a2ec6e9b5e46cc325df3ba5e": {
+      "source": "@benchpromos",
+      "title": "⭐️ PREÇO HISTÓRICO! ⭐️",
+      "price": 2399.99,
+      "url": "https://benchpromos.com.br/promocao/monitor-husky-boreal-hmg00727-27-oled-qhd-240hz/cmxtanmeh0015qz07z1weskkd",
+      "decision": "Ignorado no bootstrap inicial (limite de tempo/eval)",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:25.038703+00:00"
+    },
+    "dbf807bb3d135fc6f68347e6": {
+      "source": "@benchpromos",
+      "title": "🔥 Notebook HP 200 G2i E30Q9AT Intel Core 5 120U 16GB RAM 256GB SSD Windows 11 Home - R$ 3.799,00 🔥 #anúncio",
+      "price": 200.0,
+      "url": "https://benchpromos.com.br/promocao/notebook-hp-200-g2i-e30q9at-intel-core-5-120u-16gb-ram-256gb-ssd-windows-11-home/cmxt5pva5000es3072qgid2bx",
+      "decision": "Ignorado no bootstrap inicial (limite de tempo/eval)",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:25.039588+00:00"
+    },
+    "24c8ac6fd3eb255e3ef49a3c": {
+      "source": "@benchpromos",
+      "title": "🔥 Monitor LG UltraGear GX8 32GX850A-B 32\" OLED Dual Mode 4K 165Hz / FHD 330Hz - R$ 4.869,47 🔥 #anúncio",
+      "price": 4869.47,
+      "url": "https://s.shopee.com.br/3B9r41ucfA",
+      "decision": "Ignorado no bootstrap inicial (limite de tempo/eval)",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:25.040486+00:00"
+    },
+    "5be0e2e73f06f17b081aaa68": {
+      "source": "@guigapromos",
+      "title": "Placa De Vídeo Husky Alpha RTX 3060, Nvidia, 12GB, GDDR6, 192-Bit, Dual Fan",
+      "price": 2287.0,
+      "url": "https://tidd.ly/4B4oJso",
+      "decision": "Ignorado no bootstrap inicial (limite de tempo/eval)",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:25.041324+00:00"
+    },
+    "8b50e20307e0b8ca0c74f9a8": {
+      "source": "@guigapromos",
+      "title": "Placa de Vídeo Zotac Gaming RTX 5060 Twin Edge OC NVIDIA GeForce, 8GB GDDR7, 128-bits, Dual Fan",
+      "price": 3255.0,
+      "url": "https://tidd.ly/48poCLh",
+      "decision": "Ignorado no bootstrap inicial (limite de tempo/eval)",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:25.042192+00:00"
+    },
+    "f1ac04e749bd0ccd375db341": {
+      "source": "@guigapromos",
+      "title": "Placa de Vídeo Zotac RTX 5060 TI 16GB TWIN EDGE OC NVIDIA",
+      "price": 5103.0,
+      "url": "https://tidd.ly/4jfjbDF",
+      "decision": "Ignorado no bootstrap inicial (limite de tempo/eval)",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:25.043140+00:00"
+    },
+    "502f99bd1692174b52b1637a": {
+      "source": "@guigapromos",
+      "title": "Placa De Video Palit Rtx 5070 Infinity 3 Nvidia Geforce 12GB Gddr7 192Bit",
+      "price": 6160.0,
+      "url": "https://tidd.ly/4knJtFp",
+      "decision": "Ignorado no bootstrap inicial (limite de tempo/eval)",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:25.044030+00:00"
+    },
+    "026c13a64a7a5152b6a24db6": {
+      "source": "@guigapromos",
+      "title": "Placa de Vídeo Zotac Gaming RTX 5060 Twin Edge OC NVIDIA GeForce, 8GB GDDR7, 128-bits, Dual Fan",
+      "price": 3329.0,
+      "url": "https://tidd.ly/48poCLh",
+      "decision": "Ignorado no bootstrap inicial (limite de tempo/eval)",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:25.044915+00:00"
+    },
+    "29f9c49fb0de5d14b57abcd2": {
+      "source": "@guigapromos",
+      "title": "Placa de Vídeo Gigabyte RX 9050 GAMING OC 8GB AMD Radeon, 8GB GDDR6, 128bit",
+      "price": 2339.0,
+      "url": "https://tidd.ly/3X5iohg",
+      "decision": "Ignorado no bootstrap inicial (limite de tempo/eval)",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:25.045807+00:00"
+    },
+    "585eda9a50df0eea82e9187f": {
+      "source": "@guigapromos",
+      "title": "Placa de Vídeo Zotac RTX 5060 TI 16GB TWIN EDGE OC NVIDIA",
+      "price": 5219.0,
+      "url": "https://tidd.ly/4jfjbDF",
+      "decision": "Ignorado no bootstrap inicial (limite de tempo/eval)",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:25.046704+00:00"
+    },
+    "b45cd80cd038ec954e931e73": {
+      "source": "@guigapromos",
+      "title": "Placa de Vídeo PowerColor RX 9060 XT Reaper AMD Radeon, 16GB, GDDR6, 128bits",
+      "price": 3999.0,
+      "url": "https://tidd.ly/4glZzwW",
+      "decision": "Ignorado no bootstrap inicial (limite de tempo/eval)",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:25.047640+00:00"
+    },
+    "2083402a0f70dc8bfc919a84": {
+      "source": "@guigapromos",
+      "title": "AMAZON PARCELADOOO !!!",
+      "price": 3519.0,
+      "url": "https://link.amazon/B01CXZowq",
+      "decision": "Ignorado no bootstrap inicial (limite de tempo/eval)",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:25.048556+00:00"
+    },
+    "9748b41dbdc8a94534d24ac4": {
+      "source": "@guigapromos",
+      "title": "ZOTAC GAMING GEFORCE RTX 5060 8GB GDDR7 TWIN EDGE OC ZT-B50600H-10M",
+      "price": 3039.0,
+      "url": "https://link.amazon/B06VH6AXc",
+      "decision": "Ignorado no bootstrap inicial (limite de tempo/eval)",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:25.049458+00:00"
+    },
+    "4850729f47c0859cbe3984ab": {
+      "source": "@guigapromos",
+      "title": "RTX 5060 Placa de Vídeo NVIDIA GeForce MSI RTX5060 8GB GDDR7 128BITS SHADOW 2X OC",
+      "price": 3458.0,
+      "url": "https://s.shopee.com.br/8VBUXSRvOn",
+      "decision": "Ignorado no bootstrap inicial (limite de tempo/eval)",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:25.050382+00:00"
+    },
+    "5ecfa600f76eb58f9cc0cd61": {
+      "source": "@guigapromos",
+      "title": "Placa de Vídeo ASUS NVIDIA GeForce RTX 5060 Ti Dual OC Edition, 8GB GDDR7 - 128Bits",
+      "price": 3882.0,
+      "url": "https://s.shopee.com.br/8VBUXSRvOn",
+      "decision": "Ignorado no bootstrap inicial (limite de tempo/eval)",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:25.051283+00:00"
+    },
+    "6f496ca76fd81562fd14845a": {
+      "source": "@guigapromos",
+      "title": "Placa De Video Palit Rtx 5070 Infinity 3 Nvidia Geforce 12GB Gddr7 192Bit",
+      "price": 6299.0,
+      "url": "https://tidd.ly/4cdTWiP",
+      "decision": "Ignorado no bootstrap inicial (limite de tempo/eval)",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:25.052227+00:00"
+    },
+    "3c1e9fbe35acbe2170e49e7f": {
+      "source": "@guigapromos",
+      "title": "RTX 3070 Ti é superior em poder bruto a RTX 5060",
+      "price": null,
+      "url": "https://www.techpowerup.com/gpu-specs/geforce-rtx-3070-ti.c3675",
+      "decision": "Ignorado no bootstrap inicial (limite de tempo/eval)",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:25.053164+00:00"
+    },
+    "5ace8b8f1ad47b620651a5d3": {
+      "source": "@guigapromos",
+      "title": "TERABYTE",
+      "price": 2999.0,
+      "url": "https://www.terabyteshop.com.br/produto/45386/placa-de-video-spectrum-nvidia-geforce-rtx-3070-ti-mantis-8gb-gddr6x-dlss-ray-tracing-st-gc-mnnv3070t8gd6?p=714486",
+      "decision": "Ignorado no bootstrap inicial (limite de tempo/eval)",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:25.054131+00:00"
+    },
+    "69064240f95e7793919fa5a8": {
+      "source": "@guigapromos",
+      "title": "MERCADO LIVRE PARCELADOOO !!!",
+      "price": 2548.0,
+      "url": "https://meli.la/32LvJig",
+      "decision": "Ignorado no bootstrap inicial (limite de tempo/eval)",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:25.055093+00:00"
+    },
+    "b43403b5a1511e702f53ba32": {
+      "source": "@guigapromos",
+      "title": "Placa de Video XFX Radeon RX 9060 XT Triple Fan OC White, 16GB, GDDR6, 128-bit",
+      "price": 4559.0,
+      "url": "https://www.pichau.com.br/placa-de-video-xfx-radeon-rx-9060-xt-triple-fan-oc-white-16gb-gddr6-128-bit-rx-96ts316w7?affiliated_code=guigatechgames",
+      "decision": "Ignorado no bootstrap inicial (limite de tempo/eval)",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:25.056048+00:00"
+    },
+    "0763d50ac76853578c6bcf4d": {
+      "source": "@guigapromos",
+      "title": "Placa de Video AsRock Radeon RX 9060 XT Challenger OC, 16GB, GDDR6, 128-bit",
+      "price": 4499.0,
+      "url": "https://www.pichau.com.br/placa-de-video-asrock-radeon-rx-9060-xt-challenger-oc-16gb-gddr6-128-bit-90-ga5qzz-00uanz?affiliated_code=guigatechgames",
+      "decision": "Ignorado no bootstrap inicial (limite de tempo/eval)",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:25.057000+00:00"
+    },
+    "91d5ae809b95d02fbe409f31": {
+      "source": "@guigapromos",
+      "title": "Placa de Video Gigabyte Radeon RX 9050 Gaming OC, 8GB, GDDR6, 128-bit",
+      "price": 2199.0,
+      "url": "https://www.pichau.com.br/placa-de-video-gigabyte-radeon-rx-9050-gaming-oc-8gb-gddr6-128-bit-gv-r9050gaming-oc-8gd?affiliated_code=guigatechgames",
+      "decision": "Ignorado no bootstrap inicial (limite de tempo/eval)",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:25.057970+00:00"
+    },
+    "3b99f0eca3fb846e13ab9c93": {
+      "source": "@guigapromos",
+      "title": "Placa De Video Asus Prime Rtx 5070 O12G Nvidia Geforce 12GB Gddr7 Blackwell E Dlss4 Ray Tracing",
+      "price": 6299.0,
+      "url": "https://tidd.ly/3USn7lO",
+      "decision": "Ignorado no bootstrap inicial (limite de tempo/eval)",
+      "notified": false,
+      "created_at": "2026-12-24T06:09:25.058927+00:00"
+    }
+  }
+}
