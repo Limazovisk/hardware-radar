@@ -2728,6 +2728,105 @@
       "decision": "Aprovado (cpu, novo)",
       "notified": true,
       "created_at": "2026-12-24T08:45:04.005626+00:00"
+    },
+    "0d44aa262e932d73cfb66823": {
+      "source": "KaBuM! (Direto)",
+      "title": "Suporte de Placa de Vídeo Rise Mode, ARGB, 500mm, Aura V1, Branco - RM-SPVG-01-ARGB-W",
+      "price": 65.99,
+      "url": "https://www.kabum.com.br/produto/507103",
+      "decision": "Categoria 'outro' fora das ativas",
+      "notified": false,
+      "created_at": "2026-12-24T08:45:58.399699+00:00"
+    },
+    "460a18dad63312ce52ae8801": {
+      "source": "KaBuM! (Direto)",
+      "title": "Placa de Vídeo Gigabyte GeForce RTX 5060 GAMING OC V2, 8GB, GDDR7",
+      "price": 4299.99,
+      "url": "https://www.kabum.com.br/produto/1084467",
+      "decision": "Aprovado (gpu, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T08:46:03.383120+00:00"
+    },
+    "cf9e70beaadb64f61865a1eb": {
+      "source": "KaBuM! (Direto)",
+      "title": "Placa de Vídeo Zotac Gaming GeForce RTX 5080 Solid Core OC 16GB GDDR7",
+      "price": 14999.99,
+      "url": "https://www.kabum.com.br/produto/1086061",
+      "decision": "Aprovado (gpu, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T08:46:08.110919+00:00"
+    },
+    "491eaf615ed2b8c9312201ce": {
+      "source": "KaBuM! (Direto)",
+      "title": "Placa de Vídeo Gigabyte RTX 5060 WINDFORCE MAX OC V2 8GB",
+      "price": 3999.99,
+      "url": "https://www.kabum.com.br/produto/1053808",
+      "decision": "Aprovado (gpu, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T08:46:09.851172+00:00"
+    },
+    "c20d16e1cd3b1eab92ab13b1": {
+      "source": "KaBuM! (Direto)",
+      "title": "Placa de Vídeo Asus Dual NVIDIA GeForce RTX 5060 Ti, 8GB, GDDR7",
+      "price": 4299.99,
+      "url": "https://www.kabum.com.br/produto/1076355",
+      "decision": "Aprovado (gpu, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T08:46:11.701825+00:00"
+    },
+    "3e59bcf38922a77a1ba03ea7": {
+      "source": "KaBuM! (Direto)",
+      "title": "Placa de Vídeo Gigabyte RTX 5070 GAMING OC 12G NVIDIA GeForce",
+      "price": 7999.99,
+      "url": "https://www.kabum.com.br/produto/714571",
+      "decision": "Aprovado (gpu, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T08:46:43.674307+00:00"
+    },
+    "bdd85eec1faa800bbad43873": {
+      "source": "KaBuM! (Direto)",
+      "title": "Placa de Vídeo Zotac RTX 5060TI 16GB TWIN EDGE OC NVIDIA GeforceGDDR7 128BITS ZOTAC ZT-B50620H-10M",
+      "price": 5799.99,
+      "url": "https://www.kabum.com.br/produto/1078274",
+      "decision": "Descartado: qualidade 'comum_ou_ruim'",
+      "notified": false,
+      "created_at": "2026-12-24T08:46:44.308348+00:00"
+    },
+    "fe0f0141e2b78331ab2ef4d0": {
+      "source": "KaBuM! (Direto)",
+      "title": "Placa de Vídeo MSI RTX 5060 Shadow 2X OC NVIDIA GeForce, 8GB, GDDR7, 128-bit",
+      "price": 3999.99,
+      "url": "https://www.kabum.com.br/produto/1000741",
+      "decision": "Aprovado (gpu, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T08:46:49.279259+00:00"
+    },
+    "13961dad643f8b3b8762affa": {
+      "source": "KaBuM! (Direto)",
+      "title": "Placa De Vídeo MSI Geforce Rtx 5060 8gb Ventus OC",
+      "price": 3999.99,
+      "url": "https://www.kabum.com.br/produto/997884",
+      "decision": "Aprovado (gpu, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T08:46:54.646647+00:00"
+    },
+    "af114a65f38e7d1bb2fcd859": {
+      "source": "KaBuM! (Direto)",
+      "title": "Placa de Vídeo MSI RTX 5060 Ti 8G GAMING OC NVIDIA GeForce, 8GB GDDR7",
+      "price": 4499.99,
+      "url": "https://www.kabum.com.br/produto/751905",
+      "decision": "Aprovado (gpu, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T08:46:58.685136+00:00"
+    },
+    "5569812d378ad5030ce27547": {
+      "source": "KaBuM! (Direto)",
+      "title": "Placa de Vídeo Zotac Gaming RTX 5060 Twin Edge OC 8GB GDDR7",
+      "price": 3699.99,
+      "url": "https://www.kabum.com.br/produto/1078272",
+      "decision": "Aprovado (gpu, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T08:47:01.480688+00:00"
     }
   }
 }
