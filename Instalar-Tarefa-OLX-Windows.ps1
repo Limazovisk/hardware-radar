@@ -12,7 +12,7 @@ if (-not (Test-Path $pythonw)) {
 if (-not (Test-Path $envFile)) {
     Write-Host ""
     Write-Host "=== Configuracao inicial da Tarefa Silenciosa OLX (Garantia) ===" -ForegroundColor Cyan
-    Write-Host "Roda invisivel por ~8-15s a cada 15 min via pythonw.exe (0 MB RAM parado, 0% GPU)."
+    Write-Host "Roda invisivel por ~8-15s a cada 5 min via pythonw.exe (0 MB RAM parado, 0% GPU)."
     Write-Host "Nao conflita com o GitHub Actions (que cuida 24/7 da KaBuM + 10 canais)."
     Write-Host ""
 
@@ -22,18 +22,17 @@ if (-not (Test-Path $envFile)) {
     $secTg = Read-Host "Cole seu TELEGRAM_BOT_TOKEN" -AsSecureString
     $tgToken = [System.Net.NetworkCredential]::new('', $secTg).Password.Trim()
 
-    $tgChat = (Read-Host "TELEGRAM_CHAT_ID (Enter = 8619087712)").Trim()
-    if (-not $tgChat) { $tgChat = "8619087712" }
+    $tgChat = (Read-Host "TELEGRAM_CHAT_ID (numero do seu chat no Telegram)").Trim()
 
-    if (-not $geminiKey -or -not $tgToken) {
-        throw "GEMINI_API_KEY e TELEGRAM_BOT_TOKEN sao obrigatorios."
+    if (-not $geminiKey -or -not $tgToken -or -not $tgChat) {
+        throw "GEMINI_API_KEY, TELEGRAM_BOT_TOKEN e TELEGRAM_CHAT_ID sao obrigatorios."
     }
 
     $content = @(
         "GEMINI_API_KEY=$geminiKey"
         "TELEGRAM_BOT_TOKEN=$tgToken"
         "TELEGRAM_CHAT_ID=$tgChat"
-        "OLX_POLL_INTERVAL_SECONDS=900"
+        "OLX_POLL_INTERVAL_SECONDS=300"
     ) -join "`r`n"
 
     [System.IO.File]::WriteAllText($envFile, $content + "`r`n", (New-Object System.Text.UTF8Encoding($false)))
@@ -51,7 +50,7 @@ $action = New-ScheduledTaskAction `
 $triggerRepeat = New-ScheduledTaskTrigger `
     -Once `
     -At (Get-Date).AddMinutes(1) `
-    -RepetitionInterval (New-TimeSpan -Minutes 15) `
+    -RepetitionInterval (New-TimeSpan -Minutes 5) `
     -RepetitionDuration (New-TimeSpan -Days 3650)
 
 $triggerLogon = New-ScheduledTaskTrigger -AtLogOn -User $env:USERNAME
@@ -68,7 +67,7 @@ Register-ScheduledTask `
     -Action $action `
     -Trigger @($triggerRepeat, $triggerLogon) `
     -Settings $settings `
-    -Description "Monitora anuncios da OLX Brasil com Garantia da OLX a cada 15 min (invisivel, envia ao @OfertasAnti_bot)." `
+    -Description "Monitora anuncios da OLX Brasil com Garantia da OLX a cada 5 min (invisivel, envia ao bot do Telegram)." `
     -Force | Out-Null
 
 Write-Host "Tarefa agendada '$taskName' instalada com sucesso!" -ForegroundColor Green
@@ -86,5 +85,5 @@ if (Test-Path $logFile) {
 }
 
 Write-Host ""
-Write-Host "Pronto! A partir de agora a OLX roda invisivel a cada 15 min sempre que o PC estiver ligado." -ForegroundColor Green
+Write-Host "Pronto! A partir de agora a OLX roda invisivel a cada 5 min sempre que o PC estiver ligado." -ForegroundColor Green
 Write-Host "Para remover depois: powershell -ExecutionPolicy Bypass -File `"$proj\Desinstalar-Tarefa-OLX-Windows.ps1`"" -ForegroundColor DarkGray

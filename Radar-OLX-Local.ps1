@@ -16,7 +16,7 @@ if (-not (Test-Path $envFile)) {
     $secTg = Read-Host "Cole seu TELEGRAM_BOT_TOKEN" -AsSecureString
     $tgToken = [System.Net.NetworkCredential]::new('', $secTg).Password.Trim()
 
-    $tgChat = (Read-Host "Cole seu TELEGRAM_CHAT_ID (ex: 8619087712)").Trim()
+    $tgChat = (Read-Host "Cole seu TELEGRAM_CHAT_ID (ex: 123456789)").Trim()
 
     if (-not $geminiKey -or -not $tgToken -or -not $tgChat) {
         Write-Host "Os 3 valores sao obrigatorios." -ForegroundColor Red

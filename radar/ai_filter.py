@@ -341,19 +341,22 @@ class HardwareAIFilter:
                 "deal_quality": {
                     "type": "choice",
                     "instructions": (
-                        "Avalie se o anuncio parece uma boa oferta/promocao real de hardware "
-                        "(com preco, desconto, cupom ou parcelamento atrativo) e nao propaganda vazia ou suspeita. "
-                        "Anuncios da OLX com 'Garantia da OLX / Entrega Fácil' a preco justo e ofertas da KaBuM "
-                        "com desconto real (>= 20% ou OpenBox) devem ser avaliados como 'boa_oferta'."
+                        "Avalie se o anuncio parece uma boa oferta/promocao real de hardware moderno ou com bom custo-beneficio. "
+                        "Rejeite ('comum_ou_ruim') hardware claramente obsoleto/antigo: monitores de tubo CRT, monitores antigos "
+                        "15-19\" apenas VGA/60Hz de escritorio usados caros, memorias DDR2/DDR3 antigas, GPUs muito antigas "
+                        "(GT 210/710, GTX 550/750 usadas caras), fontes genericas bomba sem selo 80 Plus, ou anuncios incompletos. "
+                        "Aprove ('boa_oferta') hardware atual/gamer ou bom custo-beneficio (DDR4/DDR5, SSD NVMe/SATA moderno, "
+                        "GPUs/CPUs relevantes, monitores Full HD/QHD/4K ou alta taxa de atualizacao, perifericos de marca), "
+                        "incluindo KaBuM com desconto >= 10%/OpenBox e OLX com Garantia da OLX a preco justo."
                     ),
                     "criteria": {
                         "boa_oferta": (
-                            "Anuncio claro de produto real com preco informado em contexto de promocao/cupom, "
-                            "KaBuM com desconto >= 20% ou OpenBox, ou OLX com Garantia da OLX a preco razoavel."
+                            "Hardware moderno/atual ou gamer com preco informado em contexto de promocao/cupom, "
+                            "KaBuM com desconto real ou OpenBox, ou OLX com Garantia da OLX a preco justo."
                         ),
                         "comum_ou_ruim": (
-                            "Anuncio incompleto, sem produto claro, preco absurdo/inflacionado/suspeito, "
-                            "OLX sem garantia, link apenas para grupo de promocoes ou aviso promocional vazio."
+                            "Hardware obsoleto/antigo (CRT, VGA 60Hz velho, DDR2/DDR3, GT 210/710, fonte generica bomba), "
+                            "anuncio incompleto, preco absurdo/inflacionado/suspeito, OLX sem garantia ou spam."
                         ),
                     },
                 },

@@ -57,6 +57,16 @@ _NON_HARDWARE_EXCLUSIONS = (
     "creatina",
     "chuteira",
     "sandalia",
+    # Hardware claramente obsoleto
+    "de tubo",
+    "crt",
+    "ddr2",
+    "ddr3",
+    "gt 210",
+    "g210",
+    "gt 610",
+    "gt 710",
+    "hd ide",
 )
 
 # Termos fortes de hardware e periféricos (após normalização sem acentos e minúscula)

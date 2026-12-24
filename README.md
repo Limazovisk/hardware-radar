@@ -34,10 +34,10 @@ Todas já vêm **ativadas por padrão** (condição `ambos`: novos e usados em b
    powershell -ExecutionPolicy Bypass -File "C:\Users\Pedro\.gemini\antigravity\scratch\hardware-radar\Deploy-GitHub-24x7.ps1"
    ```
    - Ele cria um repositório privado `hardware-radar` no seu GitHub, pede `GEMINI_API_KEY`, `TELEGRAM_BOT_TOKEN` e `TELEGRAM_CHAT_ID` com entrada oculta, salva como **GitHub Secrets** (nunca no código!) e já dispara a 1ª varredura.
-   - Frequência padrão: **a cada 15 min** (cabe folgado na cota gratuita de 2.000 min/mês em repo privado). Se usar repositório público, pode mudar o cron em `.github/workflows/hardware-radar.yml` para `*/5 * * * *`.
+   - Frequência padrão: **a cada 5 min** (em repositório público os minutos são gratuitos e ilimitados no GitHub Actions).
 
 ## Opção 2: Tarefa Agendada Silenciosa no Windows só para OLX (Garantia)
-Como a OLX bloqueia IPs de datacenter com `403` (inclusive em servidores de São Paulo como Vercel `gru1` e no GitHub Actions), a forma gratuita mais limpa é rodar **somente a OLX** em segundo plano via `pythonw.exe` (100% invisível, sem janela preta): roda por ~8–15 segundos a cada **15 minutos** e encerra (**0 MB RAM** no resto do tempo, **0% GPU**), sem conflitar com o GitHub Actions (`state/olx_local_state.json` isolado e logs em `state/olx_local.log`).
+Como a OLX bloqueia IPs de datacenter com `403` (inclusive em servidores de São Paulo como Vercel `gru1` e no GitHub Actions), a forma gratuita mais limpa é rodar **somente a OLX** em segundo plano via `pythonw.exe` (100% invisível, sem janela preta): roda por ~8–15 segundos a cada **5 minutos** e encerra (**0 MB RAM** no resto do tempo, **0% GPU**), sem conflitar com o GitHub Actions (`state/olx_local_state.json` isolado e logs em `state/olx_local.log`).
 
 - **Instalar e ativar:**
   ```powershell

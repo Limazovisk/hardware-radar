@@ -2,9 +2,8 @@ name: Radar Automático de Hardware 24/7
 
 on:
   schedule:
-    # A cada 15 min (~1.500 min/mes — cabe folgado na cota gratuita de 2.000 min/mes em repo privado).
-    # Se usar repositorio publico (minutos ilimitados), voce pode mudar para '*/5 * * * *'.
-    - cron: '*/15 * * * *'
+    # A cada 5 min (repositorio publico = minutos gratuitos e ilimitados no GitHub Actions).
+    - cron: '*/5 * * * *'
   workflow_dispatch:
 
 permissions:
