@@ -328,7 +328,7 @@ class HardwareAIFilter:
                     ),
                     "criteria": {
                         "gpu": "Placa de video dedicada (GeForce RTX/GTX, Radeon RX, Intel Arc).",
-                        "cpu": "Processador para PC (AMD Ryzen, Intel Core, Xeon).",
+                        "cpu": "Processador para PC (AMD Ryzen, Intel Core, Xeon) ou Kit Upgrade com processador + placa-mae (+ memoria RAM).",
                         "ram": "Memoria RAM DDR4/DDR5 para desktop ou notebook (nao inclui placa de video ou SSD).",
                         "ssd": "Armazenamento SSD SATA, NVMe M.2 ou HD interno para PC.",
                         "mobo": "Placa-mae para PC desktop (AM4, AM5, LGA1700, B550, B650, B760, etc).",

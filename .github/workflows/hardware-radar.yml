@@ -2,8 +2,8 @@ name: Radar Automático de Hardware 24/7
 
 on:
   schedule:
-    # A cada 5 min (repositorio publico = minutos gratuitos e ilimitados no GitHub Actions).
-    - cron: '*/5 * * * *'
+    # A cada 5 min fora dos minutos de pico (:00/:05/:10) para forcar o registro e reduzir atrasos no GitHub Actions.
+    - cron: '2,7,12,17,22,27,32,37,42,47,52,57 * * * *'
   workflow_dispatch:
 
 permissions:
