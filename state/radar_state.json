@@ -3601,6 +3601,24 @@
       "decision": "Aprovado (periferico, novo)",
       "notified": true,
       "created_at": "2026-12-24T18:06:08.942368+00:00"
+    },
+    "4a6ab95dbce10fff7d09a996": {
+      "source": "@iskandarsouza",
+      "title": "⚠️ Aviso pra VOCÊS! ⚠️",
+      "price": null,
+      "url": "https://t.me/IskandarSouza/205327",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T18:16:18.314828+00:00"
+    },
+    "e450cd740a10c1a59cc2faa3": {
+      "source": "@iskandarsouza",
+      "title": "✨ Novo Cupom Mercado Livre ✨",
+      "price": 40.0,
+      "url": "https://meli.la/2iAPj1T",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T18:16:18.318787+00:00"
     }
   }
 }
