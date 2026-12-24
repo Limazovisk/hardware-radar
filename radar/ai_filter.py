@@ -3,15 +3,16 @@ from __future__ import annotations
 from dataclasses import dataclass
 import json
 import re
-from typing import Optional
+import time
+from typing import Any, Optional
 
 from google import genai
 
 from .collectors import RawOffer
 from .db import WatchItem
 
-DECISION_MODEL = "models/gemini-decision-2"
-EXTRACT_MODELS = ["gemma-4-31b-it", "gemini-3.5-flash-lite"]
+DECISION_MODEL_CANDIDATES = ["models/gemini-decision-2", "gemini-decision-2"]
+EXTRACT_MODELS = ["gemini-3.5-flash-lite", "gemma-4-31b-it"]
 
 
 @dataclass
@@ -45,9 +46,47 @@ class HardwareAIFilter:
     def __init__(self, api_key: str) -> None:
         self.client_beta = genai.Client(
             api_key=api_key,
-            http_options={"api_version": "v1beta"},
+            http_options={"api_version": "v1beta", "timeout": 20_000},
         )
-        self.client_v1 = genai.Client(api_key=api_key)
+        self.client_v1 = genai.Client(
+            api_key=api_key,
+            http_options={"timeout": 20_000},
+        )
+        self._decision_model = DECISION_MODEL_CANDIDATES[0]
+
+    def _call_decisions(
+        self,
+        context: str,
+        questions: dict[str, Any],
+    ) -> Any:
+        models_to_try = [self._decision_model] + [
+            m for m in DECISION_MODEL_CANDIDATES if m != self._decision_model
+        ]
+        last_exc: Optional[Exception] = None
+        for idx, model_name in enumerate(models_to_try):
+            try:
+                resp = self.client_beta.decisions.create(
+                    model=model_name,
+                    input=context,
+                    questions=questions,
+                    timeout=20.0,
+                )
+                self._decision_model = model_name
+                return resp
+            except Exception as exc:
+                last_exc = exc
+                msg = str(exc)
+                # Só faz fallback de nome do modelo em erro de modelo não encontrado/inválido (400/404)
+                if idx == 0 and len(models_to_try) > 1 and (
+                    "404" in msg or "400" in msg or "not found" in msg.lower() or "invalid" in msg.lower()
+                ):
+                    print(
+                        f"[IA] Decision model '{model_name}' falhou ({msg[:120]}), tentando '{models_to_try[1]}'...",
+                        flush=True,
+                    )
+                    continue
+                raise
+        raise last_exc if last_exc else RuntimeError("Falha ao chamar Decisions API")
 
     def evaluate_offer(self, offer: RawOffer, watch: WatchItem) -> FilterVerdict:
         """
@@ -68,9 +107,9 @@ class HardwareAIFilter:
             f"Texto completo do anuncio:\n{offer.raw_text}\n"
         )
 
-        decision_resp = self.client_beta.decisions.create(
-            model=DECISION_MODEL,
-            input=context,
+        t0 = time.monotonic()
+        decision_resp = self._call_decisions(
+            context=context,
             questions={
                 "is_valid_offer": {
                     "type": "choice",
@@ -113,6 +152,7 @@ class HardwareAIFilter:
                 },
             },
         )
+        dt = time.monotonic() - t0
 
         answers = decision_resp.answers or {}
         valid_ans = answers.get("is_valid_offer")
@@ -123,6 +163,11 @@ class HardwareAIFilter:
         match_choice = getattr(match_ans, "choice", "nao")
         cond_choice = getattr(cond_ans, "choice", "defeito_ou_sucata")
         match_conf = float(getattr(match_ans, "confidence", 0.0))
+        print(
+            f"[IA] Decision2 watch ({dt:.1f}s) '{offer.title[:40]}' -> "
+            f"valid={valid_choice} match={match_choice}({match_conf:.2f}) cond={cond_choice}",
+            flush=True,
+        )
 
         if valid_choice != "oferta_valida":
             return FilterVerdict(
@@ -238,9 +283,9 @@ class HardwareAIFilter:
             f"Texto completo do anuncio:\n{offer.raw_text}\n"
         )
 
-        decision_resp = self.client_beta.decisions.create(
-            model=DECISION_MODEL,
-            input=context,
+        t0 = time.monotonic()
+        decision_resp = self._call_decisions(
+            context=context,
             questions={
                 "is_valid_offer": {
                     "type": "choice",
@@ -312,6 +357,7 @@ class HardwareAIFilter:
                 },
             },
         )
+        dt = time.monotonic() - t0
 
         answers = decision_resp.answers or {}
         valid_choice = getattr(answers.get("is_valid_offer"), "choice", "nao_oferta")
@@ -320,6 +366,11 @@ class HardwareAIFilter:
         cat_conf = float(getattr(cat_ans, "confidence", 0.0))
         cond_choice = getattr(answers.get("condition"), "choice", "defeito_ou_sucata")
         quality_choice = getattr(answers.get("deal_quality"), "choice", "comum_ou_ruim")
+        print(
+            f"[IA] Decision2 ({dt:.1f}s) '{offer.title[:45]}' -> "
+            f"valid={valid_choice} cat={cat_choice}({cat_conf:.2f}) cond={cond_choice} qual={quality_choice}",
+            flush=True,
+        )
 
         if valid_choice != "oferta_valida":
             return CategoryVerdict(

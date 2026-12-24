@@ -5,6 +5,7 @@ import asyncio
 import html
 import os
 from pathlib import Path
+import time
 
 from dotenv import load_dotenv
 
@@ -89,6 +90,9 @@ async def run_scan_once(
     bot: TelegramRadarBot,
     max_alerts_per_run: int = 10,
     bootstrap_max_alerts: int = 5,
+    max_ai_evals: int = 18,
+    bootstrap_max_ai_evals: int = 12,
+    time_budget_seconds: float = 90.0,
 ) -> str:
     watches = db.list_watches(only_enabled=True)
     sources = db.list_sources(only_enabled=True)
@@ -106,8 +110,17 @@ async def run_scan_once(
 
     is_bootstrap = not db.is_bootstrapped()
     alert_limit = bootstrap_max_alerts if is_bootstrap else max_alerts_per_run
+    eval_limit = bootstrap_max_ai_evals if is_bootstrap else max_ai_evals
+    start_ts = time.monotonic()
+
+    print(
+        f"[Radar] Iniciando varredura: {len(sources)} fontes, {len(watches)} metas, "
+        f"bootstrap={is_bootstrap}, eval_limit={eval_limit}, budget={time_budget_seconds:.0f}s",
+        flush=True,
+    )
 
     offers = await collect_all_offers(sources)
+    print(f"[Radar] Coletados {len(offers)} posts totais.", flush=True)
     # Processa as mais recentes primeiro dentro da lista coletada
     offers_ordered = list(reversed(offers))
 
@@ -193,20 +206,27 @@ async def run_scan_once(
                 )
                 continue
 
-            if sent_cat_alerts >= alert_limit:
+            if sent_cat_alerts >= alert_limit or checked_ai >= eval_limit or (
+                time.monotonic() - start_ts >= time_budget_seconds
+            ):
                 if is_bootstrap:
-                    # No primeiro run (bootstrap), evita flood marcando as demais antigas como vistas
+                    # No primeiro run (bootstrap), evita flood/atraso marcando as demais antigas como vistas
                     db.mark_seen(
                         offer.offer_hash,
                         offer.source,
                         offer.title,
                         offer.price_brl,
                         offer.url,
-                        "Ignorado no bootstrap inicial (anti-flood)",
+                        "Ignorado no bootstrap inicial (limite de tempo/eval)",
                         notified=False,
                     )
                     continue
-                # Em execuções normais, deixa as restantes para o próximo ciclo
+                print(
+                    f"[Radar] Encerrando ciclo graciosamente "
+                    f"(alertas={sent_cat_alerts}/{alert_limit}, ia={checked_ai}/{eval_limit}, "
+                    f"elapsed={time.monotonic() - start_ts:.1f}s).",
+                    flush=True,
+                )
                 break
 
             checked_ai += 1
@@ -236,6 +256,11 @@ async def run_scan_once(
                 if sent:
                     sent_cat_alerts += 1
                     notified_hashes_this_run.add(offer.offer_hash)
+                    print(
+                        f"[Radar] Alerta enviado ({sent_cat_alerts}/{alert_limit}): "
+                        f"[{verdict.category}] {verdict.clean_title[:55]} | {fmt_brl(verdict.price_brl)}",
+                        flush=True,
+                    )
             else:
                 db.mark_seen(
                     offer.offer_hash,
@@ -279,6 +304,9 @@ async def async_main(once: bool = False, cloud_once: bool = False) -> None:
     poll_interval = max(60, int(os.getenv("POLL_INTERVAL_SECONDS", "180")))
     max_alerts = max(1, int(os.getenv("MAX_ALERTS_PER_RUN", "10")))
     bootstrap_max = max(1, int(os.getenv("BOOTSTRAP_MAX_ALERTS", "5")))
+    max_ai_evals = max(1, int(os.getenv("MAX_AI_EVALS_PER_RUN", "18")))
+    bootstrap_max_ai_evals = max(1, int(os.getenv("BOOTSTRAP_MAX_AI_EVALS", "12")))
+    time_budget = max(15.0, float(os.getenv("SCAN_TIME_BUDGET_SECONDS", "90")))
     state_file = os.getenv("RADAR_STATE_PATH", str(DEFAULT_STATE_PATH))
     state_path = Path(state_file)
     if not state_path.is_absolute():
@@ -302,6 +330,9 @@ async def async_main(once: bool = False, cloud_once: bool = False) -> None:
                 bot,
                 max_alerts_per_run=max_alerts,
                 bootstrap_max_alerts=bootstrap_max,
+                max_ai_evals=max_ai_evals,
+                bootstrap_max_ai_evals=bootstrap_max_ai_evals,
+                time_budget_seconds=time_budget,
             )
 
     bot = TelegramRadarBot(

@@ -1,9 +1,11 @@
 from __future__ import annotations
 
+import asyncio
 from dataclasses import dataclass
 import hashlib
 import html
 import re
+import time
 import unicodedata
 import xml.etree.ElementTree as ET
 from typing import Optional
@@ -230,17 +232,39 @@ async def fetch_rss_feed(client: httpx.AsyncClient, feed_url: str) -> list[RawOf
     return offers
 
 
+async def _fetch_single_source(
+    client: httpx.AsyncClient, src: SourceItem
+) -> list[RawOffer]:
+    t0 = time.monotonic()
+    try:
+        if src.kind == "telegram":
+            items = await fetch_telegram_channel(client, src.target)
+        elif src.kind == "rss":
+            items = await fetch_rss_feed(client, src.target)
+        else:
+            items = []
+        dt = time.monotonic() - t0
+        print(f"[Coletor] {src.kind}:{src.target} -> {len(items)} posts ({dt:.1f}s)", flush=True)
+        return items
+    except Exception as exc:
+        dt = time.monotonic() - t0
+        print(f"[Coletor] Erro em {src.kind}:{src.target} ({dt:.1f}s): {exc}", flush=True)
+        return []
+
+
 async def collect_all_offers(sources: list[SourceItem]) -> list[RawOffer]:
+    timeout = httpx.Timeout(connect=6.0, read=10.0, write=6.0, pool=6.0)
+    async with httpx.AsyncClient(follow_redirects=True, timeout=timeout) as client:
+        results = await asyncio.gather(
+            *(_fetch_single_source(client, src) for src in sources),
+            return_exceptions=True,
+        )
     all_offers: list[RawOffer] = []
-    async with httpx.AsyncClient(follow_redirects=True) as client:
-        for src in sources:
-            try:
-                if src.kind == "telegram":
-                    all_offers.extend(await fetch_telegram_channel(client, src.target))
-                elif src.kind == "rss":
-                    all_offers.extend(await fetch_rss_feed(client, src.target))
-            except Exception as exc:
-                print(f"[Coletor] Erro em {src.kind}:{src.target}: {exc}", flush=True)
+    for res in results:
+        if isinstance(res, list):
+            all_offers.extend(res)
+        elif isinstance(res, Exception):
+            print(f"[Coletor] Excecao inesperada: {res}", flush=True)
     return all_offers
 
 
