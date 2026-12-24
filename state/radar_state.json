@@ -3691,6 +3691,24 @@
       "decision": "Descartado no pre-filtro local",
       "notified": false,
       "created_at": "2026-12-24T21:21:03.958305+00:00"
+    },
+    "3dfd80c405d069fb4b5a9af4": {
+      "source": "@iskandarsouza",
+      "title": "Water Cooler NZXT Kraken Core, ARGB, 360mm, Preto",
+      "price": 332.0,
+      "url": "https://www.pichau.com.br/water-cooler-nzxt-kraken-core-argb-360mm-preto-rl-kr36c-b1",
+      "decision": "Aprovado (gabinete, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T22:11:11.890386+00:00"
+    },
+    "bf546aa6635d7eb0496abdfe": {
+      "source": "@guigapromos",
+      "title": "TERABYTE",
+      "price": 3099.0,
+      "url": "https://www.terabyteshop.com.br/produto/45386/placa-de-video-spectrum-nvidia-geforce-rtx-3070-ti-mantis-8gb-gddr6x-dlss-ray-tracing-st-gc-mnnv3070t8gd6?p=714486",
+      "decision": "Descartado: qualidade 'comum_ou_ruim'",
+      "notified": false,
+      "created_at": "2026-12-24T22:11:12.448066+00:00"
     }
   }
 }
