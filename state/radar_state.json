@@ -3430,6 +3430,15 @@
       "decision": "Descartado no pre-filtro local",
       "notified": false,
       "created_at": "2026-12-24T15:16:05.880501+00:00"
+    },
+    "649296e27c990760b0eaa410": {
+      "source": "@iskandarsouza",
+      "title": "Placa de Vídeo ASUS PRIME RX 9070 XT O16G AMD Radeon, 16GB, GDDR6",
+      "price": 7303.0,
+      "url": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=1062989&clickref=vevsfps&ued=https%3A%2F%2Fwww.kabum.com.br%2Fproduto%2F690385",
+      "decision": "Aprovado (gpu, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T15:21:07.307756+00:00"
     }
   }
 }
