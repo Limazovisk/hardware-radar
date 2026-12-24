@@ -2845,6 +2845,42 @@
       "decision": "Descartado no pre-filtro local",
       "notified": false,
       "created_at": "2026-12-24T10:26:10.499171+00:00"
+    },
+    "c2ac3d1c398eb203f04477bf": {
+      "source": "@iskandarsouza",
+      "title": "⭐ Não deixe de participar do nosso grupo de ofertas gerais 🤝",
+      "price": null,
+      "url": "https://t.me/IskandarSouza/205298",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-24T11:16:06.636562+00:00"
+    },
+    "994575a6f3cb82f727bcc541": {
+      "source": "@iskandarsouza",
+      "title": "Gabinete Gamer GStorm Sentinel Micro ATX ITX Branco",
+      "price": 129.0,
+      "url": "https://ofertei.net/kb1/Se64URy6",
+      "decision": "Aprovado (gabinete, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T11:16:08.736619+00:00"
+    },
+    "eda3a0a07414acee7f292bc5": {
+      "source": "@iskandarsouza",
+      "title": "🆘 #MercadoLivre - Basike Fone De Ouvido Sem Fio Bluetooth 5.3 Com Microfone",
+      "price": 66.79,
+      "url": "https://ofertei.net/meli/0cEruGnv",
+      "decision": "Categoria 'outro' fora das ativas",
+      "notified": false,
+      "created_at": "2026-12-24T11:16:09.352616+00:00"
+    },
+    "20fa9faadb45bef2ad5060fe": {
+      "source": "KaBuM! (Direto)",
+      "title": "SSD Rise Mode Gamer Line 120GB 2.5 SATA III",
+      "price": 129.99,
+      "url": "https://www.kabum.com.br/produto/105104",
+      "decision": "Aprovado (ssd, novo)",
+      "notified": true,
+      "created_at": "2026-12-24T11:16:11.649917+00:00"
     }
   }
 }
