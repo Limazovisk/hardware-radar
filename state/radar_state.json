@@ -3907,6 +3907,51 @@
       "decision": "Descartado no pre-filtro local",
       "notified": false,
       "created_at": "2026-12-25T15:13:51.095998+00:00"
+    },
+    "5774ae559375e4b005acea98": {
+      "source": "@meupcnet",
+      "title": "Headphone - Trust GXT 416S Zirox [38% OFF]",
+      "price": 79.99,
+      "url": "https://meupc.net/link/Kabum/XkB3E4?utm_source=bot_telegram",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-25T17:12:18.000358+00:00"
+    },
+    "6169d8584b9dd3b523cebae0": {
+      "source": "@benchpromos",
+      "title": "🔥 Lenovo Legion Go S - SteamOS - R$ 5.089,00 🔥 #anúncio",
+      "price": 5089.0,
+      "url": "https://benchpromos.com.br/promocao/lenovo-legion-go-s--steamos/cmy35leva0014p307zq2ytyyg",
+      "decision": "Categoria 'outro' fora das ativas",
+      "notified": false,
+      "created_at": "2026-12-25T17:12:18.651448+00:00"
+    },
+    "6f6602b9ba8de3a377bbfa72": {
+      "source": "@guigapromos",
+      "title": "RTX 5070 12GB GALAX",
+      "price": 6126.0,
+      "url": "https://patoloco.com.br/placa-de-video-galax-geforce-rtx-5070-1-click-oc-12gb-gddr7-192-bit-dlss4-57non7mdbroc?utm_source=guigagames",
+      "decision": "Aprovado (gpu, novo)",
+      "notified": true,
+      "created_at": "2026-12-25T17:12:22.286902+00:00"
+    },
+    "7f4a4b7ca61292c8fc891aa5": {
+      "source": "@benchpromos",
+      "title": "Teclado Magnético Com Fio SuperFrame Orion - Branco",
+      "price": 179.99,
+      "url": "https://benchpromos.com.br/promocao/teclado-magnetico-com-fio-superframe-orion--branco/cmy3554ip0019mk085sq3mmfn",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2026-12-25T17:12:24.184275+00:00"
+    },
+    "2a4e5c0bf0657701a8f07df0": {
+      "source": "@benchpromos",
+      "title": "🔥 Teclado Magnético Com Fio SuperFrame Orion - Preto - R$ 179,99 🔥 #anúncio",
+      "price": 179.99,
+      "url": "https://benchpromos.com.br/promocao/teclado-magnetico-com-fio-superframe-orion--preto/cmy354v0c001lqz07zxhfp1yp",
+      "decision": "Duplicado de oferta ja enviada (@benchpromos)",
+      "notified": false,
+      "created_at": "2026-12-25T17:12:24.598564+00:00"
     }
   }
 }
