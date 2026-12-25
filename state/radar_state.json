@@ -3997,6 +3997,42 @@
       "decision": "Descartado no pre-filtro local",
       "notified": false,
       "created_at": "2026-12-25T22:05:58.476753+00:00"
+    },
+    "bd3e64e230179446ce40a21b": {
+      "source": "@iskandarsouza",
+      "title": "🔥 Memória RAM para Servidor Samsung DDR3 2x8GB ou 2x16GB 1866mhz REG ECC Registrada - Para Xeon x79 e x99 DDR3",
+      "price": 116.0,
+      "url": "https://a.aliexpress.com/_c2RiNWPn",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-25T22:11:04.631286+00:00"
+    },
+    "0be0e79c179fefcb248851e4": {
+      "source": "@iskandarsouza",
+      "title": "🔥 2x Mouse Gamer Bluetooth SMAILWOLF RS6 PAW3311 2.4G Sem Fio, Recarregável, Leve, Ergonômico",
+      "price": 128.0,
+      "url": "https://a.aliexpress.com/_c4koRahy",
+      "decision": "Duplicado de oferta ja enviada (@iskandarsouza)",
+      "notified": false,
+      "created_at": "2026-12-25T22:11:04.653879+00:00"
+    },
+    "c248ee94a1218b88abe4011b": {
+      "source": "@iskandarsouza",
+      "title": "🔥 2x Mouse SMAILWOLF RS7 sem fio PAW3311 20000dpi",
+      "price": 118.0,
+      "url": "https://a.aliexpress.com/_c4UIjf5o",
+      "decision": "Duplicado de oferta ja enviada (@iskandarsouza)",
+      "notified": false,
+      "created_at": "2026-12-25T22:11:04.671593+00:00"
+    },
+    "e237b170c2972c8ef4ee3bdb": {
+      "source": "@iskandarsouza",
+      "title": "Processador AMD Ryzen 7 5800X3D",
+      "price": 1977.99,
+      "url": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=1062989&clickref=iskandar&ued=https%3A%2F%2Fwww.kabum.com.br%2Fproduto%2F1053828",
+      "decision": "Aprovado (cpu, novo)",
+      "notified": true,
+      "created_at": "2026-12-25T22:11:06.813527+00:00"
     }
   }
 }
