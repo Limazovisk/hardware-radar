@@ -3799,6 +3799,33 @@
       "decision": "Descartado no pre-filtro local",
       "notified": false,
       "created_at": "2026-12-25T07:26:00.976800+00:00"
+    },
+    "0b6e6d4866ecf4dffa856928": {
+      "source": "KaBuM! (Direto)",
+      "title": "Monitor Gamer Dell Alienware 27\" AW2726DL, Quad HD, 280Hz, G-Sync, Preto",
+      "price": 1899.99,
+      "url": "https://www.kabum.com.br/produto/1065240",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2026-12-25T09:01:08.473223+00:00"
+    },
+    "4edccc5221c855df97fdb5e0": {
+      "source": "KaBuM! (Direto)",
+      "title": "Headset Gamer Sem Fio Havit H2002D Pro 53mm Branco",
+      "price": 249.99,
+      "url": "https://www.kabum.com.br/produto/1021194",
+      "decision": "Duplicado de produto ja enviado (KaBuM! (Direto))",
+      "notified": false,
+      "created_at": "2026-12-25T09:01:09.526087+00:00"
+    },
+    "a0c8c657f56f1b641e25200e": {
+      "source": "KaBuM! (Direto)",
+      "title": "Gabinete Gamer Liketec Dasha V2, Cubo, M-ATX, Mini Tower, Preto",
+      "price": 149.99,
+      "url": "https://www.kabum.com.br/produto/883979",
+      "decision": "Aprovado (gabinete, novo)",
+      "notified": true,
+      "created_at": "2026-12-25T09:01:10.748025+00:00"
     }
   }
 }
