@@ -3772,6 +3772,24 @@
       "decision": "Descartado no pre-filtro local",
       "notified": false,
       "created_at": "2026-12-25T04:31:01.060623+00:00"
+    },
+    "28866eef2b944eb8566faeab": {
+      "source": "@meupcnet",
+      "title": "Fonte ASRock PRO 750",
+      "price": 486.99,
+      "url": "https://meupc.net/link/Terabyte/EwygCc?utm_source=bot_telegram",
+      "decision": "Aprovado (fonte, novo)",
+      "notified": true,
+      "created_at": "2026-12-25T04:51:04.588866+00:00"
+    },
+    "4de449879f5e0510f6bc8053": {
+      "source": "@iskandarsouza",
+      "title": "Processador Intel Core i3-12100F LGA 1700",
+      "price": 439.99,
+      "url": "https://ofertei.net/kb1/OAVj5HnW",
+      "decision": "Aprovado (cpu, novo)",
+      "notified": true,
+      "created_at": "2026-12-25T04:51:06.465923+00:00"
     }
   }
 }
