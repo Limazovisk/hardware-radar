@@ -4096,6 +4096,42 @@
       "decision": "Duplicado de oferta ja enviada (@iskandarsouza)",
       "notified": false,
       "created_at": "2026-12-25T22:46:04.196555+00:00"
+    },
+    "c5d7d3260b42471c9131d560": {
+      "source": "@iskandarsouza",
+      "title": "🆘 #Kabum - Mousepad Gamer Rise Mode Speed, Estendido (900x300mm), Costura Vermelha - RG-MP-06-ZR",
+      "price": 26.03,
+      "url": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=1062989&clickref=iskandar&ued=https%3A%2F%2Fwww.kabum.com.br%2Fproduto%2F96625",
+      "decision": "Categoria 'outro' fora das ativas",
+      "notified": false,
+      "created_at": "2026-12-25T22:51:08.664382+00:00"
+    },
+    "c5d65c35669d9fd4199deca2": {
+      "source": "@iskandarsouza",
+      "title": "Gabinete Gamer Spectrum FLUX 500, Mid Tower, Vidro Temperado, M-ATX, Preto",
+      "price": 189.99,
+      "url": "https://www.terabyteshop.com.br/produto/42691/gabinete-gamer-spectrum-flux-500-mid-tower-vidro-temperado-m-atx-sem-fans-sem-fonte-preto-st-cs-flx50mabsf?p=680355",
+      "decision": "Aprovado (gabinete, novo)",
+      "notified": true,
+      "created_at": "2026-12-25T22:51:15.280149+00:00"
+    },
+    "0540bc0437fc3bfe3f285b47": {
+      "source": "@iskandarsouza",
+      "title": "🆘 #Terabyte - Cadeira de Escritório Dr. Office Ergo Pro, Preta, Mesh, Altura Ajustável",
+      "price": 489.99,
+      "url": "https://www.terabyteshop.com.br/produto/27635/cadeira-de-escritorio-dr-office-ergo-pro-preta-mesh-altura-ajustavel?p=680355",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-25T22:51:15.684892+00:00"
+    },
+    "70ceae81f468f30af6d546d4": {
+      "source": "@iskandarsouza",
+      "title": "Gabinete Gamer ABKO G31 Omegaforce, Mid Tower, ATX, Vidro Temperado, 7 Fans Inclusas",
+      "price": 264.99,
+      "url": "https://www.terabyteshop.com.br/produto/44587/gabinete-gamer-abko-g31-omegaforce-mid-tower-atx-vidro-temperado-7-fans-inclusas-sem-fonte-preto?p=680355",
+      "decision": "Aprovado (gabinete, novo)",
+      "notified": true,
+      "created_at": "2026-12-25T22:51:21.566738+00:00"
     }
   }
 }
