@@ -3826,6 +3826,15 @@
       "decision": "Aprovado (gabinete, novo)",
       "notified": true,
       "created_at": "2026-12-25T09:01:10.748025+00:00"
+    },
+    "d0a6bf2054531c6526b608bb": {
+      "source": "@meupcnet",
+      "title": "Gabinete MSI MPG Gungnir 300R Airflow",
+      "price": 785.7,
+      "url": "https://meupc.net/link/Amazon/uHqDuw?utm_source=bot_telegram",
+      "decision": "Aprovado (gabinete, novo)",
+      "notified": true,
+      "created_at": "2026-12-25T10:26:07.489074+00:00"
     }
   }
 }
