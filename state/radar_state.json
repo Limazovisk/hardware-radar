@@ -3745,6 +3745,24 @@
       "decision": "Descartado: qualidade 'comum_ou_ruim'",
       "notified": false,
       "created_at": "2026-12-25T01:21:02.640015+00:00"
+    },
+    "ad3abd34e95a6f5e6688827b": {
+      "source": "@peperaiohardware",
+      "title": "🔥 Cupom Shopee",
+      "price": null,
+      "url": "https://s.shopee.com.br/8AYhNexn7X",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-25T03:11:00.899427+00:00"
+    },
+    "1005b0e71c22a5ca10cb44f0": {
+      "source": "@benchpromos",
+      "title": "🎅🏻 A equipe BENCH deseja um Feliz Natal a toda a nossa comunidade! Que seja um dia de muita alegria, saúde e bons momentos ao lado de quem vocês amam.",
+      "price": null,
+      "url": "https://t.me/BenchPromos/30029",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-25T03:11:00.905550+00:00"
     }
   }
 }
