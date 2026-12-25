@@ -3835,6 +3835,78 @@
       "decision": "Aprovado (gabinete, novo)",
       "notified": true,
       "created_at": "2026-12-25T10:26:07.489074+00:00"
+    },
+    "58dabee29a49102361cef00f": {
+      "source": "@meupcnet",
+      "title": "Headphone - Trust GXT 489W Fayzo [47% OFF]",
+      "price": 89.99,
+      "url": "https://meupc.net/link/Kabum/PLntDC?utm_source=bot_telegram",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-25T15:13:50.108562+00:00"
+    },
+    "131fe77b2f7b493fb2a352e7": {
+      "source": "@iskandarsouza",
+      "title": "🚨 CUPOM SHOPEE 🚨",
+      "price": 75.0,
+      "url": "https://s.shopee.com.br/2Lav7ctPkc",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-25T15:13:50.114045+00:00"
+    },
+    "923de5d72bca98651f74e2f1": {
+      "source": "@peperaiohardware",
+      "title": "🔥 Cupom Shopee",
+      "price": 75.0,
+      "url": "https://s.shopee.com.br/80FHrcQg0B",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-25T15:13:50.118037+00:00"
+    },
+    "1f6f6032facfcbfad351c66c": {
+      "source": "@guigapromos",
+      "title": "AMAZON PARCELADO !!!",
+      "price": 2515.0,
+      "url": "https://link.amazon/B05Sf5W1z",
+      "decision": "Descartado: qualidade 'comum_ou_ruim'",
+      "notified": false,
+      "created_at": "2026-12-25T15:13:50.875458+00:00"
+    },
+    "bedc757d5974dd56e6971b07": {
+      "source": "@meupcnet",
+      "title": "Headphone - Trust GXT 490 Fayo [47% OFF]",
+      "price": 89.99,
+      "url": "https://meupc.net/link/Kabum/nN4JNc?utm_source=bot_telegram",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-25T15:13:50.880424+00:00"
+    },
+    "b3f9f46fb0f7f63bc5958e34": {
+      "source": "@iskandarsouza",
+      "title": "🆘 #Amazon - Bateria de Lítio CR2032 Cartela com 5 unidades 3v Elgin",
+      "price": null,
+      "url": "https://www.amazon.com.br/dp/B0755PWFSN?tag=leandra00-20",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-25T15:13:50.884253+00:00"
+    },
+    "e13bb20727b176693410635e": {
+      "source": "@peperaiohardware",
+      "title": "PCYES GPU RTX 3060 Ti 8GB DDR6 256 Bits Full Size Dual Fan - PVR30608TGR6DF3",
+      "price": 2515.0,
+      "url": "https://amzn.to/3Y2Fci5",
+      "decision": "Descartado: qualidade 'comum_ou_ruim'",
+      "notified": false,
+      "created_at": "2026-12-25T15:13:51.091557+00:00"
+    },
+    "3687593ad92b95b9d43644fd": {
+      "source": "@guigapromos",
+      "title": "Feliz Natal para cada um de vocês, se eu pudesse daria pessoalmente um abraço em cada um, sou muito grato por acreditarem no meu trabalho, por comprarem nos meus links, gratidão se",
+      "price": null,
+      "url": "https://t.me/guigapromos/38471",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-25T15:13:51.095998+00:00"
     }
   }
 }
