@@ -3790,6 +3790,15 @@
       "decision": "Aprovado (cpu, novo)",
       "notified": true,
       "created_at": "2026-12-25T04:51:06.465923+00:00"
+    },
+    "aa1a4c1b90691df975002237": {
+      "source": "@meupcnet",
+      "title": "Armazenamento - SanDisk Plus 1TB [38% OFF]",
+      "price": 939.99,
+      "url": "https://meupc.net/link/Amazon/Dc529q?utm_source=bot_telegram",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-25T07:26:00.976800+00:00"
     }
   }
 }
