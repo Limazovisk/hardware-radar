@@ -4159,6 +4159,96 @@
       "decision": "Aprovado (gabinete, novo)",
       "notified": true,
       "created_at": "2026-12-26T10:26:03.183178+00:00"
+    },
+    "86e784c80e4d7008b4cc0f29": {
+      "source": "@meupcnet",
+      "title": "Cooler de processador - Thermaltake TH240 V2 Ultra Snow [22% OFF]",
+      "price": 781.42,
+      "url": "https://meupc.net/link/Amazon/RRpbeA?utm_source=bot_telegram",
+      "decision": "Duplicado de oferta ja enviada (@meupcnet)",
+      "notified": false,
+      "created_at": "2026-12-26T13:45:02.207069+00:00"
+    },
+    "1ec58fc6891350b8f75da0d4": {
+      "source": "@iskandarsouza",
+      "title": "Fonte Duex Pulse Pro, 500W, 80 Plus Bronze, TecLab, PFC Ativo, Preto",
+      "price": 218.49,
+      "url": "https://www.terabyteshop.com.br/produto/32175/fonte-duex-pulse-pro-500w-80-plus-bronze-pfc-ativo-preto?p=680355",
+      "decision": "Aprovado (fonte, novo)",
+      "notified": true,
+      "created_at": "2026-12-26T13:45:04.872179+00:00"
+    },
+    "41a105ade3f6b070920ed9d1": {
+      "source": "@peperaiohardware",
+      "title": "Mouse Gamer Sem Fio Attack Shark X11",
+      "price": 161.0,
+      "url": "https://a.aliexpress.com/_c3ptSOee",
+      "decision": "Duplicado de produto ja enviado (KaBuM! (Direto))",
+      "notified": false,
+      "created_at": "2026-12-26T13:45:06.095309+00:00"
+    },
+    "faa4840e271b26fbcdf0ab9f": {
+      "source": "@guigapromos",
+      "title": "Sabadouuu",
+      "price": null,
+      "url": "https://t.me/guigapromos/38474",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-26T13:45:06.099902+00:00"
+    },
+    "47a8b1b33dda13de311fe6a6": {
+      "source": "@iskandarsouza",
+      "title": "🆘 #Terabyte - Gabinete Gamer Spectrum FLUX 500, Mid Tower, Vidro Temperado, M-ATX, Com 9 Fans, Com Controladora, Sem Fonte, Preto, ST-CS-FLX50MAB9F",
+      "price": 359.99,
+      "url": "https://www.terabyteshop.com.br/produto/42693/gabinete-gamer-spectrum-flux-500-mid-tower-vidro-temperado-m-atx-com-9-fans-sem-fonte-preto-st-cs-flx50mab9f?p=680355",
+      "decision": "Duplicado de oferta ja enviada (@iskandarsouza)",
+      "notified": false,
+      "created_at": "2026-12-26T13:45:06.118012+00:00"
+    },
+    "c0cffe35bfb9a38ec66294fc": {
+      "source": "@peperaiohardware",
+      "title": "Mouse Sem Fio Logitech Lift Vertical Branco",
+      "price": 249.0,
+      "url": "https://amzn.to/3Y30ZpQ",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2026-12-26T13:45:08.296107+00:00"
+    },
+    "a2f2aec2600ba131a6f37a74": {
+      "source": "@iskandarsouza",
+      "title": "baratinho",
+      "price": 199.99,
+      "url": "https://www.terabyteshop.com.br/produto/40460/water-cooler-round5-eurus-black-argb-360mm-intel-amd-pwm-preto-r5-wc-eurus-360b-2232?p=680355",
+      "decision": "Duplicado de oferta ja enviada (@iskandarsouza)",
+      "notified": false,
+      "created_at": "2026-12-26T13:45:08.820896+00:00"
+    },
+    "11d8cbbde427974b764c4557": {
+      "source": "@peperaiohardware",
+      "title": "Basike Caixa de Som Estéreo Sem Fio, Boombox 200W, Bluetooth, preto | Bateria 18000mAh, IPX6 À Prova de Água, Luz RGB, Equalizador, TWS, Graves Reforçados, Áudio Lossless, Festa, V",
+      "price": 508.0,
+      "url": "https://amzn.to/4DfX0qh",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-26T13:45:08.838569+00:00"
+    },
+    "0e16721c7b5fc640f9772010": {
+      "source": "@iskandarsouza",
+      "title": "Bom dia!! Como foi o Natal de vcs? Comeram muito salpicão? 😑",
+      "price": null,
+      "url": "https://t.me/IskandarSouza/205359",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-26T13:45:08.848915+00:00"
+    },
+    "d6022c8348a4acf2ef3d8bb2": {
+      "source": "@peperaiohardware",
+      "title": "Kit Samsung Galaxy A17 Sm-a175f 256GB 8GB Ram Dual Sim Desbloqueado Galaxy Buds Core",
+      "price": 100.0,
+      "url": "https://meli.la/1ynNS4T",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-26T13:45:08.858662+00:00"
     }
   }
 }
