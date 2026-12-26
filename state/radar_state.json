@@ -4672,6 +4672,15 @@
       "decision": "Baixa confianca de categoria (periferico, conf=0.51)",
       "notified": false,
       "created_at": "2026-12-26T21:56:04.012350+00:00"
+    },
+    "23f01e5f7f55d7940c83e9c5": {
+      "source": "@iskandarsouza",
+      "title": "Fone de Ouvido TWS Lenovo LP5 PRO Bluetooth 5.4",
+      "price": 25.5,
+      "url": "https://a.aliexpress.com/_c2uhcW68",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2026-12-26T22:01:25.463096+00:00"
     }
   }
 }
