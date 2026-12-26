@@ -4150,6 +4150,15 @@
       "decision": "Descartado no pre-filtro local",
       "notified": false,
       "created_at": "2026-12-26T03:16:03.224853+00:00"
+    },
+    "957d035e299d7d9c3f9ba15b": {
+      "source": "@meupcnet",
+      "title": "Gabinete Hyte X50 Matcha Milk",
+      "price": 840.77,
+      "url": "https://meupc.net/link/Amazon/TlqgBb?utm_source=bot_telegram",
+      "decision": "Aprovado (gabinete, novo)",
+      "notified": true,
+      "created_at": "2026-12-26T10:26:03.183178+00:00"
     }
   }
 }
