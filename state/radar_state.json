@@ -4654,6 +4654,24 @@
       "decision": "Aprovado (periferico, novo)",
       "notified": true,
       "created_at": "2026-12-26T21:36:00.995360+00:00"
+    },
+    "c9cfd59f4515e7184aebfb21": {
+      "source": "@iskandarsouza",
+      "title": "Fone de Ouvido RN-Dual Cavity IEM HiFi Earphones MT5",
+      "price": 36.76,
+      "url": "https://a.aliexpress.com/_c4kX5yH2",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2026-12-26T21:56:03.410119+00:00"
+    },
+    "dea86ad8e00cca290aae2ccf": {
+      "source": "@iskandarsouza",
+      "title": "🔥 Fone de Ouvido Lenovo XT53, TWS Bluetooth sem Fio, versão atualizada do GM2 Pro",
+      "price": 77.52,
+      "url": "https://a.aliexpress.com/_c2I0V0jj",
+      "decision": "Baixa confianca de categoria (periferico, conf=0.51)",
+      "notified": false,
+      "created_at": "2026-12-26T21:56:04.012350+00:00"
     }
   }
 }
