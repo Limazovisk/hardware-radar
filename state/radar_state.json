@@ -4132,6 +4132,15 @@
       "decision": "Aprovado (gabinete, novo)",
       "notified": true,
       "created_at": "2026-12-25T22:51:21.566738+00:00"
+    },
+    "6a3107a7a24c1b2bfb3bc2a4": {
+      "source": "@meupcnet",
+      "title": "Fonte Antec NeoECO 850",
+      "price": 749.99,
+      "url": "https://meupc.net/link/Terabyte/M3D5tl?utm_source=bot_telegram",
+      "decision": "Aprovado (fonte, novo)",
+      "notified": true,
+      "created_at": "2026-12-26T02:26:03.621629+00:00"
     }
   }
 }
