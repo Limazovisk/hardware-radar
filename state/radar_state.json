@@ -4771,6 +4771,15 @@
       "decision": "Categoria 'outro' fora das ativas",
       "notified": false,
       "created_at": "2026-12-26T22:36:05.928529+00:00"
+    },
+    "79d8398f3b494abca239cd6f": {
+      "source": "@guigapromos",
+      "title": "PATOLOCO",
+      "price": 2853.0,
+      "url": "https://patoloco.com.br/placa-de-video-galax-geforce-rtx-5050-1-click-oc-v2-8gb-gddr6-128-bit-55nsl8mhdxre?utm_source=guigagames",
+      "decision": "Descartado: qualidade 'comum_ou_ruim'",
+      "notified": false,
+      "created_at": "2026-12-26T22:55:56.887191+00:00"
     }
   }
 }
