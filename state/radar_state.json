@@ -4834,6 +4834,15 @@
       "decision": "Descartado: qualidade 'comum_ou_ruim'",
       "notified": false,
       "created_at": "2026-12-27T03:15:59.239872+00:00"
+    },
+    "07a5f8e2b85133051e94e14c": {
+      "source": "KaBuM! (Direto)",
+      "title": "SSD SanDisk, 240GB, M.2 2280, SATA III, Leitura: 545 MB/s, Preto - WDS240G3G0B",
+      "price": 499.99,
+      "url": "https://www.kabum.com.br/produto/338409",
+      "decision": "Descartado: qualidade 'comum_ou_ruim'",
+      "notified": false,
+      "created_at": "2026-12-27T08:15:57.885252+00:00"
     }
   }
 }
