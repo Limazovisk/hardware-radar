@@ -4888,6 +4888,15 @@
       "decision": "Aprovado (mobo, novo)",
       "notified": true,
       "created_at": "2026-12-27T10:26:10.376979+00:00"
+    },
+    "e81be0c025b2625f2a9f644a": {
+      "source": "@guigapromos",
+      "title": "Domingouuu",
+      "price": null,
+      "url": "https://t.me/guigapromos/38481",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-27T11:00:59.789042+00:00"
     }
   }
 }
