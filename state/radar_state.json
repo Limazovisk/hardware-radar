@@ -4861,6 +4861,15 @@
       "decision": "Descartado no pre-filtro local",
       "notified": false,
       "created_at": "2026-12-27T09:46:06.319402+00:00"
+    },
+    "e7776cfc62de36bca74b65ee": {
+      "source": "@iskandarsouza",
+      "title": "⭐ Memória RAM CUSU DDR4 8GB 16GB 3200mhz XMP 1.35v",
+      "price": 316.0,
+      "url": "https://a.aliexpress.com/_c3BCIO93",
+      "decision": "Duplicado de oferta ja enviada (@promobit)",
+      "notified": false,
+      "created_at": "2026-12-27T09:51:05.109892+00:00"
     }
   }
 }
