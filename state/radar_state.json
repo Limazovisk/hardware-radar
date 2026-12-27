@@ -5122,6 +5122,15 @@
       "decision": "Categoria 'outro' fora das ativas",
       "notified": false,
       "created_at": "2026-12-27T14:06:13.298529+00:00"
+    },
+    "2c7d481e382b47d5e7a76d99": {
+      "source": "KaBuM! (Direto)",
+      "title": "Headset Gamer Sem Fio Havit H2002D Pro, Drivers 53mm, 2.4GHz, P3, Microfone Removível, Branco",
+      "price": 259.99,
+      "url": "https://www.kabum.com.br/produto/1021194",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2026-12-27T14:51:07.524789+00:00"
     }
   }
 }
