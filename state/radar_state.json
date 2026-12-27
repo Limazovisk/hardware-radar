@@ -5149,6 +5149,15 @@
       "decision": "Descartado no pre-filtro local",
       "notified": false,
       "created_at": "2026-12-27T15:16:02.005553+00:00"
+    },
+    "b32dd4c0ccdb9ff661b60f53": {
+      "source": "KaBuM! (Direto)",
+      "title": "Placa de Vídeo Palit RTX 5060 Ti DUAL NVIDIA GeForce, 8GB GDDR7",
+      "price": 4399.99,
+      "url": "https://www.kabum.com.br/produto/776929",
+      "decision": "Aprovado (gpu, novo)",
+      "notified": true,
+      "created_at": "2026-12-27T20:11:08.523768+00:00"
     }
   }
 }
