@@ -5194,6 +5194,42 @@
       "decision": "Duplicado de oferta ja enviada (@promobit)",
       "notified": false,
       "created_at": "2026-12-27T21:41:08.788017+00:00"
+    },
+    "cd768065f228089a7d28f009": {
+      "source": "@promobit",
+      "title": "Monitor LG 24\" FHD 24U411B IPS 144Hz 1ms",
+      "price": 484.0,
+      "url": "https://meli.la/1tSgBGJ",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2026-12-27T22:06:16.916185+00:00"
+    },
+    "4c203df9ff9dbd4620a2bc34": {
+      "source": "@iskandarsouza",
+      "title": "🔥 Novo Cupom Mercado Livre",
+      "price": 45.0,
+      "url": "https://meli.la/1RFKeWG",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-27T22:06:17.330040+00:00"
+    },
+    "95094d6bff418868779b600e": {
+      "source": "@promocoesdehardware",
+      "title": "Monitor LG 24\" FHD 24U411B IPS 144Hz 1ms HDR10 AMD FreeSync HDMI VGA Preto",
+      "price": 484.0,
+      "url": "https://meli.la/1tSgBGJ",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2026-12-27T22:06:18.879204+00:00"
+    },
+    "d4bee9032e3a0646c69c0055": {
+      "source": "@peperaiohardware",
+      "title": "Monitor LG FHD Gamer & Office 24\" 144Hz 24U411B",
+      "price": 484.0,
+      "url": "https://meli.la/2Lcav8r",
+      "decision": "Duplicado de produto ja enviado (@promobit)",
+      "notified": false,
+      "created_at": "2026-12-27T22:06:21.522268+00:00"
     }
   }
 }
