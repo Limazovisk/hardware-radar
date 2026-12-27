@@ -4798,6 +4798,24 @@
       "decision": "Aprovado (gabinete, novo)",
       "notified": true,
       "created_at": "2026-12-27T03:01:05.065270+00:00"
+    },
+    "81913c463254e9728f219c4a": {
+      "source": "@iskandarsouza",
+      "title": "✨ Novo Cupom Shopee ✨",
+      "price": 189.0,
+      "url": "https://s.shopee.com.br/5VXzOdNzt2",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-27T03:06:03.588664+00:00"
+    },
+    "8611a7e732cb2c56d4fa3863": {
+      "source": "@iskandarsouza",
+      "title": "Gabinete Gamer Geometric Future Model 3, Mid Tower, mATX, Preto e Amarelo",
+      "price": 599.99,
+      "url": "https://www.terabyteshop.com.br/produto/44642/gabinete-gamer-geometric-future-model-3-mid-tower-vidro-temperado-matx-sem-fonte-sem-fan-preto-e-amarelo-geo-m3-by?p=680355",
+      "decision": "Aprovado (gabinete, novo)",
+      "notified": true,
+      "created_at": "2026-12-27T03:06:05.686282+00:00"
     }
   }
 }
