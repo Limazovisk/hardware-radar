@@ -5356,6 +5356,15 @@
       "decision": "Descartado no pre-filtro local",
       "notified": false,
       "created_at": "2026-12-27T23:10:58.893394+00:00"
+    },
+    "1f42816641923ee219f7b852": {
+      "source": "@peperaiohardware",
+      "title": "Pcyes Frost Pulse Argb Cooler Para Processador White Ghost",
+      "price": 135.0,
+      "url": "https://meli.la/2gbmkK2",
+      "decision": "Aprovado (gabinete, novo)",
+      "notified": true,
+      "created_at": "2026-12-27T23:19:22.831203+00:00"
     }
   }
 }
