@@ -5311,6 +5311,42 @@
       "decision": "Duplicado de oferta ja enviada (@promobit)",
       "notified": false,
       "created_at": "2026-12-27T22:51:23.852014+00:00"
+    },
+    "24f99580666ead0ea63a75b3": {
+      "source": "@promobit",
+      "title": "Mouse sem fio Redragon King Ultra M999 preto com base de carregamento Tri-mode",
+      "price": 160.0,
+      "url": "https://meli.la/1sgHJkW",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2026-12-27T23:01:06.902064+00:00"
+    },
+    "f2cba1a37e3473b8b4e5aff3": {
+      "source": "@promocoesdehardware",
+      "title": "➡️ Mouse sem fio Redragon King Ultra M999 preto com base de carregamento Tri-mode",
+      "price": 160.0,
+      "url": "https://meli.la/1sgHJkW",
+      "decision": "Duplicado de oferta ja enviada (@promobit)",
+      "notified": false,
+      "created_at": "2026-12-27T23:01:07.327846+00:00"
+    },
+    "b6589cc43e1cf511409dd6d9": {
+      "source": "@peperaiohardware",
+      "title": "Monitor Gamer Acer Nitro Portátil 16 WUXGA LED IPS 144 Hz 5ms",
+      "price": 464.0,
+      "url": "https://meli.la/1yhHBhD",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2026-12-27T23:01:08.655102+00:00"
+    },
+    "7cc7c133e6fa0ee9ef93a267": {
+      "source": "@iskandarsouza",
+      "title": "🆘 #Amazon - Conjunto de chaves de fenda de precisão 115 em 1 kit de ferramentas de reparo com kit de driver magnético",
+      "price": 25.88,
+      "url": "https://www.amazon.com.br/dp/B092SPZFYT?tag=sophiesa-20",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-27T23:01:09.061745+00:00"
     }
   }
 }
