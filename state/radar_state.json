@@ -5140,6 +5140,15 @@
       "decision": "Duplicado de oferta ja enviada (KaBuM! (Direto))",
       "notified": false,
       "created_at": "2026-12-27T14:56:00.498586+00:00"
+    },
+    "a0b6b454ee46193dd78bce4d": {
+      "source": "@iskandarsouza",
+      "title": "✨ Novo Cupom Mercado Livre ✨",
+      "price": 40.0,
+      "url": "https://meli.la/2iAPj1T",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-27T15:16:02.005553+00:00"
     }
   }
 }
