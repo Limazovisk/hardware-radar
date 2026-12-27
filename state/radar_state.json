@@ -5158,6 +5158,33 @@
       "decision": "Aprovado (gpu, novo)",
       "notified": true,
       "created_at": "2026-12-27T20:11:08.523768+00:00"
+    },
+    "7f4a316e0425b9de46370c78": {
+      "source": "@iskandarsouza",
+      "title": "2x Mouse Sem Fio K-Snake Kebidumei X11 Com Dock PAW3311",
+      "price": 165.0,
+      "url": "https://a.aliexpress.com/_c4OnqaRx",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2026-12-27T20:36:09.628501+00:00"
+    },
+    "b50ca82ad78553e5ce3fd081": {
+      "source": "@peperaiohardware",
+      "title": "Bundle Nintendo Switch OLED + Super Mario Bros Wonder + 3 Meses de Assinatura Nintendo Switch Online",
+      "price": 1757.0,
+      "url": "https://www.amazon.com.br/dp/B0FR6PC1FB?tag=aceleratag-20&linkCode=ogi&language=pt-BR&th=1",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-27T20:36:10.046222+00:00"
+    },
+    "71a904f01d1938ce9645296c": {
+      "source": "@iskandarsouza",
+      "title": "Mouse Gamer Sem Fio ATK Gear x Dragonfly R1 Se",
+      "price": 103.0,
+      "url": "https://a.aliexpress.com/_c3SRCbQg",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2026-12-27T20:36:11.446113+00:00"
     }
   }
 }
