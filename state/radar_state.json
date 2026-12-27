@@ -4879,6 +4879,15 @@
       "decision": "Categoria 'outro' fora das ativas",
       "notified": false,
       "created_at": "2026-12-27T10:11:19.468716+00:00"
+    },
+    "edc76ef909da30bca304fc97": {
+      "source": "@meupcnet",
+      "title": "Placa-mãe MSI PRO B760M-P",
+      "price": 502.0,
+      "url": "https://meupc.net/link/Amazon/B9E5qE?utm_source=bot_telegram",
+      "decision": "Aprovado (mobo, novo)",
+      "notified": true,
+      "created_at": "2026-12-27T10:26:10.376979+00:00"
     }
   }
 }
