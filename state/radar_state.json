@@ -5545,6 +5545,15 @@
       "decision": "Descartado no pre-filtro local",
       "notified": false,
       "created_at": "2026-12-28T01:50:58.332695+00:00"
+    },
+    "c9ee226fc5093f28c542a644": {
+      "source": "KaBuM! (Direto)",
+      "title": "Monitor Gamer Dell Alienware 27\" AW2726DL, Quad HD, 280Hz, G-Sync, Preto - 210-BWQM",
+      "price": 1799.99,
+      "url": "https://www.kabum.com.br/produto/1065240",
+      "decision": "Duplicado de oferta ja enviada (KaBuM! (Direto))",
+      "notified": false,
+      "created_at": "2026-12-28T02:59:24.432707+00:00"
     }
   }
 }
