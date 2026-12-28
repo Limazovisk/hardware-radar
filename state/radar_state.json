@@ -6517,6 +6517,60 @@
       "decision": "Aprovado (mobo, novo)",
       "notified": true,
       "created_at": "2026-12-28T13:01:30.203393+00:00"
+    },
+    "42b6a533336fb04b2b0d72da": {
+      "source": "@escolhasegura",
+      "title": "Teclado Mecânico Gamer Redragon Fizz RGB Preto Switch Marrom K617-RGB-B",
+      "price": 122.87,
+      "url": "https://gl7u.short.gy/iJzW42",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2026-12-28T13:16:10.700956+00:00"
+    },
+    "ba8762a246568631a1da70b9": {
+      "source": "@iskandarsouza",
+      "title": "🆘 #Amazon - Notebook Acer Nitro V 15 RTX 4050 i5 16GB 512GB SSD Win 11 ANV15-52-51E4",
+      "price": 5899.0,
+      "url": "https://www.amazon.com.br/dp/B083LJQ37W?tag=iskandarsouza-20",
+      "decision": "Categoria 'outro' fora das ativas",
+      "notified": false,
+      "created_at": "2026-12-28T13:16:11.472443+00:00"
+    },
+    "382d01e0854538df4b0c6434": {
+      "source": "@peperaiohardware",
+      "title": "Placa de Vídeo Palit RTX 5060 Ti DUAL NVIDIA GeForce 8GB GDDR7",
+      "price": 3871.0,
+      "url": "https://oferta.peperaio.com/003VKcFO-Kabum",
+      "decision": "Duplicado de produto ja enviado (KaBuM! (Direto))",
+      "notified": false,
+      "created_at": "2026-12-28T13:16:12.579707+00:00"
+    },
+    "7b90a78af055b9979cad110e": {
+      "source": "@guigapromos",
+      "title": "Placa de Vídeo Palit RTX 5060 Ti DUAL NVIDIA GeForce, 8GB GDDR7",
+      "price": 3871.0,
+      "url": "https://tidd.ly/4egEWlN",
+      "decision": "Duplicado de produto ja enviado (KaBuM! (Direto))",
+      "notified": false,
+      "created_at": "2026-12-28T13:16:14.356434+00:00"
+    },
+    "aa0fc371a3b4cfe9dbcdd62a": {
+      "source": "@peperaiohardware",
+      "title": "Celular Samsung Galaxy S25 256GB Prata - 5G + Fone de Ouvido Bluetooth Samsung Buds Core",
+      "price": 3242.0,
+      "url": "https://oferta.peperaio.com/001tHOdh-Magalu",
+      "decision": "Categoria 'outro' fora das ativas",
+      "notified": false,
+      "created_at": "2026-12-28T13:16:14.560383+00:00"
+    },
+    "0e510dcf21de60af1296644a": {
+      "source": "KaBuM! (Direto)",
+      "title": "Suporte de Mesa Articulado para Monitores de 17\" a 35\", ELG, Ajuste de altura com Pistão a Gás - F80N",
+      "price": 129.99,
+      "url": "https://www.kabum.com.br/produto/107363",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-28T13:16:14.566912+00:00"
     }
   }
 }
