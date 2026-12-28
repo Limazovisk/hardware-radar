@@ -5581,6 +5581,60 @@
       "decision": "Duplicado de oferta ja enviada (@iskandarsouza)",
       "notified": false,
       "created_at": "2026-12-28T05:01:09.441383+00:00"
+    },
+    "f0c22a722a11ac9a1b9c03e1": {
+      "source": "@promocoesdehardware",
+      "title": "Placa de Vídeo ASUS NVIDIA GeForce RTX 5060 Ti Dual OC Edition, 8GB GDDR7 128Bits",
+      "price": 3882.0,
+      "url": "https://s.shopee.com.br/4VfBiVORe0",
+      "decision": "Aprovado (gpu, novo)",
+      "notified": true,
+      "created_at": "2026-12-28T05:31:19.361545+00:00"
+    },
+    "d4d6d0943e700e7206de2a5d": {
+      "source": "@peperaiohardware",
+      "title": "👀 Chaves de Windows e Office na GVGMall",
+      "price": 57.0,
+      "url": "https://br.gvgmall.com/gvg/GPH-10P",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-28T05:31:19.767582+00:00"
+    },
+    "ab1a669d2d6ebfb5b2303d5a": {
+      "source": "@promobit",
+      "title": "➡️ Placa de Vídeo MSI RTX 5060 Shadow 2X OC NVIDIA GeForce, 8GB, GDDR7, 128-bit 912-V537-038",
+      "price": 3404.0,
+      "url": "https://s.shopee.com.br/1BOsHvHOvB",
+      "decision": "Descartado: qualidade 'comum_ou_ruim'",
+      "notified": false,
+      "created_at": "2026-12-28T05:31:19.966561+00:00"
+    },
+    "195ca77bc8cd99380e75f380": {
+      "source": "@iskandarsouza",
+      "title": "🆘 #Shopee - Placa de Vídeo MSI RTX 5060 Shadow 2X OC NVIDIA GeForce, 8GB, GDDR7, 128-bit - 912-V537-038",
+      "price": 3404.0,
+      "url": "https://s.shopee.com.br/3BA6FkeDYG",
+      "decision": "Descartado: qualidade 'comum_ou_ruim'",
+      "notified": false,
+      "created_at": "2026-12-28T05:31:20.161692+00:00"
+    },
+    "472396f6ed04bf5e91526c07": {
+      "source": "@promocoesdehardware",
+      "title": "➡️ Placa de Vídeo MSI RTX 5060 Shadow 2X OC NVIDIA GeForce, 8GB, GDDR7, 128-bit 912-V537-038",
+      "price": 3404.0,
+      "url": "https://s.shopee.com.br/1BOsHvHOvB",
+      "decision": "Descartado: qualidade 'comum_ou_ruim'",
+      "notified": false,
+      "created_at": "2026-12-28T05:31:20.328857+00:00"
+    },
+    "4acd03e56fb461ba86ca07e6": {
+      "source": "@peperaiohardware",
+      "title": "Volante Logitech G920 Driving Force para Xbox Series X|S, Xbox One e PC - 941-000122",
+      "price": 1379.0,
+      "url": "https://s.shopee.com.br/AKdGlktcZu",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-28T05:31:20.333212+00:00"
     }
   }
 }
