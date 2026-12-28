@@ -6751,6 +6751,33 @@
       "decision": "Descartado: qualidade 'comum_ou_ruim'",
       "notified": false,
       "created_at": "2026-12-28T14:11:02.348321+00:00"
+    },
+    "ecb6b0319da69ea976d50270": {
+      "source": "@promobit",
+      "title": "Placa de Vídeo Gigabyte RTX 5060 EAGLE MAX OC + Fonte MSI MAG A650BN, 650W",
+      "price": 3124.0,
+      "url": "https://ofertou.ai/3AeC-Kabum",
+      "decision": "Aprovado (gpu, novo)",
+      "notified": true,
+      "created_at": "2026-12-28T14:16:07.988640+00:00"
+    },
+    "36ce9834d7089f22255ab84e": {
+      "source": "@promocoesdehardware",
+      "title": "➡️ Placa de Vídeo Gigabyte RTX 5060 EAGLE MAX OC + Fonte MSI MAG A650BN, 650W, 80 Plus Bronze",
+      "price": 3124.0,
+      "url": "https://ofertou.ai/3AeC-Kabum",
+      "decision": "Duplicado de oferta ja enviada (@promobit)",
+      "notified": false,
+      "created_at": "2026-12-28T14:16:08.422262+00:00"
+    },
+    "4141829d31a305820f86bedc": {
+      "source": "@guigapromos",
+      "title": "Placa de Video Gigabyte Radeon RX 9050 Gaming OC, 8GB, GDDR6, 128-bit",
+      "price": 2299.0,
+      "url": "https://www.pichau.com.br/placa-de-video-gigabyte-radeon-rx-9050-gaming-oc-8gb-gddr6-128-bit-gv-r9050gaming-oc-8gd?affiliated_code=guigatechgames",
+      "decision": "Duplicado de oferta ja enviada (@guigapromos)",
+      "notified": false,
+      "created_at": "2026-12-28T14:16:08.449356+00:00"
     }
   }
 }
