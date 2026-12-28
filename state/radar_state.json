@@ -6688,6 +6688,60 @@
       "decision": "Descartado: qualidade 'comum_ou_ruim'",
       "notified": false,
       "created_at": "2026-12-28T14:01:18.773270+00:00"
+    },
+    "e6ea66065cd9416e14a71c86": {
+      "source": "@escolhasegura",
+      "title": "⚫️ Mini PC BOSGAME P4 Ultra AMD Ryzen 7 7730U 16GB DDR4 RAM 1TB NVMe SSD",
+      "price": 4749.05,
+      "url": "https://gl7u.short.gy/m5yCJ3",
+      "decision": "Categoria 'outro' fora das ativas",
+      "notified": false,
+      "created_at": "2026-12-28T14:06:08.762223+00:00"
+    },
+    "c443764b6315a5b4953dd8f1": {
+      "source": "@iskandarsouza",
+      "title": "Importante:",
+      "price": null,
+      "url": "https://t.me/IskandarSouza/205527",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-28T14:06:08.771694+00:00"
+    },
+    "fd45ab683ba9a6973b821dfa": {
+      "source": "KaBuM! (Direto)",
+      "title": "Fonte MSI MAG A1000PLS PCIE5, 1000W, 80 Plus Platinum, Modular",
+      "price": 829.99,
+      "url": "https://www.kabum.com.br/produto/1003731",
+      "decision": "Aprovado (fonte, novo)",
+      "notified": true,
+      "created_at": "2026-12-28T14:06:10.379220+00:00"
+    },
+    "e19d84f5ac0a2dae596f28e4": {
+      "source": "KaBuM! (Direto)",
+      "title": "Fonte Gamer Rise Mode Elektra, 650W, Bronze, Full Modular, PFC Ativo, Branco - RM-PSU-ELKM-650-W",
+      "price": 279.99,
+      "url": "https://www.kabum.com.br/produto/725572",
+      "decision": "Duplicado de oferta ja enviada (KaBuM! (Direto))",
+      "notified": false,
+      "created_at": "2026-12-28T14:06:10.809932+00:00"
+    },
+    "02dacf73b7b58b1a504c2b2a": {
+      "source": "KaBuM! (Direto)",
+      "title": "Fonte Gamer Rise Mode Zeus, 500W, PFC Ativo, Preto - RM-PSU-01-WT-500",
+      "price": 199.99,
+      "url": "https://www.kabum.com.br/produto/461382",
+      "decision": "Aprovado (fonte, novo)",
+      "notified": true,
+      "created_at": "2026-12-28T14:06:12.513574+00:00"
+    },
+    "3140f482c0400dcc914e9f95": {
+      "source": "KaBuM! (Direto)",
+      "title": "Fonte Gigabyte UD850GM, 850W, 80 PLUS Gold, Modular",
+      "price": 599.99,
+      "url": "https://www.kabum.com.br/produto/907601",
+      "decision": "Aprovado (fonte, novo)",
+      "notified": true,
+      "created_at": "2026-12-28T14:06:20.171780+00:00"
     }
   }
 }
