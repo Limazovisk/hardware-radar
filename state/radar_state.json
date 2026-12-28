@@ -6598,6 +6598,24 @@
       "decision": "Duplicado de oferta ja enviada (@peperaiohardware)",
       "notified": false,
       "created_at": "2026-12-28T13:36:17.660598+00:00"
+    },
+    "e1979849b7c2b066732f0934": {
+      "source": "@iskandarsouza",
+      "title": "Gabinete Gamer PCYES Forcefield TWR Black Vulcan",
+      "price": 227.9,
+      "url": "https://www.amazon.com.br/PCYES-ForceField-TWR-Black-Vulcan/dp/B0DGMVGY15?tag=leandra00-20",
+      "decision": "Aprovado (gabinete, novo)",
+      "notified": true,
+      "created_at": "2026-12-28T13:46:04.217374+00:00"
+    },
+    "9552efe1666697081eead1c8": {
+      "source": "@iskandarsouza",
+      "title": "Placa-mãe MSI B550M-A PRO, DDR4, Socket AM4, M-ATX",
+      "price": 444.0,
+      "url": "https://www.amazon.com.br/dp/B08P2FGBW5?tag=sophiesa-20",
+      "decision": "Aprovado (mobo, novo)",
+      "notified": true,
+      "created_at": "2026-12-28T13:46:05.875371+00:00"
     }
   }
 }
