@@ -6067,6 +6067,15 @@
       "decision": "Aprovado (periferico, novo)",
       "notified": true,
       "created_at": "2026-12-28T11:11:21.674833+00:00"
+    },
+    "6753a153ab34616c5837d3d1": {
+      "source": "KaBuM! (Direto)",
+      "title": "Placa de Vídeo Zotac Gaming RTX 5060 Twin Edge OC NVIDIA GeForce, 8GB GDDR7, 128-bits, Dual Fan, Ray Tracing, DLSS 4 - ZT-B50600H-10A",
+      "price": 3899.99,
+      "url": "https://www.kabum.com.br/produto/1078272",
+      "decision": "Duplicado de oferta ja enviada (KaBuM! (Direto))",
+      "notified": false,
+      "created_at": "2026-12-28T11:21:03.799164+00:00"
     }
   }
 }
