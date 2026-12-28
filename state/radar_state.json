@@ -5635,6 +5635,33 @@
       "decision": "Descartado no pre-filtro local",
       "notified": false,
       "created_at": "2026-12-28T05:31:20.333212+00:00"
+    },
+    "4e69447f0372df10ca6b790c": {
+      "source": "@promobit",
+      "title": "Monitor AOC 22\" 120Hz 1ms Gaming HDMI 22B35HM23",
+      "price": 398.0,
+      "url": "https://s.shopee.com.br/9zzX6QHsLS",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2026-12-28T06:01:11.056655+00:00"
+    },
+    "9fca16afe74f2d22bea88076": {
+      "source": "@iskandarsouza",
+      "title": "🆘 #Shopee - Volante Logitech G920 Driving Force",
+      "price": 1388.28,
+      "url": "https://ofertei.net/shp/g9bhAAOc",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-28T06:01:11.465169+00:00"
+    },
+    "554b782ccea99fc01bb3c244": {
+      "source": "@promocoesdehardware",
+      "title": "➡️ Monitor AOC 22\" 120Hz 1ms Gaming HDMI 22B35HM23",
+      "price": 398.0,
+      "url": "https://s.shopee.com.br/9zzX6QHsLS",
+      "decision": "Duplicado de oferta ja enviada (@promobit)",
+      "notified": false,
+      "created_at": "2026-12-28T06:01:11.486692+00:00"
     }
   }
 }
