@@ -5986,6 +5986,33 @@
       "decision": "Duplicado de produto ja enviado (@promobit)",
       "notified": false,
       "created_at": "2026-12-28T08:02:11.757171+00:00"
+    },
+    "fd3bb8acce779e1490c97058": {
+      "source": "KaBuM! (Direto)",
+      "title": "Monitor Gamer Gigabyte 27, QHD, 180Hz, 1ms, IPS, GS27QA-AS",
+      "price": 1099.99,
+      "url": "https://www.kabum.com.br/produto/613323",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2026-12-28T09:01:11.308454+00:00"
+    },
+    "479bdecf372477ec51cf8fbe": {
+      "source": "KaBuM! (Direto)",
+      "title": "Teclado Mecânico Gamer Husky Prince, 60%, RGB Ampliado, Switch Huano Brown, HotSwap, ABNT, Preto",
+      "price": 89.99,
+      "url": "https://www.kabum.com.br/produto/1020032",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2026-12-28T09:01:13.290165+00:00"
+    },
+    "e7c754ef9bf3f257b93577b9": {
+      "source": "KaBuM! (Direto)",
+      "title": "SSD Kingston XS1000, 2TB, Portátil, USB 3.2 Gen 2, Preto - SXS1000/2000G",
+      "price": 1949.99,
+      "url": "https://www.kabum.com.br/produto/476241",
+      "decision": "Aprovado (ssd, novo)",
+      "notified": true,
+      "created_at": "2026-12-28T09:01:15.471325+00:00"
     }
   }
 }
