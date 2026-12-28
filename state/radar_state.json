@@ -5563,6 +5563,24 @@
       "decision": "Aprovado (periferico, novo)",
       "notified": true,
       "created_at": "2026-12-28T04:41:06.927245+00:00"
+    },
+    "6ce9b8893868a655a1b5cc5f": {
+      "source": "@promobit",
+      "title": "Placa de Vídeo ASUS NVIDIA GeForce RTX 5060 Ti Dual OC Edition 8GB GDDR7",
+      "price": 3882.0,
+      "url": "https://s.shopee.com.br/4VfBiVORe0",
+      "decision": "Duplicado de produto ja enviado (@iskandarsouza)",
+      "notified": false,
+      "created_at": "2026-12-28T05:01:09.426630+00:00"
+    },
+    "1b18505378c74f581ce06631": {
+      "source": "@iskandarsouza",
+      "title": "🆘 #Shopee - Placa de Vídeo ASUS RTX 5060 Ti Dual OC 8GB",
+      "price": 3882.0,
+      "url": "https://ofertei.net/shp/k3NdeiL4",
+      "decision": "Duplicado de oferta ja enviada (@iskandarsouza)",
+      "notified": false,
+      "created_at": "2026-12-28T05:01:09.441383+00:00"
     }
   }
 }
