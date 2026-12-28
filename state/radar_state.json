@@ -6022,6 +6022,24 @@
       "decision": "Descartado no pre-filtro local",
       "notified": false,
       "created_at": "2026-12-28T10:11:01.621362+00:00"
+    },
+    "e8bf72925f09baa4ed3689ee": {
+      "source": "@meupcnet",
+      "title": "Gabinete Hyte Y70 Touch Infinite Black Cherry",
+      "price": 2383.05,
+      "url": "https://meupc.net/link/Amazon/sHgd0v?utm_source=bot_telegram",
+      "decision": "Aprovado (gabinete, novo)",
+      "notified": true,
+      "created_at": "2026-12-28T10:26:16.417547+00:00"
+    },
+    "418939f158ddff7dac4fa867": {
+      "source": "@meupcnet",
+      "title": "Headphone - HyperX CloudX Chat Xbox [33% OFF]",
+      "price": 99.85,
+      "url": "https://meupc.net/link/Amazon/H2AJ55?utm_source=bot_telegram",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-28T10:26:16.824178+00:00"
     }
   }
 }
