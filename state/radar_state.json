@@ -6130,6 +6130,33 @@
       "decision": "Duplicado de produto ja enviado (KaBuM! (Direto))",
       "notified": false,
       "created_at": "2026-12-28T12:01:29.888219+00:00"
+    },
+    "433a21126ed9e3e35f051bc1": {
+      "source": "@iskandarsouza",
+      "title": "Memória RAM CUSU DDR4 8GB 3200mhz",
+      "price": 325.0,
+      "url": "https://a.aliexpress.com/_c4TPL25S",
+      "decision": "Aprovado (ram, novo)",
+      "notified": true,
+      "created_at": "2026-12-28T12:06:07.849239+00:00"
+    },
+    "7998c492dc6dbd6d92940678": {
+      "source": "@peperaiohardware",
+      "title": "Placa de Vídeo Zotac Gaming RTX 5060 Twin Edge OC NVIDIA GeForce, 8GB GDDR7, 128-bits, Dual Fan, Ray Tracing, DLSS 4 - ZT-B50600H-10A",
+      "price": 3431.0,
+      "url": "https://oferta.peperaio.com/0038NQ5Y-Kabum",
+      "decision": "Descartado: qualidade 'comum_ou_ruim'",
+      "notified": false,
+      "created_at": "2026-12-28T12:06:08.600667+00:00"
+    },
+    "6837c8e9d5525c5451b66967": {
+      "source": "@guigapromos",
+      "title": "Placa de Vídeo Zotac Gaming RTX 5060 Twin Edge OC 8GB GDDR7",
+      "price": 3431.0,
+      "url": "https://tidd.ly/48poCLh",
+      "decision": "Duplicado de produto ja enviado (KaBuM! (Direto))",
+      "notified": false,
+      "created_at": "2026-12-28T12:06:13.429350+00:00"
     }
   }
 }
