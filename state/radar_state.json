@@ -6787,6 +6787,33 @@
       "decision": "Aprovado (periferico, novo)",
       "notified": true,
       "created_at": "2026-12-28T14:21:13.736193+00:00"
+    },
+    "92027fbc314ca0ab71ee0487": {
+      "source": "@meupcnet",
+      "title": "Armazenamento - Western Digital Black SN850X 4TB [35% OFF]",
+      "price": 6127.0,
+      "url": "https://meupc.net/link/Amazon/u5TN6t?utm_source=bot_telegram",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-28T14:26:02.258504+00:00"
+    },
+    "a5747f180b7cc99f579df069": {
+      "source": "@iskandarsouza",
+      "title": "🔥 (APP) Jogo The Legend of Zelda: Ocarina of Time, Nintendo Switch 2",
+      "price": 295.0,
+      "url": "https://s.shopee.com.br/7fcWK4xqRC",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-28T14:26:02.270868+00:00"
+    },
+    "ddb765047f4f3bfea20a1e57": {
+      "source": "@iskandarsouza",
+      "title": "🔥 (APP) Nintendo Switch OLED Bundle Mario Bros. Wonder + NSO 3 Meses",
+      "price": 1568.0,
+      "url": "https://s.shopee.com.br/7fcWK4xqRC",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-28T14:26:02.276986+00:00"
     }
   }
 }
