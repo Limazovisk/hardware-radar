@@ -6454,6 +6454,69 @@
       "decision": "Duplicado de produto ja enviado (@iskandarsouza)",
       "notified": false,
       "created_at": "2026-12-28T12:57:00.228024+00:00"
+    },
+    "33d9a8705a237ed1474f09d4": {
+      "source": "KaBuM! (Direto)",
+      "title": "Monitor Gamer Gigabyte 27, QHD, 200Hz, 0.5ms, IPS - G27Q2",
+      "price": 1299.99,
+      "url": "https://www.kabum.com.br/produto/994947",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2026-12-28T13:01:13.313874+00:00"
+    },
+    "2a212d2d3fda54d7de78af54": {
+      "source": "@peperaiohardware",
+      "title": "Fonte MACH1 Steady, 750W, 80 Plus Bronze, PFC Ativo, Preto - 750Steady",
+      "price": 251.0,
+      "url": "https://oferta.peperaio.com/000LMBsi-Kabum",
+      "decision": "Aprovado (fonte, novo)",
+      "notified": true,
+      "created_at": "2026-12-28T13:01:15.813734+00:00"
+    },
+    "e2cac97930da3d96bb0e2f85": {
+      "source": "KaBuM! (Direto)",
+      "title": "Monitor Concórdia Gamer Curvo 27\" CZ270F, 100Hz, LED FULL HD",
+      "price": 749.0,
+      "url": "https://www.kabum.com.br/produto/504136",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2026-12-28T13:01:18.153383+00:00"
+    },
+    "0f27e42f46a307e0f2b1a34b": {
+      "source": "KaBuM! (Direto)",
+      "title": "Monitor Gamer AOC 23.8\" Full HD 200Hz 0.3ms IPS 24G42HE",
+      "price": 899.99,
+      "url": "https://www.kabum.com.br/produto/909130",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2026-12-28T13:01:20.589620+00:00"
+    },
+    "9e17ac8c205d2d68f30657d4": {
+      "source": "KaBuM! (Direto)",
+      "title": "Monitor Profissional ASUS ProArt 24 Full HD IPS PA249CGV",
+      "price": 1499.99,
+      "url": "https://www.kabum.com.br/produto/1017209",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2026-12-28T13:01:26.633304+00:00"
+    },
+    "b1218220aaa49465d0f134bd": {
+      "source": "KaBuM! (Direto)",
+      "title": "Monitor Gamer Husky Boreal 25\" IPS FHD 200Hz 1ms",
+      "price": 699.99,
+      "url": "https://www.kabum.com.br/produto/873588",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2026-12-28T13:01:28.456683+00:00"
+    },
+    "de4ec8421fc269629dca8042": {
+      "source": "KaBuM! (Direto)",
+      "title": "Placa Mãe ASUS TUF GAMING A620AM-PLUS, AMD AM5, m-ATX, DDR5",
+      "price": 849.99,
+      "url": "https://www.kabum.com.br/produto/929601",
+      "decision": "Aprovado (mobo, novo)",
+      "notified": true,
+      "created_at": "2026-12-28T13:01:30.203393+00:00"
     }
   }
 }
