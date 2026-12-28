@@ -6049,6 +6049,24 @@
       "decision": "Descartado no pre-filtro local",
       "notified": false,
       "created_at": "2026-12-28T11:01:12.644706+00:00"
+    },
+    "4ea728c9856039fe7e816767": {
+      "source": "@guigapromos",
+      "title": "Segundouuu",
+      "price": null,
+      "url": "https://t.me/guigapromos/38482",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-28T11:11:19.713066+00:00"
+    },
+    "d357a2ad7f2f113f55cd265e": {
+      "source": "KaBuM! (Direto)",
+      "title": "Monitor Gamer Acer EK241Y Gbi 23.8\" Full HD IPS 120Hz 1ms",
+      "price": 499.99,
+      "url": "https://www.kabum.com.br/produto/1061382",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2026-12-28T11:11:21.674833+00:00"
     }
   }
 }
