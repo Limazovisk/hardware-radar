@@ -5536,6 +5536,15 @@
       "decision": "Aprovado (periferico, novo)",
       "notified": true,
       "created_at": "2026-12-28T01:11:03.077320+00:00"
+    },
+    "6ac695164601b46147ab0fb6": {
+      "source": "@iskandarsouza",
+      "title": "LIVE às 22:45",
+      "price": null,
+      "url": "https://t.me/IskandarSouza/205483",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-28T01:50:58.332695+00:00"
     }
   }
 }
