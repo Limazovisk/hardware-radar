@@ -6877,6 +6877,492 @@
       "decision": "Descartado no pre-filtro local",
       "notified": false,
       "created_at": "2026-12-28T15:06:14.590194+00:00"
+    },
+    "c007d3f0d58d64aeacc57aaa": {
+      "source": "@escolhasegura",
+      "title": "⚫️ Smartphone Xiaomi Redmi 15C 256GB – 8GB RAM | Midnight Black (Preto)",
+      "price": 1162.75,
+      "url": "https://link.amazon/B0hazZKxd",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-28T21:18:18.074488+00:00"
+    },
+    "9d326324af6360770093de93": {
+      "source": "@promobit",
+      "title": "Water Cooler MACH1 Logic, RGB, 360mm, AMD e Intel, Branco GK360W",
+      "price": 199.0,
+      "url": "https://ofertou.ai/xf8p-Kabum",
+      "decision": "Aprovado (gabinete, novo)",
+      "notified": true,
+      "created_at": "2026-12-28T21:18:20.701141+00:00"
+    },
+    "f58a1ddcabf504160113957c": {
+      "source": "@meupcnet",
+      "title": "Monitor 3Green M215WHD",
+      "price": 239.9,
+      "url": "https://meupc.net/link/Amazon/vVLV69?utm_source=bot_telegram",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2026-12-28T21:18:25.136578+00:00"
+    },
+    "ca19bc15bada67aa79811023": {
+      "source": "@iskandarsouza",
+      "title": "Monitor Gamer 27\" Ultragear LG Full HD IPS 240Hz 27GN750",
+      "price": 949.0,
+      "url": "https://www.amazon.com.br/dp/B09VJ6135Q/?tag=sophiesa-20",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2026-12-28T21:18:30.332211+00:00"
+    },
+    "c9a8a2c852e47373692857a5": {
+      "source": "@promocoesdehardware",
+      "title": "➡️ Water Cooler MACH1 Logic, RGB, 360mm, AMD e Intel, Branco GK360W",
+      "price": 199.0,
+      "url": "https://ofertou.ai/xf8p-Kabum",
+      "decision": "Duplicado de oferta ja enviada (@promobit)",
+      "notified": false,
+      "created_at": "2026-12-28T21:18:30.760398+00:00"
+    },
+    "803638c24ef58cea44c576e4": {
+      "source": "@peperaiohardware",
+      "title": "Mouse Pad Gamer Dragão Japones 90x40 mousepad gamer Extra Grande (Vermelho)",
+      "price": 42.0,
+      "url": "https://www.amazon.com.br/dp/B0CTTXDVKW?tag=aceleratag-20&linkCode=ogi&language=pt-BR&th=1",
+      "decision": "Categoria 'outro' fora das ativas",
+      "notified": false,
+      "created_at": "2026-12-28T21:18:31.005055+00:00"
+    },
+    "2ffc2cea2c33565e5a2cad26": {
+      "source": "@benchpromos",
+      "title": "🦆 🏁 Tem teste novo no Bench Labs: Quack Kart!",
+      "price": null,
+      "url": "https://benchpromos.com.br/bench-labs",
+      "decision": "Descartado: nao e oferta ativa (nao_oferta)",
+      "notified": false,
+      "created_at": "2026-12-28T21:18:31.251735+00:00"
+    },
+    "52dfbaf546f54ca827ed6c84": {
+      "source": "@escolhasegura",
+      "title": "⚫️ Smartphone Motorola Razr 60 256GB – 12GB RAM + 12GB RAM Boost, Tela Dobrável 6,9” pOLED e Câmera Moto AI | Azul-Marinho",
+      "price": 2898.0,
+      "url": "https://link.amazon/B0dIJ4b7R",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-28T21:18:31.260802+00:00"
+    },
+    "8eb64d9ac6a6ca596dca9470": {
+      "source": "@promobit",
+      "title": "Water Cooler Montech LightFlow, ARGB, 360mm, Preto LGTF360BK",
+      "price": 249.0,
+      "url": "https://ofertou.ai/vGFd-Kabum",
+      "decision": "Aprovado (gabinete, novo)",
+      "notified": true,
+      "created_at": "2026-12-28T21:19:04.939724+00:00"
+    },
+    "ca51a748e199ff573d3cb50d": {
+      "source": "@iskandarsouza",
+      "title": "✨ Memória RAM CUSU DDR4 8GB 16GB 3200mhz XMP 1.35v",
+      "price": 322.0,
+      "url": "https://a.aliexpress.com/_c4TPL25S",
+      "decision": "Duplicado de oferta ja enviada (@promobit)",
+      "notified": false,
+      "created_at": "2026-12-28T21:19:05.384338+00:00"
+    },
+    "ab746ca22d93c24a6c2f0e50": {
+      "source": "@promocoesdehardware",
+      "title": "➡️ Water Cooler Montech LightFlow, ARGB, 360mm, AMD e Intel, Preto LGTF360BK",
+      "price": 249.0,
+      "url": "https://ofertou.ai/vGFd-Kabum",
+      "decision": "Duplicado de oferta ja enviada (@promobit)",
+      "notified": false,
+      "created_at": "2026-12-28T21:19:05.412239+00:00"
+    },
+    "be7edfeb5095d9b55b1b5f61": {
+      "source": "@peperaiohardware",
+      "title": "Memória RAM Husky Impulse, 8GB, 3200MHz, DDR4, CL22, Preto - HRM001083222PT",
+      "price": 399.0,
+      "url": "https://oferta.peperaio.com/004FUHuq-Kabum",
+      "decision": "Descartado: qualidade 'comum_ou_ruim'",
+      "notified": false,
+      "created_at": "2026-12-28T21:19:05.719550+00:00"
+    },
+    "fe66ce03d046b340e2804521": {
+      "source": "@escolhasegura",
+      "title": "🤑 MENOR PREÇO HISTÓRICO!",
+      "price": 296.5,
+      "url": "https://escolha.cc/2a7z4o",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-28T21:19:05.728167+00:00"
+    },
+    "3bc698a078027ebe5249893b": {
+      "source": "@promobit",
+      "title": "➡️ Cooler FAN Thermaltake TT UX200 Aircooler, 120mm, ARGB CL-P065-AL12SW-A",
+      "price": null,
+      "url": "https://ofertou.ai/hiTX-Kabum",
+      "decision": "Descartado: qualidade 'comum_ou_ruim'",
+      "notified": false,
+      "created_at": "2026-12-28T21:19:05.955972+00:00"
+    },
+    "f2a5c72441d0758a5364d58e": {
+      "source": "@iskandarsouza",
+      "title": "🆘 🇧🇷 #SHOPEE - Cupom NOVO",
+      "price": 25.0,
+      "url": "https://s.shopee.com.br/3qMz9fpxFo",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-28T21:19:05.964156+00:00"
+    },
+    "6cb59386b321af0467f16dca": {
+      "source": "@promocoesdehardware",
+      "title": "➡️ Cooler FAN Thermaltake TT UX200 Aircooler, 120mm, ARGB CL-P065-AL12SW-A",
+      "price": null,
+      "url": "https://ofertou.ai/hiTX-Kabum",
+      "decision": "Descartado: qualidade 'comum_ou_ruim'",
+      "notified": false,
+      "created_at": "2026-12-28T21:19:06.192260+00:00"
+    },
+    "964d96bc1c4bad90bae9f812": {
+      "source": "@peperaiohardware",
+      "title": "Celular Samsung Galaxy S25 256GB Prata - 5G + Fone de Ouvido Bluetooth Samsung Galaxy Buds",
+      "price": 3647.0,
+      "url": "https://oferta.peperaio.com/003Jp19O-Magalu",
+      "decision": "Categoria 'outro' fora das ativas",
+      "notified": false,
+      "created_at": "2026-12-28T21:19:06.426951+00:00"
+    },
+    "c2e9f0e14710e8a7c12d40b2": {
+      "source": "@escolhasegura",
+      "title": "⚫️ Smartwatch Amazfit Active Max – GPS, Mapas, 4GB, Bateria de até 25 Dias e 170+ Modos Esportivos",
+      "price": 845.5,
+      "url": "https://link.amazon/B040ysEeQ",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-28T21:19:06.435302+00:00"
+    },
+    "f5380472b1d48f89608f02f7": {
+      "source": "@iskandarsouza",
+      "title": "🆘 #Amazon - iPhone 15 128GB Preto",
+      "price": 3499.0,
+      "url": "https://www.amazon.com.br/dp/B0CP6CVJSG?tag=iskandarsouza-20",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-28T21:19:06.442955+00:00"
+    },
+    "db2a720b14a768b52eff074f": {
+      "source": "@peperaiohardware",
+      "title": "Monitor Gamer 27\" Ultragear Lg Full Hd Ips com 1000:1 de Contraste - 27gn750",
+      "price": 949.0,
+      "url": "https://www.amazon.com.br/dp/B09VJ6135Q?tag=aceleratag-20&smid=A27TBZFHKSTLIW&linkCode=ogi&language=pt-BR&th=1",
+      "decision": "Duplicado de oferta ja enviada (@iskandarsouza)",
+      "notified": false,
+      "created_at": "2026-12-28T21:19:06.469063+00:00"
+    },
+    "f4fa77004f08fa717e0e8381": {
+      "source": "@escolhasegura",
+      "title": "⚫️ Smartphone OPPO A5 256GB – 6GB RAM, Bateria 6000mAh, Câmera 50MP | Roxo",
+      "price": 1049.0,
+      "url": "https://link.amazon/B07qxJjDy",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-28T21:19:06.477237+00:00"
+    },
+    "f94e9909cc49227b13bb150a": {
+      "source": "@peperaiohardware",
+      "title": "Memória RAM CUSU DDR4 / DDR5 para Desktop",
+      "price": 322.0,
+      "url": "https://a.aliexpress.com/_c32AmGDS",
+      "decision": "Aprovado (ram, novo)",
+      "notified": true,
+      "created_at": "2026-12-28T21:19:07.993709+00:00"
+    },
+    "4989f05dd795b858082fa16e": {
+      "source": "@escolhasegura",
+      "title": "⚫️ Smartphone Xiaomi POCO C85 4G 256GB – 8GB RAM | Roxo",
+      "price": 1414.55,
+      "url": "https://link.amazon/B00fStVXn",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-28T21:19:08.405377+00:00"
+    },
+    "fb59d80bfa95dfd001861b9e": {
+      "source": "@peperaiohardware",
+      "title": "🔥 Cupom KaBuM! em Placas de Vídeo seleciondas",
+      "price": null,
+      "url": "https://oferta.peperaio.com/0016PUCS-Kabum",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-28T21:19:08.413899+00:00"
+    },
+    "e63928f26d47a420d011c582": {
+      "source": "@escolhasegura",
+      "title": "⚫️ Soundbar JBL Cinema SB180 2.1 Canais com Subwoofer Sem Fio – Bluetooth e Dolby Digital",
+      "price": 841.11,
+      "url": "https://link.amazon/B0bqd3T9y",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-28T21:19:08.423185+00:00"
+    },
+    "911cf78e210793a834b3565c": {
+      "source": "@peperaiohardware",
+      "title": "🔥 Cupom Shopee",
+      "price": 25.0,
+      "url": "https://s.shopee.com.br/60UIeSjT37",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-28T21:19:08.432704+00:00"
+    },
+    "8650ba8040e86a9e9fc94244": {
+      "source": "@escolhasegura",
+      "title": "⚫️ Smartwatch Feminino Bettdow FB046 – Tela 1,27”, Bluetooth, IP68 e 100+ Modos Esportivos | Bege",
+      "price": 215.7,
+      "url": "https://link.amazon/B0hVKwBK5",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-28T21:19:08.440901+00:00"
+    },
+    "14db733755cda094f9acd413": {
+      "source": "@peperaiohardware",
+      "title": "Fone de Ouvido Basike TWS Sem Fio com Cancelamento de Ruído e Bateria de 40 Horas",
+      "price": 98.0,
+      "url": "https://meli.la/1JYTZZ9",
+      "decision": "Categoria 'outro' fora das ativas",
+      "notified": false,
+      "created_at": "2026-12-28T21:19:08.676744+00:00"
+    },
+    "d80f9904ca6b0be31921bc5c": {
+      "source": "@escolhasegura",
+      "title": "🤑 MENOR PREÇO HISTÓRICO!",
+      "price": 261.1,
+      "url": "https://escolha.cc/YZKxw9",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-28T21:19:08.685783+00:00"
+    },
+    "1a87437dbf563940fa2e75dd": {
+      "source": "@peperaiohardware",
+      "title": "Controle Sem Fio Sony DualSense, PS5, Edição Limitada Grand Theft Auto VI, Branco - 1000056978",
+      "price": 599.0,
+      "url": "https://oferta.peperaio.com/000wnRJQ-Kabum",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-28T21:19:08.693392+00:00"
+    },
+    "54920575990e2d050c66b35e": {
+      "source": "@escolhasegura",
+      "title": "⚫️ Samsung Galaxy Tab S10+ 256GB – Tela 12,4”, Wi-Fi, Cinza",
+      "price": 5099.0,
+      "url": "https://link.amazon/B09lmD2S8",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-28T21:19:08.717095+00:00"
+    },
+    "fc9d4df621675936f603ecd8": {
+      "source": "@peperaiohardware",
+      "title": "Placa mãe Gigabyte B760M Aorus Elite DDR5 LGA 1700",
+      "price": 664.0,
+      "url": "https://www.amazon.com.br/dp/B0C482RTVV?tag=aceleratag-20&linkCode=ogi&language=pt-BR&th=1",
+      "decision": "Aprovado (mobo, novo)",
+      "notified": true,
+      "created_at": "2026-12-28T21:19:14.078521+00:00"
+    },
+    "ac7f4dc5d858d89b235ab929": {
+      "source": "@escolhasegura",
+      "title": "Gabinete Gamer Aquario Kalkan Midgard Digital Micro-ATX Preto",
+      "price": 189.9,
+      "url": "https://link.amazon/B0bSvEgct",
+      "decision": "Aprovado (gabinete, novo)",
+      "notified": true,
+      "created_at": "2026-12-28T21:19:16.031053+00:00"
+    },
+    "976ff27bf2e41fb2f5d2d08e": {
+      "source": "@peperaiohardware",
+      "title": "Memória Ram 16GB 3200mhz Pro Gamer Para Pc Desktop",
+      "price": 700.0,
+      "url": "https://meli.la/1vbTCzJ",
+      "decision": "Descartado: qualidade 'comum_ou_ruim'",
+      "notified": false,
+      "created_at": "2026-12-28T21:19:16.656776+00:00"
+    },
+    "ce347e707631c943b2130dc2": {
+      "source": "@escolhasegura",
+      "title": "⚫️ Amazfit Helio Strap – Monitor de Atividades sem Tela, Bateria de até 10 Dias",
+      "price": 730.12,
+      "url": "https://link.amazon/B0bYB9jyf",
+      "decision": "Categoria 'outro' fora das ativas",
+      "notified": false,
+      "created_at": "2026-12-28T21:19:16.886076+00:00"
+    },
+    "a58c3c45cc329b9935224193": {
+      "source": "@peperaiohardware",
+      "title": "Monitor Gamer Samsung Odyssey G5 27, Resolução QHD, Taxa de atualização de 165Hz & 1ms de tempo de resposta (MPRT), Curvatura com 1000R, HDR 10, AMD FreeSync, Eye Saver Mode & Flic",
+      "price": 935.0,
+      "url": "https://www.amazon.com.br/dp/B0DWQK1Q8S?tag=aceleratag-20&linkCode=ogi&language=pt-BR&th=1",
+      "decision": "Duplicado de oferta ja enviada (@peperaiohardware)",
+      "notified": false,
+      "created_at": "2026-12-28T21:19:16.921412+00:00"
+    },
+    "532ed210e74e1d80f7a6caf7": {
+      "source": "@escolhasegura",
+      "title": "⚫️ Impressora 3D de Resina ELEGOO Mars 5 Ultra 9K – Nivelamento Automático e Wi-Fi",
+      "price": 2374.09,
+      "url": "https://link.amazon/B02vKwrgG",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-28T21:19:16.930203+00:00"
+    },
+    "d2eae7d6d161b8feaf5ccf8f": {
+      "source": "@peperaiohardware",
+      "title": "PlayStation ® 5 Slim Digital 825GB – Pacote ASTRO BOT e Gran Turismo 7",
+      "price": 4399.0,
+      "url": "https://www.amazon.com.br/dp/B0FPGF9J2J?tag=aceleratag-20&smid=A1ZZFT5FULY4LN&linkCode=ogi&language=pt-BR&th=1",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-28T21:19:16.938864+00:00"
+    },
+    "7f42bdcef9cadb3217bb7dfb": {
+      "source": "@escolhasegura",
+      "title": "⚫️ Impressora Multifuncional HP Smart Tank 583 – Tanque de Tinta Colorida, Wi-Fi e USB",
+      "price": 759.1,
+      "url": "https://link.amazon/B06flKdDU",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-28T21:19:16.946756+00:00"
+    },
+    "77acb39cd3e86838cbbcaf2e": {
+      "source": "@peperaiohardware",
+      "title": "Monitor Gamer SuperFrame 29\" UltraWide IPS 165Hz",
+      "price": 799.0,
+      "url": "https://oferta.peperaio.com/004CX0xX-Terabyte",
+      "decision": "Duplicado de oferta ja enviada (@peperaiohardware)",
+      "notified": false,
+      "created_at": "2026-12-28T21:19:16.968836+00:00"
+    },
+    "2cdc31330ea76423008bc2ce": {
+      "source": "@escolhasegura",
+      "title": "⚫️ Ar-Condicionado Split Midea Lite Inverter 12.000 BTUs Frio 220V",
+      "price": 1875.88,
+      "url": "https://link.amazon/B04TcShcd",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-28T21:19:16.993243+00:00"
+    },
+    "6d675964b330bf7b737c3258": {
+      "source": "@peperaiohardware",
+      "title": "Placa-mãe MSI B550M-A PRO, DDR4, Socket AM4, M-ATX | Chipset AMD B550",
+      "price": 444.0,
+      "url": "https://www.amazon.com.br/dp/B08P2FGBW5?tag=aceleratag-20&linkCode=ogi&language=pt-BR&th=1",
+      "decision": "Duplicado de oferta ja enviada (@iskandarsouza)",
+      "notified": false,
+      "created_at": "2026-12-28T21:19:17.009743+00:00"
+    },
+    "89edea57861c65ed46072e3d": {
+      "source": "@escolhasegura",
+      "title": "⚫️ Mouse Vertical Ergonômico Sem Fio Recarregável RGB – Cliques Silenciosos",
+      "price": 50.25,
+      "url": "https://link.amazon/B0ecYwMyI",
+      "decision": "Descartado: qualidade 'comum_ou_ruim'",
+      "notified": false,
+      "created_at": "2026-12-28T21:19:17.219352+00:00"
+    },
+    "27ee3c7c9c1678c1d5c452d5": {
+      "source": "@peperaiohardware",
+      "title": "Placa mãe LGA 1700 - Gigabyte B760M Aorus Elite DDR5 (Micro ATX)",
+      "price": 664.0,
+      "url": "https://www.amazon.com.br/dp/B0C482RTVV?tag=aceleratag-20&linkCode=ogi&language=pt-BR&th=1",
+      "decision": "Duplicado de oferta ja enviada (@peperaiohardware)",
+      "notified": false,
+      "created_at": "2026-12-28T21:19:17.247611+00:00"
+    },
+    "a573cde52a053ad9e96930eb": {
+      "source": "@escolhasegura",
+      "title": "⚫️ Controle GameSir G7 SE com Fio para Xbox e PC – Cinza",
+      "price": 239.18,
+      "url": "https://link.amazon/B0ey8MEax",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-28T21:19:17.256161+00:00"
+    },
+    "c94531a0d0f7cfc16abbe9e9": {
+      "source": "@peperaiohardware",
+      "title": "Water Cooler MACH1 Logic, RGB, 360mm, AMD e Intel, Branco - GK360W",
+      "price": 199.0,
+      "url": "https://oferta.peperaio.com/004BCmjr-Kabum",
+      "decision": "Duplicado de oferta ja enviada (@promobit)",
+      "notified": false,
+      "created_at": "2026-12-28T21:19:17.282152+00:00"
+    },
+    "f4ed1c595ac2c6985e55840c": {
+      "source": "@escolhasegura",
+      "title": "⚫️ Smartphone JOVI V70 5G 512GB – 8GB + 8GB RAM, Câmera 200MP e Bateria 7000mAh | Lilás Boreal",
+      "price": 3961.42,
+      "url": "https://link.amazon/B061r0z1k",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-28T21:19:17.290733+00:00"
+    },
+    "12c76c5fe07eb8271300e4b2": {
+      "source": "@peperaiohardware",
+      "title": "Water Cooler Montech LightFlow, ARGB, 360mm, AMD e Intel, Preto - LGTF360BK",
+      "price": 249.0,
+      "url": "https://oferta.peperaio.com/002xtvqt-Kabum",
+      "decision": "Duplicado de oferta ja enviada (@promobit)",
+      "notified": false,
+      "created_at": "2026-12-28T21:19:17.316687+00:00"
+    },
+    "09efb72444893ff568cc47a7": {
+      "source": "@escolhasegura",
+      "title": "⚫️ Smart TV AOC 40” Full HD DLED Roku TV – Série 5045",
+      "price": 1215.05,
+      "url": "https://link.amazon/B00Wd5Mb3",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-28T21:19:17.324990+00:00"
+    },
+    "f519d188bfcd83257a3fff69": {
+      "source": "KaBuM! (Direto)",
+      "title": "Mouse Gamer Logitech G203 LIGHTSYNC RGB, Efeito de Ondas de Cores, 6 Botões Programáveis e Até 8.000 DPI, Preto - 910-005793",
+      "price": 129.99,
+      "url": "https://www.kabum.com.br/produto/112948",
+      "decision": "Duplicado de oferta ja enviada (KaBuM! (Direto))",
+      "notified": false,
+      "created_at": "2026-12-28T21:19:17.357990+00:00"
+    },
+    "abc2bffd3233296f84060a90": {
+      "source": "@escolhasegura",
+      "title": "⚫️ Celular Realme 15t 5g 8gb 256gb Smartphone Dual Sim Nfc Preto",
+      "price": 1961.0,
+      "url": "https://gl7u.short.gy/dOePXO",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-28T21:19:17.366558+00:00"
+    },
+    "994d9f0cc43656f0b644135e": {
+      "source": "KaBuM! (Direto)",
+      "title": "Suporte de Mesa Articulado para Monitor de 17\" a 32\" Ergofirst, Ajuste com Pistão a Gás, Preto - G16-C012",
+      "price": 84.99,
+      "url": "https://www.kabum.com.br/produto/905107",
+      "decision": "Categoria 'outro' fora das ativas",
+      "notified": false,
+      "created_at": "2026-12-28T21:19:17.584814+00:00"
+    },
+    "9b970bad36148b5061500c82": {
+      "source": "KaBuM! (Direto)",
+      "title": "SSD Kingston A400, 960GB, 2.5\", SATA III, Leitura: 500 MB/s, Gravação: 450 MB/s, Preto - SA400S37/960G",
+      "price": 999.99,
+      "url": "https://www.kabum.com.br/produto/95217",
+      "decision": "Duplicado de oferta ja enviada (KaBuM! (Direto))",
+      "notified": false,
+      "created_at": "2026-12-28T21:19:17.617072+00:00"
+    },
+    "5f506cf5d56fed99c07ac675": {
+      "source": "KaBuM! (Direto)",
+      "title": "Processador AMD Ryzen 7 9800X3D, 4.7GHz (5.2GHz Max Turbo), Cache 104MB, 8 Núcleos, 16 Threads, AM5, Com Vídeo Integrado - 100-100001084WOF",
+      "price": 2599.99,
+      "url": "https://www.kabum.com.br/produto/662405",
+      "decision": "Duplicado de oferta ja enviada (KaBuM! (Direto))",
+      "notified": false,
+      "created_at": "2026-12-28T21:19:17.652823+00:00"
     }
   }
 }
