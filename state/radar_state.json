@@ -7804,6 +7804,87 @@
       "decision": "Descartado: qualidade 'comum_ou_ruim'",
       "notified": false,
       "created_at": "2026-12-29T03:48:13.674497+00:00"
+    },
+    "e137c4442518cbdba2e18667": {
+      "source": "@meupcnet",
+      "title": "Gabinete Geometric Future Model 5",
+      "price": 661.0,
+      "url": "https://meupc.net/link/Amazon/wNf0Ab?utm_source=bot_telegram",
+      "decision": "Aprovado (gabinete, novo)",
+      "notified": true,
+      "created_at": "2026-12-29T11:46:18.558531+00:00"
+    },
+    "485d10e508955c1b7edbcc15": {
+      "source": "@iskandarsouza",
+      "title": "2x Mouse Sem Fio K-Snake Kebidumei X11 com Dock PAW3311",
+      "price": 160.0,
+      "url": "https://a.aliexpress.com/_c4OnqaRx",
+      "decision": "Duplicado de produto ja enviado (@iskandarsouza)",
+      "notified": false,
+      "created_at": "2026-12-29T11:46:20.351173+00:00"
+    },
+    "cb8b5ac9c6b1484900d2179f": {
+      "source": "@peperaiohardware",
+      "title": "🔥 Cupom Shopee",
+      "price": 25.0,
+      "url": "https://s.shopee.com.br/1LiUCBXCxc",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-29T11:46:20.357795+00:00"
+    },
+    "8d01617c317c40998aae1ee2": {
+      "source": "@meupcnet",
+      "title": "Cooler de processador - NZXT Kraken Elite 240",
+      "price": 999.99,
+      "url": "https://meupc.net/link/Kabum/NH6U2P?utm_source=bot_telegram",
+      "decision": "Aprovado (gabinete, novo)",
+      "notified": true,
+      "created_at": "2026-12-29T11:46:21.806505+00:00"
+    },
+    "c65561446b01c0f7b952393d": {
+      "source": "@iskandarsouza",
+      "title": "🔥 Ajazz AK820 Led White Teclado Mecânico, Switch Red e Blue, Hot Swappable , Knob volume, black white branco preto com fio, wired",
+      "price": 169.0,
+      "url": "https://a.aliexpress.com/_c40LdiHf",
+      "decision": "Duplicado de oferta ja enviada (@iskandarsouza)",
+      "notified": false,
+      "created_at": "2026-12-29T11:46:22.233785+00:00"
+    },
+    "2a2939c97277b78ba7d6ce14": {
+      "source": "@peperaiohardware",
+      "title": "👀 Chaves de Windows e Office na GVGMall",
+      "price": 57.0,
+      "url": "https://br.gvgmall.com/gvg/GPH-10P",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-29T11:46:22.240297+00:00"
+    },
+    "8a065dda221fcaedc5a60baa": {
+      "source": "@meupcnet",
+      "title": "Cooler de processador - NZXT Kraken Elite 280",
+      "price": 999.99,
+      "url": "https://meupc.net/link/Kabum/Dy9Hp8?utm_source=bot_telegram",
+      "decision": "Aprovado (gabinete, novo)",
+      "notified": true,
+      "created_at": "2026-12-29T11:46:23.709062+00:00"
+    },
+    "e920c77d59e1d28d8a97b71b": {
+      "source": "@meupcnet",
+      "title": "Cooler de processador - NZXT Kraken Elite",
+      "price": 999.99,
+      "url": "https://meupc.net/link/Kabum/R9i5MH?utm_source=bot_telegram",
+      "decision": "Duplicado de produto ja enviado (@meupcnet)",
+      "notified": false,
+      "created_at": "2026-12-29T11:46:24.882350+00:00"
+    },
+    "70a968600acbe9e7f06fd837": {
+      "source": "@meupcnet",
+      "title": "Cooler de processador NZXT Kraken Elite",
+      "price": 999.99,
+      "url": "https://meupc.net/link/Kabum/yHiG43?utm_source=bot_telegram",
+      "decision": "Duplicado de produto ja enviado (@meupcnet)",
+      "notified": false,
+      "created_at": "2026-12-29T11:46:25.766483+00:00"
     }
   }
 }
