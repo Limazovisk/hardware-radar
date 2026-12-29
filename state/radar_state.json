@@ -7885,6 +7885,87 @@
       "decision": "Duplicado de produto ja enviado (@meupcnet)",
       "notified": false,
       "created_at": "2026-12-29T11:46:25.766483+00:00"
+    },
+    "5f753cab6a6ee28da0c0bf17": {
+      "source": "@escolhasegura",
+      "title": "⚫️ Tablet VAIO TL10 4GB RAM 128GB Octa-Core Tela 10.4” 2K - 4G WiFi Dual Band Câmera 8MP + Selfie 5MP - 7000mAh Android 16 com Teclado Magnético de Conexão Inteligente – Preto",
+      "price": 1268.0,
+      "url": "https://gl7u.short.gy/SZwDRS",
+      "decision": "Categoria 'outro' fora das ativas",
+      "notified": false,
+      "created_at": "2026-12-29T19:15:50.048067+00:00"
+    },
+    "99772d2dda90cc74f3463c62": {
+      "source": "@promobit",
+      "title": "Monitor Gamer TCL 24G54 24\", Full HD, Mini LED, 100Hz, HDR 450, Branco",
+      "price": 588.0,
+      "url": "https://s.shopee.com.br/4qHukEvBsh",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2026-12-29T19:15:55.546125+00:00"
+    },
+    "acde8140a4c820d14b25b968": {
+      "source": "@meupcnet",
+      "title": "Placa-mãe MAXSUN Challenger Ice V2",
+      "price": 631.99,
+      "url": "https://meupc.net/link/Terabyte/oh1jz8?utm_source=bot_telegram",
+      "decision": "Aprovado (mobo, novo)",
+      "notified": true,
+      "created_at": "2026-12-29T19:15:57.999618+00:00"
+    },
+    "f3f9767959d4bb9bdc0837b8": {
+      "source": "@iskandarsouza",
+      "title": "Gabinete Gamer Gamemax Siege Black, Mid Tower, EATX, Vidro Temperado",
+      "price": 214.99,
+      "url": "https://ofertei.net/tera/Z894Qmqp",
+      "decision": "Aprovado (gabinete, novo)",
+      "notified": true,
+      "created_at": "2026-12-29T19:16:00.475432+00:00"
+    },
+    "1e281fd6134992c4b35788f0": {
+      "source": "@promocoesdehardware",
+      "title": "➡️ Monitor Gamer TCL 24G54 24\", Full HD, Mini LED, 100Hz, HDR 450, Branco 24G54",
+      "price": 588.0,
+      "url": "https://s.shopee.com.br/4qHukEvBsh",
+      "decision": "Duplicado de oferta ja enviada (@promobit)",
+      "notified": false,
+      "created_at": "2026-12-29T19:16:00.890809+00:00"
+    },
+    "67439b8a7a650fd501e73dad": {
+      "source": "@peperaiohardware",
+      "title": "Controle sem fio DualSense ® branco – Edição limitada do Grand Theft Auto VI",
+      "price": 599.0,
+      "url": "https://www.amazon.com.br/dp/B0HHNZFXL5?tag=peperaio-20&linkCode=ogi&language=pt-BR&th=1",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-29T19:16:00.897774+00:00"
+    },
+    "5bc62a60ab585304f29d8286": {
+      "source": "@guigapromos",
+      "title": "Placa de Vídeo MSI RTX 5060 8G SHADOW 2X OC Geforce NVIDIA, 8GB GDDR7, 128 bits",
+      "price": 3343.0,
+      "url": "https://tidd.ly/4BZBB2Z",
+      "decision": "Duplicado de oferta ja enviada (KaBuM! (Direto))",
+      "notified": false,
+      "created_at": "2026-12-29T19:16:00.919321+00:00"
+    },
+    "73503f1b8b41fe4693947319": {
+      "source": "@escolhasegura",
+      "title": "⚫️ Realme C75 5G Dual Sim 8GB RAM 256GB Dimensity 6300 Tela 6,67\" 120Hz 50MP 5828mAh 45W IP69 Loja Autorizada NF",
+      "price": 1471.0,
+      "url": "https://gl7u.short.gy/9JSG6x",
+      "decision": "Categoria 'outro' fora das ativas",
+      "notified": false,
+      "created_at": "2026-12-29T19:16:01.089514+00:00"
+    },
+    "03d84e79e4a48682a9d6d082": {
+      "source": "@promobit",
+      "title": "🚨 Novo Cupom KABUM",
+      "price": null,
+      "url": "http://nerdofertas.com/",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-29T19:16:01.096507+00:00"
     }
   }
 }
