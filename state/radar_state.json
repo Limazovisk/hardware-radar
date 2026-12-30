@@ -8911,6 +8911,159 @@
       "decision": "Aprovado (fonte, novo)",
       "notified": true,
       "created_at": "2026-12-30T00:52:56.912478+00:00"
+    },
+    "1a4d3f23e2cf20ac0e9a8999": {
+      "source": "@promobit",
+      "title": "➡️ Microfone Mads Com Fio Preto Warrior Ph690",
+      "price": 29.0,
+      "url": "https://meli.la/1RWgiRJ",
+      "decision": "Duplicado de oferta ja enviada (@promobit)",
+      "notified": false,
+      "created_at": "2026-12-30T07:27:08.482436+00:00"
+    },
+    "e74293cb8304db1613af80ad": {
+      "source": "@meupcnet",
+      "title": "Fonte Thermaltake Toughpower GF A3 750W",
+      "price": 787.46,
+      "url": "https://meupc.net/link/Amazon/sCPbtC?utm_source=bot_telegram",
+      "decision": "Aprovado (fonte, novo)",
+      "notified": true,
+      "created_at": "2026-12-30T07:27:18.474784+00:00"
+    },
+    "189780eb58bc02ccc0bbee03": {
+      "source": "@iskandarsouza",
+      "title": "ALGUNS CUPONS ALIEXPRESS JÁ LIBERANDO O RESGATE PRA USAR DIA 1!!",
+      "price": null,
+      "url": "https://seuhardware.com/s/8Xq9EZQ",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-30T07:27:18.887790+00:00"
+    },
+    "bdebbd6efb2b11bab499fe2c": {
+      "source": "@promocoesdehardware",
+      "title": "➡️ Microfone Mads Com Fio Preto Warrior Ph690",
+      "price": 29.0,
+      "url": "https://meli.la/1RWgiRJ",
+      "decision": "Duplicado de oferta ja enviada (@promobit)",
+      "notified": false,
+      "created_at": "2026-12-30T07:27:18.915747+00:00"
+    },
+    "b372df78fc4c04891ee07ec8": {
+      "source": "@benchpromos",
+      "title": "🔥 Impressora 3D Creality K1 SE - R$ 2.659,05 🔥 #anúncio",
+      "price": 2659.05,
+      "url": "https://benchpromos.com.br/promocao/impressora-3d-creality-k1-se/cmy9mlrhd0007qc07qgy2nm7h",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-30T07:27:18.925052+00:00"
+    },
+    "78ac9f7e005dd6f29dd3a190": {
+      "source": "@promobit",
+      "title": "Mouse Gamer Sem Fio Logitech G PRO X SUPERLIGHT 2 Ciano",
+      "price": 422.0,
+      "url": "https://link.amazon/B0bCuo6Il",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2026-12-30T07:27:29.940046+00:00"
+    },
+    "b25d098dced5eb33ff44eb5d": {
+      "source": "@iskandarsouza",
+      "title": "✨ Memória RAM CUSU DDR4 8GB 3200mhz XMP 1.35v",
+      "price": 318.0,
+      "url": "https://a.aliexpress.com/_c3BCIO93",
+      "decision": "Duplicado de oferta ja enviada (@promobit)",
+      "notified": false,
+      "created_at": "2026-12-30T07:27:30.371992+00:00"
+    },
+    "2365008412b3d38bcd964d58": {
+      "source": "@promocoesdehardware",
+      "title": "Mouse Gamer Sem Fio Logitech G PRO X SUPERLIGHT 2 Ciano",
+      "price": 422.0,
+      "url": "https://link.amazon/B0bCuo6Il",
+      "decision": "Duplicado de produto ja enviado (@promobit)",
+      "notified": false,
+      "created_at": "2026-12-30T07:27:31.297764+00:00"
+    },
+    "d68edcab117957c2a2e7024e": {
+      "source": "@benchpromos",
+      "title": "🔥 Impressora 3D Creality Halot Mage S - R$ 2.089,05 🔥 #anúncio",
+      "price": 2089.05,
+      "url": "https://benchpromos.com.br/promocao/impressora-3d-creality-halot-mage-s/cmy9mi19l0009n2085f77bvv3",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-30T07:27:31.306767+00:00"
+    },
+    "63af311ffd4816c45e664336": {
+      "source": "@iskandarsouza",
+      "title": "2x Mouse SMAILWOLF M3",
+      "price": 83.0,
+      "url": "https://a.aliexpress.com/_c4F3jk1P",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2026-12-30T07:27:37.159949+00:00"
+    },
+    "ff9990e39957946322e3ee4d": {
+      "source": "@benchpromos",
+      "title": "🔥 Impressora 3D Creality CR-200B Pro - FDM - R$ 1.614,05 🔥 #anúncio",
+      "price": 1614.05,
+      "url": "https://benchpromos.com.br/promocao/impressora-3d-creality-cr200b-pro--fdm/cmy9mexe3000ols074in7l8yg",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-30T07:27:37.570081+00:00"
+    },
+    "e2a691f86d5dfea4d563a1ec": {
+      "source": "@iskandarsouza",
+      "title": "🔥 2x Mouse Gamer Bluetooth SMAILWOLF RS6 PAW3311 2.4G Sem Fio, Recarregável, Leve, Ergonômico",
+      "price": 133.0,
+      "url": "https://a.aliexpress.com/_c4koRahy",
+      "decision": "Duplicado de oferta ja enviada (@iskandarsouza)",
+      "notified": false,
+      "created_at": "2026-12-30T07:27:37.603838+00:00"
+    },
+    "22f56baea61b175044e15059": {
+      "source": "@benchpromos",
+      "title": "🔥 Impressora 3D Creality HALOT-X1 - R$ 2.469,05 🔥 #anúncio",
+      "price": 2469.05,
+      "url": "https://benchpromos.com.br/promocao/impressora-3d-creality-halotx1/cmy9mdco00005jy07m8m547uf",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-30T07:27:37.612544+00:00"
+    },
+    "d53cc3ffc9c6936952297632": {
+      "source": "@iskandarsouza",
+      "title": "🔥 2x Mouse SMAILWOLF RS7 sem fio PAW3311 20000dpi",
+      "price": 119.0,
+      "url": "https://a.aliexpress.com/_c4UIjf5o",
+      "decision": "Duplicado de oferta ja enviada (@iskandarsouza)",
+      "notified": false,
+      "created_at": "2026-12-30T07:27:37.640813+00:00"
+    },
+    "2c0a767c89b6843ec0df7b98": {
+      "source": "@benchpromos",
+      "title": "🔥 Impressora 3D Creality HALOT-X1 Combo - 127v - R$ 2.659,05 🔥 #anúncio",
+      "price": 2659.05,
+      "url": "https://benchpromos.com.br/promocao/impressora-3d-creality-halotx1-combo--127v/cmy9mcdf4000bqr07mbup9uct",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-30T07:27:37.649158+00:00"
+    },
+    "43a7921e44fa5973a75f0d54": {
+      "source": "@iskandarsouza",
+      "title": "🔥 Memória RAM para Servidor Samsung DDR3 2x8GB ou 2x16GB 1866mhz REG ECC Registrada - Para Xeon x79 e x99 DDR3",
+      "price": 117.0,
+      "url": "https://a.aliexpress.com/_c2RiNWPn",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-30T07:27:37.657706+00:00"
+    },
+    "7bdf717417b4d11c467ec184": {
+      "source": "@benchpromos",
+      "title": "🔥 Impressora 3D Creality Hi Combo + CFS - R$ 2.998,20 🔥 #anúncio",
+      "price": 2998.2,
+      "url": "https://benchpromos.com.br/promocao/impressora-3d-creality-hi-combo--cfs/cmy9mb4k4000ili07kzh6plow",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-30T07:27:37.666073+00:00"
     }
   }
 }
