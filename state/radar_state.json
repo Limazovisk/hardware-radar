@@ -10387,6 +10387,123 @@
       "decision": "Duplicado de oferta ja enviada (KaBuM! (Direto))",
       "notified": false,
       "created_at": "2026-12-30T21:38:08.994803+00:00"
+    },
+    "7c6166fc2ebbdf8bf061ab45": {
+      "source": "@promobit",
+      "title": "➡️ Notebook Gamer Acer Nitro V 15 com Placa Nvidia GeForce Rtx 4050 6Gb Processador Intel Core i7 13ª Geração 8Gb Ram Ddr5 Armazenamento 512Gb Ssd Tela 15.6\" Full Hd 165Hz Ips Linu",
+      "price": 5669.0,
+      "url": "https://meli.la/2hpfqPn",
+      "decision": "Categoria 'outro' fora das ativas",
+      "notified": false,
+      "created_at": "2026-12-31T01:56:57.381425+00:00"
+    },
+    "e475e732cec945d7cf9110d5": {
+      "source": "@meupcnet",
+      "title": "Monitor Philips Evnia",
+      "price": 569.0,
+      "url": "https://meupc.net/link/Amazon/EvIOhM?utm_source=bot_telegram",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2026-12-31T01:57:02.563709+00:00"
+    },
+    "b77a824cbb775f4d1243ca1b": {
+      "source": "@promocoesdehardware",
+      "title": "➡️ Notebook Gamer Acer Nitro V 15 com Placa Nvidia GeForce Rtx 4050 6Gb Processador Intel Core i7 13ª Geração 8Gb Ram Ddr5 Armazenamento 512Gb Ssd Tela 15.6\" Full Hd 165Hz Ips Linu",
+      "price": 5669.0,
+      "url": "https://meli.la/2hpfqPn",
+      "decision": "Categoria 'outro' fora das ativas",
+      "notified": false,
+      "created_at": "2026-12-31T01:57:03.209633+00:00"
+    },
+    "08787ef1367c2e5c96b0a46d": {
+      "source": "@peperaiohardware",
+      "title": "Smart TV 4K 85\" LG QNED Mini LED AI QNED70 2026 Processador α7 Ger9 HDR10 Xbox Bluetooth Wi-Fi AI Search Google Gemini webOS 26 - 85QNED70BSA",
+      "price": 5776.0,
+      "url": "https://meli.la/2UxppDF",
+      "decision": "Categoria 'outro' fora das ativas",
+      "notified": false,
+      "created_at": "2026-12-31T01:57:03.395395+00:00"
+    },
+    "74c54ca1e817437b4a91dfff": {
+      "source": "@guigapromos",
+      "title": "Placa de Video GeForce NVIDIA PALIT INFINITY 3 RTX 5070 12GB GDDR7",
+      "price": 6398.0,
+      "url": "https://s.shopee.com.br/5frVf0kiY0",
+      "decision": "Duplicado de oferta ja enviada (@promobit)",
+      "notified": false,
+      "created_at": "2026-12-31T01:57:03.429801+00:00"
+    },
+    "c1b459b439b3b4140ba9cf3b": {
+      "source": "@promobit",
+      "title": "➡️ Mouse Sem Fio Logitech Lift Vertical com Design Ergonômico para Redução de Tensão Muscular Branco",
+      "price": 249.0,
+      "url": "https://link.amazon/B0aIC8z6e",
+      "decision": "Duplicado de oferta ja enviada (@peperaiohardware)",
+      "notified": false,
+      "created_at": "2026-12-31T01:57:03.479138+00:00"
+    },
+    "22e7dec1bc1b74b8ba3a9c0a": {
+      "source": "@promocoesdehardware",
+      "title": "➡️ Mouse Sem Fio Logitech Lift Vertical com Design Ergonômico para Redução de Tensão Muscular Branco",
+      "price": 249.0,
+      "url": "https://link.amazon/B0aIC8z6e",
+      "decision": "Duplicado de oferta ja enviada (@peperaiohardware)",
+      "notified": false,
+      "created_at": "2026-12-31T01:57:03.521515+00:00"
+    },
+    "7730254f34be8a7699ef19cc": {
+      "source": "@peperaiohardware",
+      "title": "JBL Go 5 Caixa de Som Bluetooth Portátil à Prova d'Água - Preta | Até 10 Horas com Playtime Boost, Proteção IP68 Contra Água e Poeira, Som Estéreo com AirTouch",
+      "price": 257.0,
+      "url": "https://www.amazon.com.br/dp/B0H1F1VKJT?tag=aceleratag-20&linkCode=ogi&language=pt-BR&th=1",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-31T01:57:03.532907+00:00"
+    },
+    "421b59910fc048f076b41aad": {
+      "source": "@guigapromos",
+      "title": "Placa de Vídeo MSI RTX 5060 Shadow 2X, 8GB GDDR7, 128-bit",
+      "price": 3474.0,
+      "url": "https://s.shopee.com.br/2qXKHB1ybL",
+      "decision": "Duplicado de oferta ja enviada (KaBuM! (Direto))",
+      "notified": false,
+      "created_at": "2026-12-31T01:57:03.567979+00:00"
+    },
+    "95200a33885391f9593ee42e": {
+      "source": "@peperaiohardware",
+      "title": "Cadeira de Escritório Redragon Office Hela Cinza/Branco C214-W",
+      "price": 419.0,
+      "url": "https://www.amazon.com.br/dp/B0DJCFVZ3H?tag=aceleratag-20&linkCode=ogi&language=pt-BR&th=1",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-31T01:57:03.579596+00:00"
+    },
+    "e4d08b014f5b0cff105f0fb6": {
+      "source": "@peperaiohardware",
+      "title": "Mouse Sem Fio Logitech Lift Vertical com Design Ergonômico para Redução de Tensão Muscular, Cliques Silenciosos, Conexão Bluetooth ou USB Logi Bolt, Compatível com Windows/macOS/iP",
+      "price": 249.0,
+      "url": "https://www.amazon.com.br/dp/B098JK6G5N?tag=aceleratag-20&linkCode=ogi&language=pt-BR&th=1",
+      "decision": "Duplicado de oferta ja enviada (@peperaiohardware)",
+      "notified": false,
+      "created_at": "2026-12-31T01:57:03.630772+00:00"
+    },
+    "5215646a6bc1e433a53636cc": {
+      "source": "@peperaiohardware",
+      "title": "Placa de Video GeForce NVIDIA PALIT RTX 5070 12GB INFINITY 3 GDDR7 NE75070019K9-GB2050S",
+      "price": 6398.0,
+      "url": "https://s.shopee.com.br/4LM84dIuJF",
+      "decision": "Descartado: qualidade 'comum_ou_ruim'",
+      "notified": false,
+      "created_at": "2026-12-31T01:57:03.840858+00:00"
+    },
+    "47d165c658f6f8a86300cd44": {
+      "source": "@peperaiohardware",
+      "title": "Placa de Vídeo NVIDIA GeForce MSI RTX 5060 8GB GDDR7 128BITS SHADOW 2X OC - 912-V537-037",
+      "price": 3474.0,
+      "url": "https://s.shopee.com.br/5VY5S6id73",
+      "decision": "Descartado: qualidade 'comum_ou_ruim'",
+      "notified": false,
+      "created_at": "2026-12-31T01:57:04.049723+00:00"
     }
   }
 }
