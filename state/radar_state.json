@@ -10504,6 +10504,501 @@
       "decision": "Descartado: qualidade 'comum_ou_ruim'",
       "notified": false,
       "created_at": "2026-12-31T01:57:04.049723+00:00"
+    },
+    "b798d8da8afe212029a21d02": {
+      "source": "@promobit",
+      "title": "Monitor LG UltraGear OLED 27\" QHD 240Hz 27GX704A-B",
+      "price": 3345.0,
+      "url": "https://s.shopee.com.br/8AXEMEHfBf",
+      "decision": "Duplicado de produto ja enviado (@iskandarsouza)",
+      "notified": false,
+      "created_at": "2026-12-31T09:09:32.608297+00:00"
+    },
+    "1cbdbdcf36bb864d54c468fd": {
+      "source": "@meupcnet",
+      "title": "Placa-mae Gigabyte Z890 AORUS ELITE X ICE",
+      "price": 2542.76,
+      "url": "https://meupc.net/link/Amazon/wbDI4A?utm_source=bot_telegram",
+      "decision": "Aprovado (mobo, novo)",
+      "notified": true,
+      "created_at": "2026-12-31T09:09:33.931403+00:00"
+    },
+    "3f0a0fb311d94ec275fb5215": {
+      "source": "@iskandarsouza",
+      "title": "⭐ Memória RAM CUSU DDR4 8GB 3200mhz XMP 1.35v",
+      "price": 292.0,
+      "url": "https://a.aliexpress.com/_c4TPL25S",
+      "decision": "Duplicado de oferta ja enviada (@iskandarsouza)",
+      "notified": false,
+      "created_at": "2026-12-31T09:09:34.419857+00:00"
+    },
+    "47a09aa502cdd6123cd33961": {
+      "source": "@promocoesdehardware",
+      "title": "Monitor LG UltraGear 27\" QHD OLED 240Hz 0.03ms 27GX704A-B",
+      "price": 3345.0,
+      "url": "https://s.shopee.com.br/8AXEMEHfBf",
+      "decision": "Duplicado de produto ja enviado (@iskandarsouza)",
+      "notified": false,
+      "created_at": "2026-12-31T09:09:35.597457+00:00"
+    },
+    "5761e376ca064100fc171e5e": {
+      "source": "@peperaiohardware",
+      "title": "👀 Chaves de Windows e Office na GVGMall",
+      "price": 57.0,
+      "url": "https://br.gvgmall.com/gvg/GPH-10P",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-31T09:09:35.606892+00:00"
+    },
+    "391d9e954e672026f03c5534": {
+      "source": "@guigapromos",
+      "title": "Placa de Video GeForce NVIDIA PALIT INFINITY 3 RTX 5070 12GB GDDR7",
+      "price": 6315.0,
+      "url": "https://s.shopee.com.br/5frVf0kiY0",
+      "decision": "Descartado: qualidade 'comum_ou_ruim'",
+      "notified": false,
+      "created_at": "2026-12-31T09:09:35.820642+00:00"
+    },
+    "e585f3d71dfd3b744b1fba16": {
+      "source": "@promobit",
+      "title": "➡️ Smart Fita LED Positivo Casa Inteligente Wi-Fi RGB 14W 3M Fonte Conector Bivolt",
+      "price": 69.0,
+      "url": "https://s.shopee.com.br/5fqXiyJgMd",
+      "decision": "Categoria 'outro' fora das ativas",
+      "notified": false,
+      "created_at": "2026-12-31T09:09:36.024100+00:00"
+    },
+    "08d4f838fb1af397b4163132": {
+      "source": "@iskandarsouza",
+      "title": "Placa de Vídeo ASUS NVIDIA GeForce RTX 5060 Ti Dual OC Edition, 8GB GDDR7",
+      "price": 3878.0,
+      "url": "https://s.shopee.com.br/2qWn6WpQqV",
+      "decision": "Aprovado (gpu, novo)",
+      "notified": true,
+      "created_at": "2026-12-31T09:09:37.603304+00:00"
+    },
+    "cf93cb2e2807924951ffff16": {
+      "source": "@promocoesdehardware",
+      "title": "➡️ Smart Fita LED Positivo Casa Inteligente Wi-Fi RGB 14W 3M Fonte Conector Bivolt",
+      "price": 69.0,
+      "url": "https://s.shopee.com.br/5fqXiyJgMd",
+      "decision": "Categoria 'outro' fora das ativas",
+      "notified": false,
+      "created_at": "2026-12-31T09:09:38.225403+00:00"
+    },
+    "16ff57050d4d59b6ff2110da": {
+      "source": "@peperaiohardware",
+      "title": "PlayStation 5 Edição Digital 825GB 1 Controle Branco Sony",
+      "price": 4148.0,
+      "url": "https://s.shopee.com.br/80FQo5cXRI",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-31T09:09:38.235075+00:00"
+    },
+    "ad74673a723ff335b18ca5ce": {
+      "source": "@guigapromos",
+      "title": "Placa de Vídeo ASUS NVIDIA GeForce RTX 5060 Ti Dual OC Edition, 8GB GDDR7 - 128Bits",
+      "price": 3878.0,
+      "url": "https://s.shopee.com.br/9V4BMOFp5V",
+      "decision": "Duplicado de oferta ja enviada (@promocoesdehardware)",
+      "notified": false,
+      "created_at": "2026-12-31T09:09:38.250822+00:00"
+    },
+    "2fe74405856e426192415500": {
+      "source": "@promobit",
+      "title": "➡️ Volante Logitech G920 Driving Force para Xbox Series X|S, Xbox One e PC 941-000122",
+      "price": 1388.0,
+      "url": "https://s.shopee.com.br/3LSfnasz3G",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-31T09:09:38.260349+00:00"
+    },
+    "06209665021cf894f32e7a8c": {
+      "source": "@iskandarsouza",
+      "title": "Monitor LG UltraGear OLED 27GX704A-B 27\" QuadHD 240Hz",
+      "price": 3345.0,
+      "url": "https://s.shopee.com.br/gSmq917fw",
+      "decision": "Duplicado de produto ja enviado (@iskandarsouza)",
+      "notified": false,
+      "created_at": "2026-12-31T09:09:39.577643+00:00"
+    },
+    "62378f9d0abf446817c5eed2": {
+      "source": "@promocoesdehardware",
+      "title": "➡️ Volante Logitech G920 Driving Force para Xbox Series X|S, Xbox One e PC 941-000122",
+      "price": 1388.0,
+      "url": "https://s.shopee.com.br/3LSfnasz3G",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-31T09:09:39.587605+00:00"
+    },
+    "a1e483007a8d305ca42a1b09": {
+      "source": "@peperaiohardware",
+      "title": "HD SSD 2.5 Lexar NQ100 1.92TB SATA 3 - Velocidade 550 MB/s LNQ100X1920-RNNNU",
+      "price": 1118.0,
+      "url": "https://s.shopee.com.br/9ph4zOOrD4",
+      "decision": "Descartado: qualidade 'comum_ou_ruim'",
+      "notified": false,
+      "created_at": "2026-12-31T09:09:39.814051+00:00"
+    },
+    "f89f54b93243deead2280d71": {
+      "source": "@guigapromos",
+      "title": "Placa de Vídeo MSI RTX 5060 Shadow 2X, 8GB GDDR7, 128-bit",
+      "price": 3391.0,
+      "url": "https://s.shopee.com.br/2qXKHB1ybL",
+      "decision": "Aprovado (gpu, novo)",
+      "notified": true,
+      "created_at": "2026-12-31T09:09:42.328048+00:00"
+    },
+    "510af9b9b46ff14030e8589b": {
+      "source": "@promobit",
+      "title": "Placa-mãe MSI B550M-A PRO",
+      "price": 487.0,
+      "url": "https://s.shopee.com.br/8AYNG8CeUe",
+      "decision": "Aprovado (mobo, novo)",
+      "notified": true,
+      "created_at": "2026-12-31T09:09:44.925780+00:00"
+    },
+    "c1e86799544172db09b06636": {
+      "source": "@iskandarsouza",
+      "title": "✨ Monitor Gamer TCL 24G54 24\" Full HD Branco Bivolt",
+      "price": 565.0,
+      "url": "https://s.shopee.com.br/3qPQg7ibyP",
+      "decision": "Duplicado de oferta ja enviada (@iskandarsouza)",
+      "notified": false,
+      "created_at": "2026-12-31T09:09:45.347097+00:00"
+    },
+    "3f8edc6fba683faf854c0fc6": {
+      "source": "@promocoesdehardware",
+      "title": "➡️ Placa-mãe MSI B550M-A PRO B550M-A PRO",
+      "price": 487.0,
+      "url": "https://s.shopee.com.br/8AYNG8CeUe",
+      "decision": "Duplicado de oferta ja enviada (@promobit)",
+      "notified": false,
+      "created_at": "2026-12-31T09:09:45.361796+00:00"
+    },
+    "77bb4410563330469bfd57e0": {
+      "source": "@peperaiohardware",
+      "title": "Cadeira de Escritório Zinnia Montreal SL, Cinza, Tecido Respirável Mesh, ZNO-MNTSL-BL03",
+      "price": 772.0,
+      "url": "https://s.shopee.com.br/qmGFlJhs8",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-31T09:09:45.377472+00:00"
+    },
+    "9ce167ed53086d2daeed5c9e": {
+      "source": "@promobit",
+      "title": "➡️ Monitor Philips Gamer Evnia 24 LED 24M2N3200NF/57 / IPS / HDMI / DISPLAY PORT / VESA / 144HZ / 0.5 MS",
+      "price": 539.0,
+      "url": "https://s.shopee.com.br/6AlnK9GxBl",
+      "decision": "Duplicado de oferta ja enviada (@peperaiohardware)",
+      "notified": false,
+      "created_at": "2026-12-31T09:09:45.400858+00:00"
+    },
+    "a0de6a37db4e020ed3386de9": {
+      "source": "@iskandarsouza",
+      "title": "Monitor Gamer TCL 25 Polegadas QD-Mini LED Full HD G64 300Hz 1ms",
+      "price": 1008.0,
+      "url": "https://s.shopee.com.br/7fcNdElrDF",
+      "decision": "Duplicado de produto ja enviado (@iskandarsouza)",
+      "notified": false,
+      "created_at": "2026-12-31T09:09:48.033164+00:00"
+    },
+    "69403249ab58f0c3770fdb9b": {
+      "source": "@promocoesdehardware",
+      "title": "➡️ Monitor Philips Gamer Evnia 24 LED 24M2N3200NF/57 / IPS / HDMI / DISPLAY PORT / VESA / 144HZ / 0.5 MS",
+      "price": 539.0,
+      "url": "https://s.shopee.com.br/6AlnK9GxBl",
+      "decision": "Duplicado de oferta ja enviada (@peperaiohardware)",
+      "notified": false,
+      "created_at": "2026-12-31T09:09:48.057700+00:00"
+    },
+    "b10a0f8603b9ea338cf4f443": {
+      "source": "@peperaiohardware",
+      "title": "Nintendo Switch 2 lcd 256GB novo",
+      "price": 3596.0,
+      "url": "https://s.shopee.com.br/6L7CnQjl2s",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-31T09:09:48.153387+00:00"
+    },
+    "348ccb0fe4db4e716317f4e9": {
+      "source": "@promobit",
+      "title": "Monitor Gamer TCL 25G64 25\" Full HD Preto",
+      "price": 1008.0,
+      "url": "https://s.shopee.com.br/2qW2rSIDYl",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2026-12-31T09:09:49.732050+00:00"
+    },
+    "511ec597f4a90ed0a7965709": {
+      "source": "@iskandarsouza",
+      "title": "✨ Monitor Gamer TCL 27\" DLED, Full HD, Até 300Hz, 0.5ms, IPS, HDR 400, HDMI e DP, Branco - 27P1AD",
+      "price": 772.0,
+      "url": "https://s.shopee.com.br/907WpiQqkj",
+      "decision": "Duplicado de oferta ja enviada (KaBuM! (Direto))",
+      "notified": false,
+      "created_at": "2026-12-31T09:09:50.157431+00:00"
+    },
+    "3d42dbcb9c071dd2b831e6eb": {
+      "source": "@promocoesdehardware",
+      "title": "➡️ Monitor Gamer TCL 25G64 25\" Full HD Preto",
+      "price": 1008.0,
+      "url": "https://s.shopee.com.br/2qW2rSIDYl",
+      "decision": "Duplicado de oferta ja enviada (@promobit)",
+      "notified": false,
+      "created_at": "2026-12-31T09:09:50.177829+00:00"
+    },
+    "5b79e0ca416aae1a6c515082": {
+      "source": "@peperaiohardware",
+      "title": "Monitor Gamer AOC AGON QUAD 27\" QHD 180Hz 0,5ms IPS HDR10 Base Ajustável Q27G4F",
+      "price": 1001.0,
+      "url": "https://s.shopee.com.br/9KkoMlCJWF",
+      "decision": "Duplicado de oferta ja enviada (@iskandarsouza)",
+      "notified": false,
+      "created_at": "2026-12-31T09:09:50.200318+00:00"
+    },
+    "b966a01bc77fd80de445c1a2": {
+      "source": "@promobit",
+      "title": "➡️ Monitor Gamer TCL 24G54 24\" Full HD Branco Bivolt",
+      "price": 565.0,
+      "url": "https://s.shopee.com.br/4qHukEvBsh",
+      "decision": "Duplicado de oferta ja enviada (@iskandarsouza)",
+      "notified": false,
+      "created_at": "2026-12-31T09:09:50.236188+00:00"
+    },
+    "06726b3226c74c8ea641c3c8": {
+      "source": "@iskandarsouza",
+      "title": "🔥 YESOP Cadeira De Escritório Ergonômica Com Apoio Lombar E De Pernas Assento Zero Gravity Cor Preto",
+      "price": 771.0,
+      "url": "https://seuhardware.com/s/KB1rrmm",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-31T09:09:50.245991+00:00"
+    },
+    "b6ff013e13b6d42b4253db76": {
+      "source": "@promocoesdehardware",
+      "title": "➡️ Monitor Gamer TCL 24G54 24\" Full HD Branco Bivolt",
+      "price": 565.0,
+      "url": "https://s.shopee.com.br/4qHukEvBsh",
+      "decision": "Duplicado de oferta ja enviada (@iskandarsouza)",
+      "notified": false,
+      "created_at": "2026-12-31T09:09:50.266583+00:00"
+    },
+    "76d8b2825d0215a9cdd24a51": {
+      "source": "@peperaiohardware",
+      "title": "Monitor Samsung Odyssey OLED G5 27\" QHD 180Hz",
+      "price": 2952.0,
+      "url": "https://s.shopee.com.br/5frVzxN4pg",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2026-12-31T09:09:53.849346+00:00"
+    },
+    "22a7b99e06ccb04ee00c394e": {
+      "source": "@promobit",
+      "title": "➡️ Memória RAM CUSU DDR4 1x8GB 3200mhz XMP 1.35v",
+      "price": 292.0,
+      "url": "https://a.aliexpress.com/_c3emLbqd",
+      "decision": "Descartado: qualidade 'comum_ou_ruim'",
+      "notified": false,
+      "created_at": "2026-12-31T09:09:54.478601+00:00"
+    },
+    "4c082b01188035d18684cf93": {
+      "source": "@iskandarsouza",
+      "title": "Water Cooler MACH1 PROMAX ARGB, 360mm, Preto - ICEM360BK Pro Max",
+      "price": 256.0,
+      "url": "https://s.shopee.com.br/8VAxjwq9Go",
+      "decision": "Aprovado (gabinete, novo)",
+      "notified": true,
+      "created_at": "2026-12-31T09:09:55.862148+00:00"
+    },
+    "d0517dcbae4279071e577ca4": {
+      "source": "@promocoesdehardware",
+      "title": "➡️ Memória RAM CUSU DDR4 1x8GB 3200mhz XMP 1.35v",
+      "price": 292.0,
+      "url": "https://a.aliexpress.com/_c3emLbqd",
+      "decision": "Descartado: qualidade 'comum_ou_ruim'",
+      "notified": false,
+      "created_at": "2026-12-31T09:09:56.674252+00:00"
+    },
+    "2367fd70ab32fdc5b6585129": {
+      "source": "@peperaiohardware",
+      "title": "SSD Kingston NV3 M.2 2280 1TB NVMe PCIe 4.0 - Leitura até 6000 MB/s",
+      "price": 929.0,
+      "url": "https://s.shopee.com.br/3Vn1Pt7I0c",
+      "decision": "Descartado: qualidade 'comum_ou_ruim'",
+      "notified": false,
+      "created_at": "2026-12-31T09:09:56.907279+00:00"
+    },
+    "d23d918181d698effaff14dd": {
+      "source": "@promobit",
+      "title": "Placa de Vídeo ASUS NVIDIA GeForce RTX 5060 Ti Dual OC Edition, 8GB GDDR7 128Bits",
+      "price": 3891.0,
+      "url": "https://s.shopee.com.br/1qeeaQGOCd",
+      "decision": "Duplicado de produto ja enviado (@promocoesdehardware)",
+      "notified": false,
+      "created_at": "2026-12-31T09:09:57.909496+00:00"
+    },
+    "c68cdb746cc5fe2a33b41484": {
+      "source": "@iskandarsouza",
+      "title": "✨ Novo Cupom Shopee ✨",
+      "price": null,
+      "url": "https://s.shopee.com.br/8AUdMMNQf9",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-31T09:09:57.964902+00:00"
+    },
+    "682882c01100b11fc7c56391": {
+      "source": "@promocoesdehardware",
+      "title": "Placa de Vídeo ASUS NVIDIA GeForce RTX 5060 Ti Dual OC Edition, 8GB GDDR7 128Bits",
+      "price": 3891.0,
+      "url": "https://s.shopee.com.br/1qeeaQGOCd",
+      "decision": "Duplicado de produto ja enviado (@promocoesdehardware)",
+      "notified": false,
+      "created_at": "2026-12-31T09:09:58.710696+00:00"
+    },
+    "d97287714f0afb7ee9928688": {
+      "source": "@peperaiohardware",
+      "title": "Monitor Philips Gamer Evnia 24 LED 24M2N3200NF/57 / IPS / HDMI / DISPLAY PORT / VESA / 144HZ / 0.5 MS",
+      "price": 539.0,
+      "url": "https://s.shopee.com.br/6fk3BP32y1",
+      "decision": "Duplicado de oferta ja enviada (@peperaiohardware)",
+      "notified": false,
+      "created_at": "2026-12-31T09:09:58.734116+00:00"
+    },
+    "119c36566bac8e6c668b0d22": {
+      "source": "@promobit",
+      "title": "➡️ Monitor Gamer TCL 27\" DLED, Full HD, Até 300Hz, 0.5ms, IPS, HDR 400, HDMI e DP, Branco 27P1AD",
+      "price": 772.0,
+      "url": "https://s.shopee.com.br/9AQujZyyUX",
+      "decision": "Duplicado de oferta ja enviada (KaBuM! (Direto))",
+      "notified": false,
+      "created_at": "2026-12-31T09:09:58.757583+00:00"
+    },
+    "a3c749eb1bd81bc8ca33698f": {
+      "source": "@promocoesdehardware",
+      "title": "➡️ Monitor Gamer TCL 27\" DLED, Full HD, Até 300Hz, 0.5ms, IPS, HDR 400, HDMI e DP, Branco 27P1AD",
+      "price": 772.0,
+      "url": "https://s.shopee.com.br/9AQujZyyUX",
+      "decision": "Duplicado de oferta ja enviada (KaBuM! (Direto))",
+      "notified": false,
+      "created_at": "2026-12-31T09:09:58.780260+00:00"
+    },
+    "3d69e70266cb0d6e5b7502e7": {
+      "source": "@peperaiohardware",
+      "title": "SSD WD Green 2.5'' 2TB SATA III 545 MB/s WDS200T5G0A",
+      "price": 1297.0,
+      "url": "https://s.shopee.com.br/80FQllLufI",
+      "decision": "Descartado: qualidade 'comum_ou_ruim'",
+      "notified": false,
+      "created_at": "2026-12-31T09:09:58.997176+00:00"
+    },
+    "c729b298d36d1156cc8339e0": {
+      "source": "@peperaiohardware",
+      "title": "Nobreak Legrand Class 600VA Bivolt/115V",
+      "price": 217.0,
+      "url": "https://s.shopee.com.br/2Lb41BujiR",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-31T09:09:59.299088+00:00"
+    },
+    "ff45aa65bf3e56231c096fd0": {
+      "source": "@peperaiohardware",
+      "title": "🔥 Cupom Shopee",
+      "price": null,
+      "url": "https://s.shopee.com.br/4B2iCYsE0C",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-31T09:09:59.339075+00:00"
+    },
+    "3742e121dfff68045c21dea2": {
+      "source": "@peperaiohardware",
+      "title": "Memória RAM CUSU DDR4 1x8GB 3200mhz XMP 1.35v",
+      "price": 292.0,
+      "url": "https://a.aliexpress.com/_c32DQUMg",
+      "decision": "Descartado: qualidade 'comum_ou_ruim'",
+      "notified": false,
+      "created_at": "2026-12-31T09:10:00.965945+00:00"
+    },
+    "ec3d1ed34511d82551d54e20": {
+      "source": "@peperaiohardware",
+      "title": "🔥 Cupom Amazon",
+      "price": null,
+      "url": "https://www.amazon.com.br/promotion/psp/A3C7CZE5XCQ1J7?redirectAsin=B0C6BQ2X95&%3BredirectMerchantId=A1ZZFT5FULY4LN&%3BlinkCode=sl2&%3BlinkId=4bd5a4e24a1eb680ed9cfac8b13249ed&%3Bref_=as_li_ss_tl&%3Bascsubtag=srctok-41b5cd262172ab64&%3Bbtn_type=ss&%3Bbtn_ref=srctok-41b5cd262172ab64&%3Btag=aceleratag-20&tag=aceleratag-20",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2026-12-31T09:10:01.665139+00:00"
+    },
+    "095960a69ae6b870bdd27968": {
+      "source": "@peperaiohardware",
+      "title": "Placa de Vídeo ASUS NVIDIA GeForce RTX 5060 Ti Dual OC Edition, 8GB GDDR7 - 128Bits 90YV0MP2-M0NA00",
+      "price": 3891.0,
+      "url": "https://s.shopee.com.br/BWZQgge3q",
+      "decision": "Descartado: qualidade 'comum_ou_ruim'",
+      "notified": false,
+      "created_at": "2026-12-31T09:10:01.937096+00:00"
+    },
+    "2301b6a79e311359ad1b1195": {
+      "source": "@peperaiohardware",
+      "title": "Placa de Video GeForce NVIDIA PALIT RTX 5070 12GB INFINITY 3 GDDR7 NE75070019K9-GB2050S",
+      "price": 6315.0,
+      "url": "https://s.shopee.com.br/4qIOzIfKJF",
+      "decision": "Descartado: qualidade 'comum_ou_ruim'",
+      "notified": false,
+      "created_at": "2026-12-31T09:10:02.644526+00:00"
+    },
+    "0329c44007d5440688d3f6d8": {
+      "source": "@peperaiohardware",
+      "title": "Placa de Video Asus GeForce RTX 5060 Ti Dual OC, 8GB, GDDR7, 128-bit, DUAL-RTX 5060 Ti-O8G",
+      "price": 3878.0,
+      "url": "https://s.shopee.com.br/2Lb40ajDTC",
+      "decision": "Duplicado de oferta ja enviada (@iskandarsouza)",
+      "notified": false,
+      "created_at": "2026-12-31T09:10:02.667789+00:00"
+    },
+    "bad7cf7d5697eef34973d9fd": {
+      "source": "@peperaiohardware",
+      "title": "SSD M.2 NVMe 1TB Kingston NV3 SNV3S/1000G",
+      "price": 975.0,
+      "url": "https://s.shopee.com.br/2Lb40X6pUb",
+      "decision": "Descartado: qualidade 'comum_ou_ruim'",
+      "notified": false,
+      "created_at": "2026-12-31T09:10:02.886974+00:00"
+    },
+    "54c7ef50186d1c1e67af8f39": {
+      "source": "@peperaiohardware",
+      "title": "Placa de Vídeo NVIDIA GeForce MSI RTX 5060 8GB GDDR7 128BITS SHADOW 2X OC - 912-V537-037",
+      "price": 3391.0,
+      "url": "https://s.shopee.com.br/80FQktmXU7",
+      "decision": "Descartado: qualidade 'comum_ou_ruim'",
+      "notified": false,
+      "created_at": "2026-12-31T09:10:03.107158+00:00"
+    },
+    "09ce13ac23660a692cb3e3bb": {
+      "source": "@peperaiohardware",
+      "title": "Monitor LG UltraGear OLED 27\" QHD 240Hz 27GX704A-B",
+      "price": 3345.0,
+      "url": "https://s.shopee.com.br/7KzjxbZ5tI",
+      "decision": "Duplicado de produto ja enviado (@iskandarsouza)",
+      "notified": false,
+      "created_at": "2026-12-31T09:10:04.810958+00:00"
+    },
+    "434329b9d7fb7e4c8540faf2": {
+      "source": "KaBuM! (Direto)",
+      "title": "Placa de Vídeo RTX 3060 Ventus 2X MSI NVIDIA GeForce 12GB GDDR6",
+      "price": 3199.99,
+      "url": "https://www.kabum.com.br/produto/384627",
+      "decision": "Aprovado (gpu, novo)",
+      "notified": true,
+      "created_at": "2026-12-31T09:10:06.174498+00:00"
+    },
+    "84fc98f952b24e9c5c10bae8": {
+      "source": "KaBuM! (Direto)",
+      "title": "Placa de Video Inno3D RTX 5060 Ti Twin X2 OC White Geforce Nvidia, 8Gb 128bits",
+      "price": 4399.99,
+      "url": "https://www.kabum.com.br/produto/770095",
+      "decision": "Duplicado de produto ja enviado (@peperaiohardware)",
+      "notified": false,
+      "created_at": "2026-12-31T09:10:07.759562+00:00"
     }
   }
 }
