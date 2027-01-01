@@ -12106,6 +12106,744 @@
       "decision": "Descartado no pre-filtro local",
       "notified": false,
       "created_at": "2027-01-01T03:18:00.544539+00:00"
+    },
+    "c3fb52d75a50e19b30634beb": {
+      "source": "@promobit",
+      "title": "Thermalright TL-C14C CPU Fan 140mm",
+      "price": 26.0,
+      "url": "https://link.amazon/B006Wsvpk",
+      "decision": "Aprovado (gabinete, novo)",
+      "notified": true,
+      "created_at": "2027-01-01T11:28:59.659451+00:00"
+    },
+    "6204aff8f0e5e2ce62fed00c": {
+      "source": "@iskandarsouza",
+      "title": "🔥 Lembrando que desde meia noite postamos VÁRIAS promoções ‼️",
+      "price": null,
+      "url": "https://t.me/IskandarSouza/205782",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2027-01-01T11:29:00.076829+00:00"
+    },
+    "6c63367a407585bee0821fb5": {
+      "source": "@promocoesdehardware",
+      "title": "➡️ Thermalright TL-C14C CPU Fan, S-FDB Bearing Case Fan with 4-PWM Control, Low Noise PC Fan, 140mm Computer Chassis Fan, CPU Cooler Fan",
+      "price": 26.0,
+      "url": "https://link.amazon/B006Wsvpk",
+      "decision": "Duplicado de oferta ja enviada (@promobit)",
+      "notified": false,
+      "created_at": "2027-01-01T11:29:00.113560+00:00"
+    },
+    "cae35486a8a029850ef9b2ff": {
+      "source": "@peperaiohardware",
+      "title": "Water Cooler MACH1 Logic, RGB, 360mm, AMD e Intel, Preto - GK360",
+      "price": 192.0,
+      "url": "https://s.shopee.com.br/1qep51S7x3",
+      "decision": "Duplicado de oferta ja enviada (@promobit)",
+      "notified": false,
+      "created_at": "2027-01-01T11:29:00.139919+00:00"
+    },
+    "ab148c39b57f5a590e440ea9": {
+      "source": "@promobit",
+      "title": "Mouse Gamer Aula Kunlun L5",
+      "price": 412.0,
+      "url": "https://a.aliexpress.com/_c45vkK5c",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2027-01-01T11:29:01.310934+00:00"
+    },
+    "d7ddd8078bf1c64b9e056b65": {
+      "source": "@iskandarsouza",
+      "title": "🔥 Controle 8BitDo Ultimate 3C, Analógicos TMR",
+      "price": 178.0,
+      "url": "https://seuhardware.com/s/dqnevwM",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2027-01-01T11:29:01.725330+00:00"
+    },
+    "4cfb841d25ddde574ebdb227": {
+      "source": "@promocoesdehardware",
+      "title": "➡️ Mouse Gamer Aula Kunlun L5 com Microinterruptor Magnético Sshs Paw3955evo Dual 8K Tri-modo Sem Fio Acessórios para Pc e E-sports",
+      "price": 412.0,
+      "url": "https://a.aliexpress.com/_c45vkK5c",
+      "decision": "Duplicado de oferta ja enviada (@promobit)",
+      "notified": false,
+      "created_at": "2027-01-01T11:29:01.761621+00:00"
+    },
+    "7f82360f15bf8d9829db7428": {
+      "source": "@peperaiohardware",
+      "title": "Console Portátil R36 Ultra, tela IPS de 4p, Wi-Fi, 64GB",
+      "price": 229.0,
+      "url": "https://a.aliexpress.com/_c3KiESTK",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2027-01-01T11:29:01.774258+00:00"
+    },
+    "7b3d4d36542f4e3fc749f19e": {
+      "source": "@promobit",
+      "title": "Ventoinha para Gabinete Jonsbo Xa-120/240/360 ARGB 120mm PWM",
+      "price": 291.0,
+      "url": "https://a.aliexpress.com/_c3G9ew4y",
+      "decision": "Aprovado (gabinete, novo)",
+      "notified": true,
+      "created_at": "2027-01-01T11:29:02.911674+00:00"
+    },
+    "282b4ae5290ca7b3ab5e4880": {
+      "source": "@iskandarsouza",
+      "title": "🆘 #Shopee - Water Cooler MACH1 Logic, RGB, 360mm, AMD e Intel, Preto - GK360",
+      "price": 192.0,
+      "url": "https://ofertei.net/shp/TI74iGNX",
+      "decision": "Duplicado de oferta ja enviada (@promobit)",
+      "notified": false,
+      "created_at": "2027-01-01T11:29:03.343048+00:00"
+    },
+    "104cd79214fe0c1714f4dfab": {
+      "source": "@promocoesdehardware",
+      "title": "➡️ Ventoinha para Gabinete Jonsbo Xa-120/240/360 com Espelho Trilateral e Sincronização Argb, Ventoinha de Resfriamento para Cpu 120mm Pwm Aio Silenciosa para Pc Gaming",
+      "price": 291.0,
+      "url": "https://a.aliexpress.com/_c3G9ew4y",
+      "decision": "Duplicado de oferta ja enviada (@promobit)",
+      "notified": false,
+      "created_at": "2027-01-01T11:29:03.380898+00:00"
+    },
+    "2701c336b45808531f853cad": {
+      "source": "@peperaiohardware",
+      "title": "RX580 8GB 2048sp GDDR5 MOUGOL (usada)",
+      "price": 665.0,
+      "url": "https://a.aliexpress.com/_c4O2eoC8",
+      "decision": "Descartado: qualidade 'comum_ou_ruim'",
+      "notified": false,
+      "created_at": "2027-01-01T11:29:03.621322+00:00"
+    },
+    "247f8ebfa99de153497c3b9a": {
+      "source": "@promobit",
+      "title": "Mouse Sem Fio Goojodoq Bluetooth + 2.4G Recarregavel",
+      "price": 8.0,
+      "url": "https://a.aliexpress.com/_c3aHGIYx",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2027-01-01T11:29:04.814915+00:00"
+    },
+    "e44d723ea058cf1c6475afc4": {
+      "source": "@iskandarsouza",
+      "title": "🔥 Kit de Fan Trilateral Jonsbo XA 360mm 240mm 120mm",
+      "price": 291.0,
+      "url": "https://seuhardware.com/s/NAHf4iq",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2027-01-01T11:29:05.228731+00:00"
+    },
+    "9be9ef31fec35427f0934b18": {
+      "source": "@promocoesdehardware",
+      "title": "➡️ Goojodoq Bluetooth + 2.4G Mouse de modo duplo recarregável luz colorida 800-1200-1600 Dpi clique silencioso design ergonômico",
+      "price": null,
+      "url": "https://a.aliexpress.com/_c3aHGIYx",
+      "decision": "Duplicado de oferta ja enviada (@promobit)",
+      "notified": false,
+      "created_at": "2027-01-01T11:29:05.264291+00:00"
+    },
+    "a65a72ce7e2d1f8745067587": {
+      "source": "@peperaiohardware",
+      "title": "Teclado Gamer Coibeu Wireless Mecanico ABNT2 Switch Prata",
+      "price": 179.0,
+      "url": "https://a.aliexpress.com/_c4b8BwYk",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2027-01-01T11:29:06.496382+00:00"
+    },
+    "f82b616402c1d6d4f634016e": {
+      "source": "@promobit",
+      "title": "➡️ Placa de captura de vídeo Ugreen Hdmi 4K60Hz Hdmi para Usb/Tipo-C Caixa de captura de vídeo para câmera de computador Gravação de transmissão ao vivo Reunião",
+      "price": 173.0,
+      "url": "https://a.aliexpress.com/_c4qpQJIX",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2027-01-01T11:29:06.911922+00:00"
+    },
+    "9ee3da37d1ea980d6d083b6d": {
+      "source": "@iskandarsouza",
+      "title": "Placa Mãe ASUS B650M-AYW Wi-Fi, AM5, mATX, DDR5",
+      "price": 674.0,
+      "url": "https://s.shopee.com.br/4VfLsSXejs",
+      "decision": "Aprovado (mobo, novo)",
+      "notified": true,
+      "created_at": "2027-01-01T11:29:08.279561+00:00"
+    },
+    "d683a7e20148397ea9ddb20e": {
+      "source": "@promocoesdehardware",
+      "title": "➡️ Placa de captura de vídeo Ugreen Hdmi 4K60Hz Hdmi para Usb/Tipo-C Caixa de captura de vídeo para câmera de computador Gravação de transmissão ao vivo Reunião",
+      "price": 173.0,
+      "url": "https://a.aliexpress.com/_c4qpQJIX",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2027-01-01T11:29:08.694555+00:00"
+    },
+    "f90002cc513453bdc72cb45b": {
+      "source": "@peperaiohardware",
+      "title": "Teclado Magnético MonsGeek Akko Fun60 com fio RT",
+      "price": 160.0,
+      "url": "https://a.aliexpress.com/_c4cGfW8c",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2027-01-01T11:29:09.998425+00:00"
+    },
+    "06b16efb940530b2072ef08b": {
+      "source": "@promobit",
+      "title": "Placa Mãe Asus B650m-Ayw Wi-Fi, Am5, Matx, Ddr5",
+      "price": 674.0,
+      "url": "https://s.shopee.com.br/1W0UxXwLI3",
+      "decision": "Duplicado de produto ja enviado (@iskandarsouza)",
+      "notified": false,
+      "created_at": "2027-01-01T11:29:11.090813+00:00"
+    },
+    "679b7d09abfd5d35b5893099": {
+      "source": "@iskandarsouza",
+      "title": "EMEEET S600 Webcam 4K 30 FPS / 1080P 60 FPS",
+      "price": 185.0,
+      "url": "https://seuhardware.com/s/UUC79ff",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2027-01-01T11:29:12.282081+00:00"
+    },
+    "8c2476c9047f3ede51095727": {
+      "source": "@promocoesdehardware",
+      "title": "Placa Mãe Asus B650m-Ayw Wi-Fi, Am5, Matx, Ddr5",
+      "price": 674.0,
+      "url": "https://s.shopee.com.br/1W0UxXwLI3",
+      "decision": "Duplicado de produto ja enviado (@iskandarsouza)",
+      "notified": false,
+      "created_at": "2027-01-01T11:29:13.379363+00:00"
+    },
+    "d5994aca5f2cc33befd28f62": {
+      "source": "@peperaiohardware",
+      "title": "SSD MOVESPEED 2TB Gen 4",
+      "price": 1882.0,
+      "url": "https://a.aliexpress.com/_c3xqYDWG",
+      "decision": "Descartado: qualidade 'comum_ou_ruim'",
+      "notified": false,
+      "created_at": "2027-01-01T11:29:13.588153+00:00"
+    },
+    "a780c1850ced84ea3f4ceeaa": {
+      "source": "@promobit",
+      "title": "Mouse Gamer Sem Fio Smailwolf M3",
+      "price": 79.0,
+      "url": "https://a.aliexpress.com/_c4VoSS2T",
+      "decision": "Duplicado de produto ja enviado (@iskandarsouza)",
+      "notified": false,
+      "created_at": "2027-01-01T11:29:14.281124+00:00"
+    },
+    "d2ba6bd3c19d9f49156a8af4": {
+      "source": "@iskandarsouza",
+      "title": "🔥 Placa de captura de vídeo UGREEN HDMI 4K60Hz HDMI, USB 3.0 e Tipo-C",
+      "price": 173.0,
+      "url": "https://a.aliexpress.com/_c3CrAamt",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2027-01-01T11:29:14.295455+00:00"
+    },
+    "51253887ca0da2cba5c5143a": {
+      "source": "@promocoesdehardware",
+      "title": "Mouse Gamer Sem Fio Smailwolf M3",
+      "price": 79.0,
+      "url": "https://a.aliexpress.com/_c4VoSS2T",
+      "decision": "Duplicado de produto ja enviado (@iskandarsouza)",
+      "notified": false,
+      "created_at": "2027-01-01T11:29:15.075878+00:00"
+    },
+    "64d93f082906656a9c2a72f9": {
+      "source": "@peperaiohardware",
+      "title": "#AliExpress - SmaILWOLF L80 Bluetooth sem fio com fio de três modos para jogos fone",
+      "price": 103.0,
+      "url": "https://a.aliexpress.com/_c3cbLhh2",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2027-01-01T11:29:15.089444+00:00"
+    },
+    "6a2c1fe10008815ef3135b19": {
+      "source": "@promobit",
+      "title": "➡️ Controle Sem Fio EasySMX X05 Pro com Botões Silenciosos, Efeito Hall, Bateria de 1000mAh, 3 Modos para Switch/Pc/Celular/Steam/Tv",
+      "price": 126.0,
+      "url": "https://a.aliexpress.com/_c3hym9J1",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2027-01-01T11:29:15.104076+00:00"
+    },
+    "9cbe70bc89ba5bfe84a97de6": {
+      "source": "@iskandarsouza",
+      "title": "🔥 Cabo USB-C 240w SAMZHE USB4 Full-Feature, Carregamento Rápido PD 240W, Transferência de Dados 40Gbps, Saída de Vídeo 8K@60Hz, Chip Certificado Intel, Compatível com Thunderbolt 4",
+      "price": 20.96,
+      "url": "https://a.aliexpress.com/_c31MUho1",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2027-01-01T11:29:15.117080+00:00"
+    },
+    "1fbca32f2e2fbca717f5c9a5": {
+      "source": "@promocoesdehardware",
+      "title": "➡️ Controle Sem Fio EasySMX X05 Pro com Botões Silenciosos, Efeito Hall, Bateria de 1000mAh, 3 Modos para Switch/Pc/Celular/Steam/Tv",
+      "price": 126.0,
+      "url": "https://a.aliexpress.com/_c3hym9J1",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2027-01-01T11:29:15.130004+00:00"
+    },
+    "559e8b316bf307c6d854a690": {
+      "source": "@peperaiohardware",
+      "title": "AULA HERO 68HE Teclado com interruptor magnético",
+      "price": 212.0,
+      "url": "https://a.aliexpress.com/_c44Ua8Bw",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2027-01-01T11:29:16.242204+00:00"
+    },
+    "3a66a2a6059178227cbe7eb4": {
+      "source": "@promobit",
+      "title": "➡️ Controlador de Jogo Sem Fio EasySMX X05 para Pc/Steam/Telefone/Switch/Tv, Gamepad de Modo Duplo 2.4G e Bluetooth com Função Turbo",
+      "price": 87.0,
+      "url": "https://a.aliexpress.com/_c37Cfdzz",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2027-01-01T11:29:16.657202+00:00"
+    },
+    "dddbb4f19f854df29c984153": {
+      "source": "@iskandarsouza",
+      "title": "🔥 3x Controladora KEBIDUMEI ARGB PWM de 1 a 9 Portas 5V 3 Pinos + Controle",
+      "price": 83.0,
+      "url": "https://a.aliexpress.com/_c3vbyGId",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2027-01-01T11:29:16.673294+00:00"
+    },
+    "2a05e55b1da0acc6ba7fefec": {
+      "source": "@promocoesdehardware",
+      "title": "➡️ Controlador de Jogo Sem Fio EasySMX X05 para Pc/Steam/Telefone/Switch/Tv, Gamepad de Modo Duplo 2.4G e Bluetooth com Função Turbo",
+      "price": 87.0,
+      "url": "https://a.aliexpress.com/_c37Cfdzz",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2027-01-01T11:29:16.686084+00:00"
+    },
+    "1c14c671b3e21b0c9b894cc4": {
+      "source": "@peperaiohardware",
+      "title": "Teclado Magnético Akko TAC75 HE 75% 8000Hz RGB",
+      "price": 230.0,
+      "url": "https://a.aliexpress.com/_c3IVrLRe",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2027-01-01T11:29:17.886704+00:00"
+    },
+    "a568b0d08fb2b7f3df233f96": {
+      "source": "@promobit",
+      "title": "➡️ Controlador de jogos sem fio 8BitDo Ultimate 2 para Pc e Android com joysticks Tmr, controle de movimento Wuchang: penas caídas",
+      "price": 255.0,
+      "url": "https://a.aliexpress.com/_c4O7Lpr5",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2027-01-01T11:29:18.303586+00:00"
+    },
+    "d84502b571d840eebd881eeb": {
+      "source": "@iskandarsouza",
+      "title": "🔥 🇧🇷 Mouse GOOJODOQ Bluetooth + 2.4G Wireless Sem fio",
+      "price": null,
+      "url": "https://a.aliexpress.com/_c399zxao",
+      "decision": "Duplicado de oferta ja enviada (@iskandarsouza)",
+      "notified": false,
+      "created_at": "2027-01-01T11:29:18.334169+00:00"
+    },
+    "40d95cf949b524e840cfe9a3": {
+      "source": "@promocoesdehardware",
+      "title": "➡️ Controlador de jogos sem fio 8BitDo Ultimate 2 para Pc e Android com joysticks Tmr, controle de movimento Wuchang: penas caídas",
+      "price": 255.0,
+      "url": "https://a.aliexpress.com/_c4O7Lpr5",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2027-01-01T11:29:18.347037+00:00"
+    },
+    "21460cb42b9117f13534ebc1": {
+      "source": "@peperaiohardware",
+      "title": "Teclado Magnético MonsGeek Akko Fun60",
+      "price": 160.0,
+      "url": "https://a.aliexpress.com/_c4cGfW8c",
+      "decision": "Duplicado de produto ja enviado (@peperaiohardware)",
+      "notified": false,
+      "created_at": "2027-01-01T11:29:19.150851+00:00"
+    },
+    "641bb0f40320dadd2e87621d": {
+      "source": "@promobit",
+      "title": "➡️ Controle de Jogo Sem Fio GameSir G7 Pro 8K Edição Aimlabs para Nintendo Switch 2, Android, iOS, Pc, Steam, Gamepad 8000Hz",
+      "price": 370.0,
+      "url": "https://a.aliexpress.com/_c3o7Y3F9",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2027-01-01T11:29:19.165065+00:00"
+    },
+    "65b451696fe0a576ad1bfbbe": {
+      "source": "@iskandarsouza",
+      "title": "🔥 Controle PARA XBOX com fio - 8Bitdo Ultimate C para Xbox, licenciado para Xbox, com Hall Effect. Compatível com PC, ou Xbox Series X, Series S ou Xbox One",
+      "price": 163.0,
+      "url": "https://a.aliexpress.com/_opo3gEI",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2027-01-01T11:29:19.177767+00:00"
+    },
+    "cb404172d471c80cd9011afc": {
+      "source": "@promocoesdehardware",
+      "title": "➡️ Controle de Jogo Sem Fio GameSir G7 Pro 8K Edição Aimlabs para Nintendo Switch 2, Android, iOS, Pc, Steam, Gamepad 8000Hz",
+      "price": 370.0,
+      "url": "https://a.aliexpress.com/_c3o7Y3F9",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2027-01-01T11:29:19.190508+00:00"
+    },
+    "d529ec147d6a85ecfbae68f5": {
+      "source": "@peperaiohardware",
+      "title": "Memória DDR4 Rise Mode Z, 16GB, 3200MHz, Preto, RM-D4-16GB-3200Z",
+      "price": 772.0,
+      "url": "https://s.shopee.com.br/80FSPDFJsi",
+      "decision": "Descartado: qualidade 'comum_ou_ruim'",
+      "notified": false,
+      "created_at": "2027-01-01T11:29:19.377448+00:00"
+    },
+    "e506fe1c72b0198832674d64": {
+      "source": "@promobit",
+      "title": "Teclado Mecânico Gamer Akko Tri-mode 5087 V3 Layout Tkl 80%",
+      "price": 252.0,
+      "url": "https://a.aliexpress.com/_c45YszMJ",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2027-01-01T11:29:20.459043+00:00"
+    },
+    "2ff3e976b73761f5c0530e02": {
+      "source": "@iskandarsouza",
+      "title": "🔥 Nollie Mzx Controladora aRGB 5v",
+      "price": 131.0,
+      "url": "https://a.aliexpress.com/_c3itx7kt",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2027-01-01T11:29:20.876964+00:00"
+    },
+    "9d91f76d4562d6c6a4708803": {
+      "source": "@promocoesdehardware",
+      "title": "➡️ Teclado Mecânico Gamer Akko Tri-mode 5087 V3 Layout Tkl 80% Hot-swappable Rgb Usb Tipo-C/2.4g Sem Fio Personalizável",
+      "price": 252.0,
+      "url": "https://a.aliexpress.com/_c45YszMJ",
+      "decision": "Duplicado de oferta ja enviada (@promobit)",
+      "notified": false,
+      "created_at": "2027-01-01T11:29:20.915480+00:00"
+    },
+    "20c4ed8e859e741718298b6f": {
+      "source": "@peperaiohardware",
+      "title": "Smart TV Hisense 55\" UHD 4K QLED 55Q6QV com HDR10+",
+      "price": 2095.0,
+      "url": "https://s.shopee.com.br/7AgLPM53NA",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2027-01-01T11:29:20.928380+00:00"
+    },
+    "0da846d8858a58c69f1209af": {
+      "source": "@promobit",
+      "title": "Teclado Gamer Mecânico Sem Fio Bluetooth Tri Mode 75% Led Rgb Hot Swappable Free Wolf F75",
+      "price": 192.0,
+      "url": "https://a.aliexpress.com/_c3yZ7t9H",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2027-01-01T11:29:22.080482+00:00"
+    },
+    "92ea95ee9462bac65ddaf728": {
+      "source": "@iskandarsouza",
+      "title": "🔥 2x Mouse SMAILWOLF M3 com sensor S205, 12000 DPI, 1000 Hz, design leve",
+      "price": 70.0,
+      "url": "https://a.aliexpress.com/_c41D5EEZ",
+      "decision": "Duplicado de oferta ja enviada (@iskandarsouza)",
+      "notified": false,
+      "created_at": "2027-01-01T11:29:22.515446+00:00"
+    },
+    "dd2099166ba46b4d651a48aa": {
+      "source": "@promocoesdehardware",
+      "title": "➡️ Teclado Gamer Mecânico Sem Fio Bluetooth Tri Mode 75% Led Rgb Hot Swappable Free Wolf F75",
+      "price": 192.0,
+      "url": "https://a.aliexpress.com/_c3yZ7t9H",
+      "decision": "Duplicado de oferta ja enviada (@promobit)",
+      "notified": false,
+      "created_at": "2027-01-01T11:29:22.549267+00:00"
+    },
+    "fb6a70b8f4b452a5385792e3": {
+      "source": "@peperaiohardware",
+      "title": "Monitor Samsung Odyssey OLED G5 27\", QHD , 180Hz, 0.03ms, G-sync, FreeSync, DP, HDMI",
+      "price": 2851.0,
+      "url": "https://s.shopee.com.br/2Lb5ePgfUm",
+      "decision": "Duplicado de oferta ja enviada (@peperaiohardware)",
+      "notified": false,
+      "created_at": "2027-01-01T11:29:22.578385+00:00"
+    },
+    "1e227d8024886f762b3470e5": {
+      "source": "@promobit",
+      "title": "Teclado Akko 5087 V3 He com Interruptor Magnético",
+      "price": 330.0,
+      "url": "https://a.aliexpress.com/_c4BjtIRL",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2027-01-01T11:29:23.658428+00:00"
+    },
+    "21e2141488db2fc894479626": {
+      "source": "@iskandarsouza",
+      "title": "🔥 Mouse SMAILWOLF M3 Pro com sensor paw3311, 12000 DPI, 1000 Hz, design leve + Dock",
+      "price": 79.0,
+      "url": "https://a.aliexpress.com/_c41D5EEZ",
+      "decision": "Duplicado de oferta ja enviada (@iskandarsouza)",
+      "notified": false,
+      "created_at": "2027-01-01T11:29:24.088350+00:00"
+    },
+    "2cf5d2b2515934d25b040b3e": {
+      "source": "@promocoesdehardware",
+      "title": "Teclado Akko 5087 V3 He Interruptor Magnético 8K Argb Tri-Mode",
+      "price": 330.0,
+      "url": "https://a.aliexpress.com/_c4BjtIRL",
+      "decision": "Duplicado de produto ja enviado (@promobit)",
+      "notified": false,
+      "created_at": "2027-01-01T11:29:24.880845+00:00"
+    },
+    "f0b43f5f8aa6f41062bdaa39": {
+      "source": "@peperaiohardware",
+      "title": "Monitor Gamer MSI MAG 275QF E20 27 Pol WQHD Rapid IPS 200Hz",
+      "price": 979.0,
+      "url": "https://s.shopee.com.br/50bqp9W9oF",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2027-01-01T11:29:26.312898+00:00"
+    },
+    "62bf820037c2dad63e305664": {
+      "source": "@promobit",
+      "title": "Teclado mecânico para jogos Ajazz Nk61",
+      "price": 97.0,
+      "url": "https://a.aliexpress.com/_c4Lo5cnt",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2027-01-01T11:30:01.050904+00:00"
+    },
+    "d8ac9caa355997e006e5c51d": {
+      "source": "@iskandarsouza",
+      "title": "🔥 🇧🇷 Controle GameSir T7 Pro Floral para Xbox com Joystick de Efeito Hall para Xbox Series X, Xbox Series S, Xbox One X | Console de jogos S",
+      "price": 142.0,
+      "url": "https://a.aliexpress.com/_c4LY0ohB",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2027-01-01T11:30:01.469116+00:00"
+    },
+    "dadd0c9961c7f6e66e14686f": {
+      "source": "@promocoesdehardware",
+      "title": "➡️ Teclado mecânico para jogos Ajazz Nk61 com fio, com switches hot-swappable em todas as teclas e iluminação Rgb com mistura de cores (layout Qwerty)",
+      "price": 97.0,
+      "url": "https://a.aliexpress.com/_c4Lo5cnt",
+      "decision": "Duplicado de oferta ja enviada (@promobit)",
+      "notified": false,
+      "created_at": "2027-01-01T11:30:01.512174+00:00"
+    },
+    "3abcc3d7b83f0264dd85ba44": {
+      "source": "@peperaiohardware",
+      "title": "Smart TV 65\" Philips LED Ambilight 4K UHD - PUG8100",
+      "price": 3013.0,
+      "url": "https://s.shopee.com.br/4qIQcp6eww",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2027-01-01T11:30:01.524864+00:00"
+    },
+    "898c622e917d0ab3db6e76ec": {
+      "source": "@promobit",
+      "title": "Cooler de Água para Cpu Jungle Leopard AstroBeat 360",
+      "price": 260.0,
+      "url": "https://a.aliexpress.com/_c4pY7n95",
+      "decision": "Aprovado (gabinete, novo)",
+      "notified": true,
+      "created_at": "2027-01-01T11:30:02.667181+00:00"
+    },
+    "ce5ff282fda57c4286832d42": {
+      "source": "@iskandarsouza",
+      "title": "✨ 🇧🇷 Controle Sem FIo EasySMX X05 PRO RGB, Hall Effect, Botões Programáveis, Tri Mode",
+      "price": 126.0,
+      "url": "https://a.aliexpress.com/_c4PsTwj3",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2027-01-01T11:30:03.083882+00:00"
+    },
+    "2a2c3548d07b98c36dcdb58d": {
+      "source": "@promocoesdehardware",
+      "title": "➡️ Cooler de Água para Cpu de Computador Jungle Leopard AstroBeat 360, Radiador Refrigerado a Água, Plataforma Am5 1700 Pin, Temperatura Digital",
+      "price": 260.0,
+      "url": "https://a.aliexpress.com/_c4pY7n95",
+      "decision": "Duplicado de oferta ja enviada (@promobit)",
+      "notified": false,
+      "created_at": "2027-01-01T11:30:03.126182+00:00"
+    },
+    "041970fb1834a3fe612d515b": {
+      "source": "@peperaiohardware",
+      "title": "Notebook Lenovo IdeaPad Slim 3 15IRU10 Intel Core 3 100U 8GB SSD 256GB 15,3\" Windows",
+      "price": 2576.0,
+      "url": "https://s.shopee.com.br/6q3V0TZ3I3",
+      "decision": "Categoria 'outro' fora das ativas",
+      "notified": false,
+      "created_at": "2027-01-01T11:30:03.335576+00:00"
+    },
+    "1687550aa74c8bc688211d49": {
+      "source": "@promobit",
+      "title": "➡️ Placa de Vídeo Soyo Rx 580 8Gb 2048Sp para Jogos Gddr5 256Bit Pci Express 3.0×16 Gpu Rx580 8Gb para Computadores de Mesa",
+      "price": 658.0,
+      "url": "https://a.aliexpress.com/_c4pa4Nmh",
+      "decision": "Descartado: qualidade 'comum_ou_ruim'",
+      "notified": false,
+      "created_at": "2027-01-01T11:30:03.602233+00:00"
+    },
+    "1882264f16b26ada55ac11b9": {
+      "source": "@iskandarsouza",
+      "title": "🔥 Controle GameSir T7 Xbox Gaming Controller Gamepad com fio para Xbox Series X, Xbox Series S, Xbox One, com gatilho de joystick de efeito Hall",
+      "price": 138.0,
+      "url": "https://a.aliexpress.com/_c40MsGpr",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2027-01-01T11:30:03.619241+00:00"
+    },
+    "2194ac73393b37a60df42c50": {
+      "source": "@promocoesdehardware",
+      "title": "➡️ Placa de Vídeo Soyo Rx 580 8Gb 2048Sp para Jogos Gddr5 256Bit Pci Express 3.0×16 Gpu Rx580 8Gb para Computadores de Mesa",
+      "price": 658.0,
+      "url": "https://a.aliexpress.com/_c4pa4Nmh",
+      "decision": "Descartado: qualidade 'comum_ou_ruim'",
+      "notified": false,
+      "created_at": "2027-01-01T11:30:03.825010+00:00"
+    },
+    "da1b3a9649560895f7dd1f59": {
+      "source": "@peperaiohardware",
+      "title": "Aitefeir 16GB DDR4 3200MHz RAM Memória De Mesa 1.2V DIMM Interna De Computador Para Jogos De PC De Alto Desempen",
+      "price": 671.0,
+      "url": "https://s.shopee.com.br/7KzlbJi6Wk",
+      "decision": "Descartado: qualidade 'comum_ou_ruim'",
+      "notified": false,
+      "created_at": "2027-01-01T11:30:04.038487+00:00"
+    },
+    "775805128d71b54383de0f83": {
+      "source": "@promobit",
+      "title": "Mouse Gamer Sem Fio ATK Dragonfly A9 Plus PAW3395",
+      "price": 188.0,
+      "url": "https://s.shopee.com.br/A00WnlhQvp",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2027-01-01T11:30:05.461791+00:00"
+    },
+    "05af29c2b216598ad3012beb": {
+      "source": "@iskandarsouza",
+      "title": "Controle Gamer EasySMX x05 Sem Fio Hall Effect Wireless",
+      "price": 87.0,
+      "url": "https://a.aliexpress.com/_c39PsKkV",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2027-01-01T11:30:07.233056+00:00"
+    },
+    "6902b55bcf66960ca5ae0dd8": {
+      "source": "@promocoesdehardware",
+      "title": "Mouse Gamer Sem Fio ATK Dragonfly A9 Plus PAW3395",
+      "price": 188.0,
+      "url": "https://s.shopee.com.br/A00WnlhQvp",
+      "decision": "Duplicado de produto ja enviado (@promobit)",
+      "notified": false,
+      "created_at": "2027-01-01T11:30:08.343183+00:00"
+    },
+    "f960e7db5146927f9e07c4eb": {
+      "source": "@peperaiohardware",
+      "title": "Nintendo Switch 2 lcd 256GB novo",
+      "price": 3495.0,
+      "url": "https://s.shopee.com.br/4VfaE13ycb",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2027-01-01T11:30:08.358390+00:00"
+    },
+    "1da630bfa5c3ee8298e5e78e": {
+      "source": "KaBuM! (Direto)",
+      "title": "Headset Gamer HyperX Cloud III Preto e Vermelho",
+      "price": 399.99,
+      "url": "https://www.kabum.com.br/produto/467535",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2027-01-01T11:30:09.488434+00:00"
+    },
+    "da9e162a4b8f127adeaf401c": {
+      "source": "@promobit",
+      "title": "➡️ Placa de Vídeo Amd Radeon Rx580 8Gb Gddr5",
+      "price": 665.0,
+      "url": "https://a.aliexpress.com/_c4NSqyBp",
+      "decision": "Descartado: qualidade 'comum_ou_ruim'",
+      "notified": false,
+      "created_at": "2027-01-01T11:30:10.106012+00:00"
+    },
+    "7472c4e7cdf87b38e7b8ebc7": {
+      "source": "@iskandarsouza",
+      "title": "🔥 Controle Sem Fio GameSir G7 Pro Wuchang para Xbox com Dock de Carregamento Inteligente, Joystick TMR, Gatilho com Efeito Hall, Faceplate Intercambiável",
+      "price": 370.0,
+      "url": "https://seuhardware.com/s/Keviy86",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2027-01-01T11:30:10.122720+00:00"
+    },
+    "0eabb9d2505ef73dbb4bf361": {
+      "source": "@promocoesdehardware",
+      "title": "➡️ Placa de Vídeo Amd Radeon Rx580 8Gb Gddr5",
+      "price": 665.0,
+      "url": "https://a.aliexpress.com/_c4NSqyBp",
+      "decision": "Descartado: qualidade 'comum_ou_ruim'",
+      "notified": false,
+      "created_at": "2027-01-01T11:30:10.343758+00:00"
+    },
+    "537505da24839f2726f1f592": {
+      "source": "@peperaiohardware",
+      "title": "Placa Mãe ASUS B650M-AYW Wi-Fi, AM5, mATX, DDR5",
+      "price": 674.0,
+      "url": "https://s.shopee.com.br/9fNgNLb9BT",
+      "decision": "Duplicado de produto ja enviado (@iskandarsouza)",
+      "notified": false,
+      "created_at": "2027-01-01T11:30:11.005758+00:00"
+    },
+    "766e890f23bcc953b061609c": {
+      "source": "KaBuM! (Direto)",
+      "title": "Headset Gamer Rise Mode Nova 01",
+      "price": 59.99,
+      "url": "https://www.kabum.com.br/produto/938727",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2027-01-01T11:30:12.157800+00:00"
+    },
+    "b0bad435619af9b5616bfec7": {
+      "source": "@promobit",
+      "title": "Teclado Mecânico Gamer 101 Teclas RGB Switch Prata Três Modos Coibeu",
+      "price": 179.0,
+      "url": "https://a.aliexpress.com/_c3O3Z6il",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2027-01-01T11:30:13.699186+00:00"
+    },
+    "68294c809d978c9cdc16a841": {
+      "source": "@iskandarsouza",
+      "title": "🔥 8BitDo Edição Limitada WUCHANG - Controle 8BitDo Ultimate Wireless com Dock, RGB, Joystick TMR, Motion Control, Trigger mode, sem fio, 1000mAh, trimode Bluetooth 2.4 usb-c, 1000h",
+      "price": 255.0,
+      "url": "https://seuhardware.com/s/BTakDTr",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2027-01-01T11:30:14.117989+00:00"
+    },
+    "d0164a20125e90c454ab9582": {
+      "source": "@promocoesdehardware",
+      "title": "➡️ Teclado Mecânico Gamer 101 Teclas Rgb 15 Modos de Luz Switch Prata Silencioso Três Modos com Fio 2.4G Bluetooth para Pc， Coibeu",
+      "price": 179.0,
+      "url": "https://a.aliexpress.com/_c3O3Z6il",
+      "decision": "Duplicado de oferta ja enviada (@promobit)",
+      "notified": false,
+      "created_at": "2027-01-01T11:30:14.157109+00:00"
+    },
+    "ad10ff84dda6d2c8ca4487f7": {
+      "source": "@peperaiohardware",
+      "title": "SSD Kingston NV3 M.2 2280 1TB NVMe PCIe 4.0 - Leitura até 6000 MB/s",
+      "price": 920.0,
+      "url": "https://s.shopee.com.br/8fV9BKeeeu",
+      "decision": "Descartado: qualidade 'comum_ou_ruim'",
+      "notified": false,
+      "created_at": "2027-01-01T11:30:14.361298+00:00"
     }
   }
 }
