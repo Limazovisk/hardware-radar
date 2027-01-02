@@ -14815,6 +14815,411 @@
       "decision": "Descartado no pre-filtro local",
       "notified": false,
       "created_at": "2027-01-02T07:06:50.923225+00:00"
+    },
+    "3119e4b2ef02afd75b04b4e6": {
+      "source": "@escolhasegura",
+      "title": "Monitor LG UltraGear 32 VA FHD 144Hz 32G403B",
+      "price": 1044.05,
+      "url": "https://meli.la/13uXxy6",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2027-01-02T14:26:00.913575+00:00"
+    },
+    "2d90e2286ef90473a1a295be": {
+      "source": "@promobit",
+      "title": "Placa de Vídeo Asus Dual NVIDIA GeForce RTX 5060 Ti OC, 8GB, GDDR7",
+      "price": 3799.0,
+      "url": "https://ofertou.ai/yYr6-Terabyte",
+      "decision": "Duplicado de produto ja enviado (@iskandarsouza)",
+      "notified": false,
+      "created_at": "2027-01-02T14:26:04.465665+00:00"
+    },
+    "b62e4176feb83eee29418827": {
+      "source": "@meupcnet",
+      "title": "Monitor Philips 221V8LBW3",
+      "price": 449.0,
+      "url": "https://meupc.net/link/Amazon/MVWS7X?utm_source=bot_telegram",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2027-01-02T14:26:06.036104+00:00"
+    },
+    "b7d795d71b80cbc92e7c08f5": {
+      "source": "@iskandarsouza",
+      "title": "🔥 SSD Sata Walram 512GB",
+      "price": 224.0,
+      "url": "https://a.aliexpress.com/_c44PDVvY",
+      "decision": "Duplicado de oferta ja enviada (@iskandarsouza)",
+      "notified": false,
+      "created_at": "2027-01-02T14:26:06.458206+00:00"
+    },
+    "ecfda8a18bc291df5a3c284b": {
+      "source": "@promocoesdehardware",
+      "title": "Placa de Vídeo Asus Dual NVIDIA GeForce RTX 5060 Ti OC, 8GB, GDDR7",
+      "price": 3799.0,
+      "url": "https://ofertou.ai/yYr6-Terabyte",
+      "decision": "Duplicado de produto ja enviado (@iskandarsouza)",
+      "notified": false,
+      "created_at": "2027-01-02T14:26:07.342475+00:00"
+    },
+    "8aa17e8a1d3aee38abd4d07d": {
+      "source": "@peperaiohardware",
+      "title": "Teclado Gamer AULA HERO68HE 68 Teclas RGB USB",
+      "price": 215.0,
+      "url": "https://a.aliexpress.com/_c3XsJtfW",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2027-01-02T14:26:08.973771+00:00"
+    },
+    "530f7147a1515817740218dc": {
+      "source": "@guigapromos",
+      "title": "Placa de Video Gigabyte Radeon RX 9050 Gaming OC, 8GB, GDDR6, 128-bit",
+      "price": 2279.0,
+      "url": "https://www.pichau.com.br/placa-de-video-gigabyte-radeon-rx-9050-gaming-oc-8gb-gddr6-128-bit-gv-r9050gaming-oc-8gd?affiliated_code=guigatechgames",
+      "decision": "Aprovado (gpu, novo)",
+      "notified": true,
+      "created_at": "2027-01-02T14:26:10.946973+00:00"
+    },
+    "cb7bedeae0446977009dff3e": {
+      "source": "@escolhasegura",
+      "title": "🤑 MENOR PREÇO HISTÓRICO!",
+      "price": 2268.6,
+      "url": "https://escolha.cc/cQdjE6",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2027-01-02T14:26:11.359720+00:00"
+    },
+    "caa0a6a952ccaa7be352c527": {
+      "source": "@promobit",
+      "title": "Monitor Gamer Gigabyte 27\", QHD, 180Hz, 1ms, IPS, GS27QA-AS",
+      "price": 822.0,
+      "url": "https://s.shopee.com.br/3VmXxvGJeq",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2027-01-02T14:26:13.112034+00:00"
+    },
+    "876c4919b03ebc5794b192e2": {
+      "source": "@meupcnet",
+      "title": "Monitor BRX MBRX201BK",
+      "price": 207.0,
+      "url": "https://meupc.net/link/Amazon/RMk4M3?utm_source=bot_telegram",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2027-01-02T14:26:15.463933+00:00"
+    },
+    "93a339675d73f25808342446": {
+      "source": "@iskandarsouza",
+      "title": "Smartwatch Samsung Galaxy Watch8 40mm Grafite 32GB Bluetooth",
+      "price": 879.0,
+      "url": "https://www.magazinevoce.com.br/magazineiskandarsouza/smartwatch-samsung-galaxy-watch8-40mm-grafite-32gb-bluetooth/p/240351900/te/gaw8?seller_id=magazineluiza",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2027-01-02T14:26:15.876406+00:00"
+    },
+    "d216524d2298242d01f69204": {
+      "source": "@promocoesdehardware",
+      "title": "➡️ Monitor Gamer Gigabyte 27\", QHD, 180Hz, 1ms, IPS, VRR, FreeSync, HDR Ready, Preto GS27QA-AS",
+      "price": 822.0,
+      "url": "https://s.shopee.com.br/3VmXxvGJeq",
+      "decision": "Duplicado de oferta ja enviada (KaBuM! (Direto))",
+      "notified": false,
+      "created_at": "2027-01-02T14:26:15.902593+00:00"
+    },
+    "02019f441297f2669537316f": {
+      "source": "@peperaiohardware",
+      "title": "Controle Sem Fio 8BitDo Ultimate 2 para PC e Android com Joysticks TMR, Gatilhos Comutáveis, Controle de Movimento, 8 Velocidades 44",
+      "price": 222.0,
+      "url": "https://a.aliexpress.com/_c4EtecPS",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2027-01-02T14:26:15.913293+00:00"
+    },
+    "f2b1c4681d89e2e96aa804ab": {
+      "source": "@guigapromos",
+      "title": "Placa de Vídeo ASUS NVIDIA GeForce RTX 5060 Ti Dual OC Edition, 8GB GDDR7 - 128Bits",
+      "price": 3882.0,
+      "url": "https://s.shopee.com.br/6q3XAOgb32",
+      "decision": "Duplicado de oferta ja enviada (@promocoesdehardware)",
+      "notified": false,
+      "created_at": "2027-01-02T14:26:15.930194+00:00"
+    },
+    "a65462877a10adb65eb6326c": {
+      "source": "@escolhasegura",
+      "title": "⚫️ Lava-louça Electrolux 10 Serviços Inox Lava E Seca 50' Ls10e Cor Prateado",
+      "price": 2833.21,
+      "url": "https://meli.la/2K4C7Cq",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2027-01-02T14:26:15.940268+00:00"
+    },
+    "c5c71deb20eef2b43e01c345": {
+      "source": "@iskandarsouza",
+      "title": "✅ Thermal Putty Upsiren UTP8 Extreme 50G",
+      "price": 100.0,
+      "url": "https://seuhardware.com/s/bWY5MrP",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2027-01-02T14:26:15.950751+00:00"
+    },
+    "90e90dcff082103eed7df304": {
+      "source": "@peperaiohardware",
+      "title": "Monitor Gamer Gigabyte 27\", QHD, 180Hz, 1ms, IPS, VRR, FreeSync, HDR Ready, Preto - GS27QA-AS",
+      "price": 887.0,
+      "url": "https://s.shopee.com.br/9ph8mvykYW",
+      "decision": "Duplicado de oferta ja enviada (KaBuM! (Direto))",
+      "notified": false,
+      "created_at": "2027-01-02T14:26:15.974542+00:00"
+    },
+    "f73785c2b4b74cfc60e3669f": {
+      "source": "@guigapromos",
+      "title": "Sabadouuu",
+      "price": null,
+      "url": "https://t.me/guigapromos/38534",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2027-01-02T14:26:15.984828+00:00"
+    },
+    "b42366085ab7c545f6043afc": {
+      "source": "@escolhasegura",
+      "title": "⚫️ Smart TV LG 55\" 4K UHD NANO AI 55UN85CBPSA.BWZ",
+      "price": 2279.05,
+      "url": "https://link.amazon/B06kmXGPU",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2027-01-02T14:26:15.995461+00:00"
+    },
+    "c83b629fd4f44b73152555fd": {
+      "source": "@iskandarsouza",
+      "title": "🔥 Kit X99 Soyo D4 + 2682v4 + 8GB",
+      "price": 541.0,
+      "url": "https://seuhardware.com/s/yuz3tdY",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2027-01-02T14:26:16.006558+00:00"
+    },
+    "a69bb522e08f5a03fed06f77": {
+      "source": "@peperaiohardware",
+      "title": "Fones Gamer Wireless BASEUS GH02 Bluetooth 5.3 RGB",
+      "price": 227.0,
+      "url": "https://a.aliexpress.com/_c4PSNWjw",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2027-01-02T14:26:16.016586+00:00"
+    },
+    "ecff742632c5c23ef127f8c9": {
+      "source": "KaBuM! (Direto)",
+      "title": "Monitor Gamer Gigabyte 27\", QHD, 180Hz, 1ms, IPS, VRR, FreeSync, HDR Ready, Preto - GS27QA-AS",
+      "price": 999.99,
+      "url": "https://www.kabum.com.br/produto/613323",
+      "decision": "Duplicado de oferta ja enviada (KaBuM! (Direto))",
+      "notified": false,
+      "created_at": "2027-01-02T14:26:16.039799+00:00"
+    },
+    "8f24435e6d6ef8e168069309": {
+      "source": "@escolhasegura",
+      "title": "⚫️ Fone de Ouvido On-Ear - JBL Tune 530BT - JBL Pure Bass, Drivers de 33 mm, Bluetooth 6.0, Multiponto, 2 Microfones Beamforming, Carga Rápida, até 76h de Bateria e App JBL Headpho",
+      "price": 190.41,
+      "url": "https://meli.la/1bh8ngk",
+      "decision": "Categoria 'outro' fora das ativas",
+      "notified": false,
+      "created_at": "2027-01-02T14:26:16.393665+00:00"
+    },
+    "92d300cf518d5ed06a4fe3e6": {
+      "source": "@iskandarsouza",
+      "title": "Memória RAM JUHOR DDR4 8GB 3200MHz CL16 de Alto Desempenho para Desktop",
+      "price": 341.87,
+      "url": "https://seuhardware.com/s/spnTuQF",
+      "decision": "Descartado: qualidade 'comum_ou_ruim'",
+      "notified": false,
+      "created_at": "2027-01-02T14:26:16.611114+00:00"
+    },
+    "7ee7977115c5853c0c2febaf": {
+      "source": "@peperaiohardware",
+      "title": "2x SMAILWOLF RS7 Mouse sem fio para jogos 20000dpi",
+      "price": 112.0,
+      "url": "https://a.aliexpress.com/_c2uTB74C",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2027-01-02T14:26:18.219256+00:00"
+    },
+    "d08d67d7d2979686ee5e3f7f": {
+      "source": "@iskandarsouza",
+      "title": "🥶 Pasta Termica Thermal Pad PTM 7950 8.5W/mk",
+      "price": 23.13,
+      "url": "https://seuhardware.com/s/mQo1JNX",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2027-01-02T14:26:18.631404+00:00"
+    },
+    "270f066a49460ce82c5e3709": {
+      "source": "@peperaiohardware",
+      "title": "Placa de Vídeo ASUS NVIDIA GeForce RTX 5060 Ti Dual OC Edition, 8GB GDDR7 - 128Bits 90YV0MP2-M0NA00",
+      "price": 3882.0,
+      "url": "https://s.shopee.com.br/70MxMl9TnE",
+      "decision": "Descartado: qualidade 'comum_ou_ruim'",
+      "notified": false,
+      "created_at": "2027-01-02T14:26:18.890234+00:00"
+    },
+    "b97e49a291c6d273cdded90b": {
+      "source": "@iskandarsouza",
+      "title": "Basike Fone De Ouvido Sem Fio Bluetooth 5.3 Com Microfone",
+      "price": 68.0,
+      "url": "https://meli.la/151cg6z",
+      "decision": "Categoria 'outro' fora das ativas",
+      "notified": false,
+      "created_at": "2027-01-02T14:26:19.251164+00:00"
+    },
+    "ebdc7e14df94819f04d2ca1f": {
+      "source": "@iskandarsouza",
+      "title": "Smart TV LG 55\" 4K UHD NANO AI 55UN85CBPSA.BWZ",
+      "price": 2268.6,
+      "url": "https://seuhardware.com/s/vz62Bfk",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2027-01-02T14:26:19.262986+00:00"
+    },
+    "c37ed408bd21b17db248e184": {
+      "source": "@iskandarsouza",
+      "title": "✅ Pasta Termica HoneyWell PTM7950SP 3G",
+      "price": 105.0,
+      "url": "https://seuhardware.com/s/WIuEfuJ",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2027-01-02T14:26:19.273934+00:00"
+    },
+    "c413a427184c6f9b8245e6a3": {
+      "source": "@iskandarsouza",
+      "title": "Pendrive Adata UV240, 64GB, USB 2.0, Branco, AUV240-64G-RWH",
+      "price": 59.9,
+      "url": "https://seuhardware.com/s/E3RgJRQ",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2027-01-02T14:26:19.284764+00:00"
+    },
+    "ebc45aad8534625c51131620": {
+      "source": "@iskandarsouza",
+      "title": "🔥 WiFi 6E AX210 Pciexpress Tri-band 2.4G/5G/6Ghz Compatível BT 5.3 802.11AX",
+      "price": 90.0,
+      "url": "https://seuhardware.com/s/E9gxD7g",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2027-01-02T14:26:19.295052+00:00"
+    },
+    "593c65ee8f0110944694666e": {
+      "source": "@iskandarsouza",
+      "title": "Gabinete Gamer Geometric Future Model 3, Mid Tower, mATX, Preto e Cinza",
+      "price": 597.99,
+      "url": "https://promos.iskandarsouza.com/terabyte/vXwT8KF",
+      "decision": "Duplicado de produto ja enviado (@iskandarsouza)",
+      "notified": false,
+      "created_at": "2027-01-02T14:26:20.086936+00:00"
+    },
+    "d26cfdc3a7d54521dcd61f65": {
+      "source": "@iskandarsouza",
+      "title": "Gabinete Gamer Antec CX500M RGB Mini Tower Preto",
+      "price": 318.99,
+      "url": "https://promos.iskandarsouza.com/terabyte/ButiAhQ",
+      "decision": "Duplicado de produto ja enviado (@iskandarsouza)",
+      "notified": false,
+      "created_at": "2027-01-02T14:26:21.105585+00:00"
+    },
+    "0090a31a45f188655a3257d1": {
+      "source": "@iskandarsouza",
+      "title": "🔥 Placa Wifi 6E Ax210 + Bluetooth + espelho e antenas.",
+      "price": 80.0,
+      "url": "https://a.aliexpress.com/_c3HMeceb",
+      "decision": "Categoria 'outro' fora das ativas",
+      "notified": false,
+      "created_at": "2027-01-02T14:26:21.356465+00:00"
+    },
+    "4f3919df8d2742cfeae8f630": {
+      "source": "@iskandarsouza",
+      "title": "Webcam EMEET C60E 4K Autofoco 1080P 60fps",
+      "price": 150.0,
+      "url": "https://seuhardware.com/s/gONJxI6",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2027-01-02T14:26:23.046158+00:00"
+    },
+    "0f0d4b3db623713d3d8dde13": {
+      "source": "@iskandarsouza",
+      "title": "Webcam EMEET PIXY 4K",
+      "price": 371.0,
+      "url": "https://seuhardware.com/s/tgpHRt5",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2027-01-02T14:26:25.415084+00:00"
+    },
+    "0a9702d4c44995842d42d748": {
+      "source": "@iskandarsouza",
+      "title": "🔥 🇧🇷 Gamesir Cyclone 2 Controle Sem Fio com Hall Effect Trimode",
+      "price": 168.0,
+      "url": "https://a.aliexpress.com/_c3zua7nB",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2027-01-02T14:26:25.827992+00:00"
+    },
+    "9595a5cefb07dc97ca30b37e": {
+      "source": "@iskandarsouza",
+      "title": "Teclado Gamer AULA HERO 68HE magnético",
+      "price": 200.0,
+      "url": "https://a.aliexpress.com/_c3c6G9sx",
+      "decision": "Duplicado de produto ja enviado (@peperaiohardware)",
+      "notified": false,
+      "created_at": "2027-01-02T14:26:28.500974+00:00"
+    },
+    "67c7be202244023725dde3c3": {
+      "source": "@iskandarsouza",
+      "title": "Mouse Delux M900mini PRO+",
+      "price": 158.0,
+      "url": "https://seuhardware.com/s/h9jz1zN",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2027-01-02T14:26:30.947055+00:00"
+    },
+    "3b79f35afe4ddf9b12964759": {
+      "source": "@iskandarsouza",
+      "title": "🔥 Cartão de Memória Flash de Alta Velocidade MOVESPEED Micro SD T300 U3 Mini SD 100MB/s 128GB SDXC TF para Câmeras e Drones",
+      "price": 106.0,
+      "url": "https://a.aliexpress.com/_c4cpHsr7",
+      "decision": "Descartado no pre-filtro local",
+      "notified": false,
+      "created_at": "2027-01-02T14:26:31.360171+00:00"
+    },
+    "d9d80dd8117b81888d14068c": {
+      "source": "KaBuM! (Direto)",
+      "title": "Mouse Gamer Sem Fio Havit Houyi-M4 Pro X Branco com Dock",
+      "price": 119.99,
+      "url": "https://www.kabum.com.br/produto/1021207",
+      "decision": "Aprovado (periferico, novo)",
+      "notified": true,
+      "created_at": "2027-01-02T14:27:05.946227+00:00"
+    },
+    "03fbe279cecf09de9417d6a2": {
+      "source": "KaBuM! (Direto)",
+      "title": "Fonte MSI MAG GN85A, 850W, 80 Plus Gold, Não Modular, Preto",
+      "price": 489.99,
+      "url": "https://www.kabum.com.br/produto/1051919",
+      "decision": "Aprovado (fonte, novo)",
+      "notified": true,
+      "created_at": "2027-01-02T14:27:08.697662+00:00"
+    },
+    "13c42588e788ac76f10e9bc0": {
+      "source": "KaBuM! (Direto)",
+      "title": "Processador AMD Ryzen 7 7700X3D",
+      "price": 1834.99,
+      "url": "https://www.kabum.com.br/produto/1074661",
+      "decision": "Aprovado (cpu, novo)",
+      "notified": true,
+      "created_at": "2027-01-02T14:27:17.633807+00:00"
+    },
+    "b2947dc4e50b0d2c028a9282": {
+      "source": "KaBuM! (Direto)",
+      "title": "Placa de Vídeo Palit RTX5080 INFINITY 3 16GB GDDR7",
+      "price": 13999.99,
+      "url": "https://www.kabum.com.br/produto/1078394",
+      "decision": "Duplicado de produto ja enviado (@guigapromos)",
+      "notified": false,
+      "created_at": "2027-01-02T14:27:19.909962+00:00"
     }
   }
 }
